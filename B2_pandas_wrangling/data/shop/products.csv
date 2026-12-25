@@ -1,0 +1,28 @@
+product_id,name,category,price
+P001,Wireless Earbuds,Electronics,4500
+P002,Power Bank 20000mAh,Electronics,5200
+P003,Smart Watch,Electronics,12500
+P004,USB-C Charger,Electronics,1800
+P005,Bluetooth Speaker,Electronics,6900
+P006,Laptop Stand,Electronics,3200
+P007,Python Crash Course,Books,3800
+P008,Clean Code,Books,4200
+P009,Atomic Habits,Books,1900
+P010,Data Science from Scratch,Books,4600
+P011,Urdu Poetry Collection,Books,1200
+P012,Lawn Suit,Clothing,4500
+P013,Cotton Kurta,Clothing,3200
+P014,Denim Jacket,Clothing,6500
+P015,Sneakers,Clothing,7800
+P016,Winter Shawl,Clothing,5400
+P017,Electric Kettle,Home,3900
+P018,Bedsheet Set,Home,4800
+P019,Desk Lamp,Home,2600
+P020,Water Bottle,Home,1100
+P021,Air Fryer,Home,18900
+P022,Face Wash,Beauty,900
+P023,Sunscreen SPF 50,Beauty,1600
+P024,Hair Oil,Beauty,750
+P025,Perfume,Beauty,5500
+P026,Leather Wallet,Clothing,2900
+P027,Yoga Mat,Home,3400

@@ -1,0 +1,6 @@
+{
+  "raw_dir": "data/raw",
+  "output_dir": "output",
+  "test_size": 0.2,
+  "seed": 42
+}

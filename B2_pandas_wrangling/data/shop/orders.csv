@@ -1,0 +1,4001 @@
+order_id,customer_id,order_date,payment_method,status
+50001,1023,2025-01-01,Cash on Delivery,Cancelled
+50002,1189,2025-01-01,Mobile Wallet,Cancelled
+50003,1484,2025-01-01,Cash on Delivery,Cancelled
+50004,1378,2025-01-01,Mobile Wallet,Delivered
+50005,1510,2025-01-01,Cash on Delivery,Delivered
+50006,1300,2025-01-01,Cash on Delivery,Delivered
+50007,1336,2025-01-02,Cash on Delivery,Delivered
+50008,1232,2025-01-02,Bank Transfer,Delivered
+50009,1444,2025-01-02,Cash on Delivery,Delivered
+50010,1259,2025-01-02,Cash on Delivery,Delivered
+50011,1529,2025-01-02,Cash on Delivery,Delivered
+50012,1405,2025-01-02,Cash on Delivery,Delivered
+50013,1158,2025-01-02,Cash on Delivery,Delivered
+50014,1046,2025-01-02,Cash on Delivery,Delivered
+50015,1179,2025-01-03,Cash on Delivery,Delivered
+50016,1305,2025-01-03,Bank Transfer,Delivered
+50017,1348,2025-01-03,Cash on Delivery,Delivered
+50018,1117,2025-01-03,Cash on Delivery,Returned
+50019,1483,2025-01-03,Bank Transfer,Returned
+50020,1184,2025-01-04,Card,Delivered
+50021,1394,2025-01-04,Bank Transfer,Delivered
+50022,1083,2025-01-04,Mobile Wallet,Delivered
+50023,1083,2025-01-04,Cash on Delivery,Delivered
+50024,1186,2025-01-04,Cash on Delivery,Delivered
+50025,1089,2025-01-04,Bank Transfer,Delivered
+50026,1504,2025-01-04,Card,Returned
+50027,1339,2025-01-04,Cash on Delivery,Returned
+50028,1553,2025-01-04,Cash on Delivery,Delivered
+50029,1398,2025-01-04,Mobile Wallet,Delivered
+50030,1192,2025-01-05,Bank Transfer,Delivered
+50031,1264,2025-01-05,Cash on Delivery,Delivered
+50032,1300,2025-01-05,Cash on Delivery,Delivered
+50033,1559,2025-01-05,Card,Cancelled
+50034,1343,2025-01-05,Cash on Delivery,Delivered
+50035,1443,2025-01-05,Card,Delivered
+50036,1195,2025-01-06,Cash on Delivery,Delivered
+50037,1355,2025-01-06,Bank Transfer,Delivered
+50038,1127,2025-01-06,Bank Transfer,Delivered
+50039,1232,2025-01-06,Cash on Delivery,Delivered
+50040,1123,2025-01-06,Bank Transfer,Delivered
+50041,1212,2025-01-06,Mobile Wallet,Delivered
+50042,1208,2025-01-06,Mobile Wallet,Delivered
+50043,1195,2025-01-06,Cash on Delivery,Delivered
+50044,1015,2025-01-06,Cash on Delivery,Delivered
+50045,1311,2025-01-06,Card,Delivered
+50046,1332,2025-01-06,Card,Returned
+50047,1442,2025-01-06,Cash on Delivery,Delivered
+50048,1329,2025-01-07,Mobile Wallet,Delivered
+50049,1411,2025-01-07,Mobile Wallet,Delivered
+50050,1469,2025-01-07,Card,Delivered
+50051,1089,2025-01-07,Mobile Wallet,Delivered
+50052,1394,2025-01-07,Mobile Wallet,Returned
+50053,1285,2025-01-07,Cash on Delivery,Delivered
+50054,1382,2025-01-07,Mobile Wallet,Delivered
+50055,1237,2025-01-07,Cash on Delivery,Delivered
+50056,1044,2025-01-07,Cash on Delivery,Returned
+50057,1216,2025-01-07,Bank Transfer,Delivered
+50058,1169,2025-01-07,Cash on Delivery,Returned
+50059,1135,2025-01-08,Mobile Wallet,Delivered
+50060,1017,2025-01-08,Bank Transfer,Delivered
+50061,1103,2025-01-08,Mobile Wallet,Delivered
+50062,1542,2025-01-08,Mobile Wallet,Delivered
+50063,1086,2025-01-08,Cash on Delivery,Delivered
+50064,1217,2025-01-08,Cash on Delivery,Delivered
+50065,1178,2025-01-09,Cash on Delivery,Returned
+50066,1289,2025-01-09,Cash on Delivery,Delivered
+50067,1277,2025-01-09,Card,Returned
+50068,1266,2025-01-09,Cash on Delivery,Delivered
+50069,1145,2025-01-09,Cash on Delivery,Returned
+50070,1012,2025-01-10,Cash on Delivery,Delivered
+50071,1385,2025-01-10,Cash on Delivery,Delivered
+50072,1137,2025-01-10,Bank Transfer,Delivered
+50073,1353,2025-01-10,Card,Delivered
+50074,1040,2025-01-10,Card,Delivered
+50075,1259,2025-01-10,Card,Delivered
+50076,1150,2025-01-11,Card,Delivered
+50077,1537,2025-01-11,Card,Delivered
+50078,1450,2025-01-11,Card,Delivered
+50079,1089,2025-01-11,Cash on Delivery,Cancelled
+50080,1360,2025-01-11,Cash on Delivery,Delivered
+50081,1083,2025-01-11,Cash on Delivery,Delivered
+50082,1260,2025-01-11,Mobile Wallet,Delivered
+50083,1113,2025-01-11,Mobile Wallet,Delivered
+50084,1248,2025-01-11,Mobile Wallet,Delivered
+50085,1029,2025-01-11,Mobile Wallet,Delivered
+50086,1056,2025-01-11,Cash on Delivery,Delivered
+50087,1335,2025-01-11,Cash on Delivery,Delivered
+50088,1235,2025-01-11,Cash on Delivery,Delivered
+50089,1312,2025-01-11,Bank Transfer,Delivered
+50090,1522,2025-01-12,Cash on Delivery,Delivered
+50091,1151,2025-01-12,Bank Transfer,Delivered
+50092,1045,2025-01-12,Cash on Delivery,Delivered
+50093,1212,2025-01-12,Cash on Delivery,Delivered
+50094,1174,2025-01-12,Mobile Wallet,Delivered
+50095,1236,2025-01-12,Card,Delivered
+50096,1034,2025-01-12,Mobile Wallet,Delivered
+50097,1418,2025-01-12,Cash on Delivery,Delivered
+50098,1083,2025-01-12,Cash on Delivery,Delivered
+50099,1164,2025-01-12,Bank Transfer,Delivered
+50100,1054,2025-01-12,Cash on Delivery,Delivered
+50101,1347,2025-01-12,Mobile Wallet,Delivered
+50102,1443,2025-01-13,Bank Transfer,Delivered
+50103,1360,2025-01-13,Card,Delivered
+50104,1099,2025-01-13,Bank Transfer,Delivered
+50105,1045,2025-01-13,Mobile Wallet,Delivered
+50106,1078,2025-01-13,Cash on Delivery,Delivered
+50107,1048,2025-01-13,Cash on Delivery,Delivered
+50108,1089,2025-01-13,Bank Transfer,Delivered
+50109,1452,2025-01-13,Cash on Delivery,Delivered
+50110,1252,2025-01-13,Bank Transfer,Delivered
+50111,1045,2025-01-13,Mobile Wallet,Delivered
+50112,1062,2025-01-13,Card,Delivered
+50113,1301,2025-01-13,Card,Delivered
+50114,1546,2025-01-13,Cash on Delivery,Delivered
+50115,1484,2025-01-13,Mobile Wallet,Delivered
+50116,1063,2025-01-13,Card,Delivered
+50117,1363,2025-01-13,Bank Transfer,Delivered
+50118,1457,2025-01-13,Cash on Delivery,Delivered
+50119,1430,2025-01-14,Bank Transfer,Delivered
+50120,1147,2025-01-14,Card,Delivered
+50121,1559,2025-01-14,Card,Delivered
+50122,1150,2025-01-14,Cash on Delivery,Delivered
+50123,1542,2025-01-14,Cash on Delivery,Delivered
+50124,1220,2025-01-14,Card,Delivered
+50125,1220,2025-01-14,Mobile Wallet,Cancelled
+50126,1408,2025-01-14,Cash on Delivery,Delivered
+50127,1372,2025-01-14,Mobile Wallet,Delivered
+50128,1495,2025-01-14,Cash on Delivery,Delivered
+50129,1522,2025-01-14,Card,Delivered
+50130,1157,2025-01-14,Mobile Wallet,Delivered
+50131,1143,2025-01-15,Bank Transfer,Delivered
+50132,1461,2025-01-15,Mobile Wallet,Delivered
+50133,1099,2025-01-15,Card,Delivered
+50134,1158,2025-01-15,Mobile Wallet,Delivered
+50135,1450,2025-01-15,Card,Delivered
+50136,1493,2025-01-15,Card,Cancelled
+50137,1119,2025-01-15,Card,Delivered
+50138,1449,2025-01-16,Mobile Wallet,Cancelled
+50139,1315,2025-01-16,Cash on Delivery,Delivered
+50140,1459,2025-01-16,Cash on Delivery,Cancelled
+50141,1086,2025-01-16,Cash on Delivery,Delivered
+50142,1055,2025-01-16,Card,Delivered
+50143,1465,2025-01-16,Mobile Wallet,Delivered
+50144,1245,2025-01-16,Card,Delivered
+50145,1083,2025-01-17,Cash on Delivery,Delivered
+50146,1438,2025-01-17,Mobile Wallet,Delivered
+50147,1499,2025-01-17,Card,Returned
+50148,1433,2025-01-17,Card,Delivered
+50149,1048,2025-01-17,Card,Delivered
+50150,1321,2025-01-17,Bank Transfer,Delivered
+50151,1394,2025-01-17,Card,Delivered
+50152,1067,2025-01-17,Cash on Delivery,Delivered
+50153,1536,2025-01-17,Mobile Wallet,Delivered
+50154,1118,2025-01-18,Cash on Delivery,Returned
+50155,1367,2025-01-18,Cash on Delivery,Delivered
+50156,1189,2025-01-18,Cash on Delivery,Delivered
+50157,1540,2025-01-18,Card,Delivered
+50158,1292,2025-01-18,Cash on Delivery,Returned
+50159,1454,2025-01-18,Bank Transfer,Delivered
+50160,1012,2025-01-18,Bank Transfer,Delivered
+50161,1332,2025-01-18,Cash on Delivery,Delivered
+50162,1164,2025-01-19,Cash on Delivery,Returned
+50163,1356,2025-01-19,Cash on Delivery,Delivered
+50164,1217,2025-01-19,Card,Delivered
+50165,1200,2025-01-19,Mobile Wallet,Delivered
+50166,1261,2025-01-19,Card,Delivered
+50167,1273,2025-01-19,Mobile Wallet,Delivered
+50168,1420,2025-01-19,Bank Transfer,Delivered
+50169,1432,2025-01-19,Cash on Delivery,Returned
+50170,1127,2025-01-19,Cash on Delivery,Delivered
+50171,1513,2025-01-20,Mobile Wallet,Delivered
+50172,1527,2025-01-20,Bank Transfer,Delivered
+50173,1360,2025-01-20,Bank Transfer,Delivered
+50174,1557,2025-01-20,Card,Delivered
+50175,1103,2025-01-20,Card,Delivered
+50176,1541,2025-01-20,Cash on Delivery,Delivered
+50177,1234,2025-01-20,Cash on Delivery,Delivered
+50178,1071,2025-01-21,Cash on Delivery,Delivered
+50179,1245,2025-01-21,Cash on Delivery,Delivered
+50180,1445,2025-01-21,Card,Delivered
+50181,1335,2025-01-21,Card,Delivered
+50182,1546,2025-01-21,Card,Delivered
+50183,1330,2025-01-21,Cash on Delivery,Delivered
+50184,1392,2025-01-21,Cash on Delivery,Delivered
+50185,1454,2025-01-21,Cash on Delivery,Delivered
+50186,1376,2025-01-22,Mobile Wallet,Returned
+50187,1149,2025-01-22,Card,Delivered
+50188,1334,2025-01-22,Card,Delivered
+50189,1524,2025-01-23,Cash on Delivery,Delivered
+50190,1189,2025-01-23,Card,Delivered
+50191,1149,2025-01-24,Card,Cancelled
+50192,1015,2025-01-24,Cash on Delivery,Delivered
+50193,1046,2025-01-24,Mobile Wallet,Delivered
+50194,1103,2025-01-24,Cash on Delivery,Delivered
+50195,1025,2025-01-24,Bank Transfer,Delivered
+50196,1290,2025-01-24,Card,Delivered
+50197,1375,2025-01-24,Mobile Wallet,Delivered
+50198,1217,2025-01-24,Mobile Wallet,Delivered
+50199,1397,2025-01-24,Mobile Wallet,Returned
+50200,1443,2025-01-24,Cash on Delivery,Delivered
+50201,1083,2025-01-24,Bank Transfer,Delivered
+50202,1370,2025-01-24,Mobile Wallet,Delivered
+50203,1054,2025-01-25,Mobile Wallet,Returned
+50204,1217,2025-01-25,Bank Transfer,Delivered
+50205,1435,2025-01-25,Cash on Delivery,Delivered
+50206,1189,2025-01-25,Card,Delivered
+50207,1175,2025-01-25,Cash on Delivery,Delivered
+50208,1197,2025-01-25,Card,Cancelled
+50209,1527,2025-01-25,Cash on Delivery,Delivered
+50210,1364,2025-01-25,Cash on Delivery,Delivered
+50211,1372,2025-01-25,Card,Delivered
+50212,1448,2025-01-25,Bank Transfer,Delivered
+50213,1409,2025-01-26,Cash on Delivery,Delivered
+50214,1392,2025-01-26,Cash on Delivery,Delivered
+50215,1344,2025-01-26,Cash on Delivery,Cancelled
+50216,1124,2025-01-26,Cash on Delivery,Delivered
+50217,1469,2025-01-26,Cash on Delivery,Delivered
+50218,1068,2025-01-26,Cash on Delivery,Delivered
+50219,1444,2025-01-26,Cash on Delivery,Returned
+50220,1077,2025-01-26,Cash on Delivery,Delivered
+50221,1263,2025-01-26,Bank Transfer,Delivered
+50222,1083,2025-01-26,Bank Transfer,Delivered
+50223,1427,2025-01-27,Card,Returned
+50224,1360,2025-01-27,Cash on Delivery,Delivered
+50225,1510,2025-01-27,Mobile Wallet,Delivered
+50226,1156,2025-01-27,Cash on Delivery,Cancelled
+50227,1329,2025-01-27,Card,Delivered
+50228,1127,2025-01-27,Card,Delivered
+50229,1246,2025-01-27,Cash on Delivery,Delivered
+50230,1321,2025-01-27,Cash on Delivery,Returned
+50231,1540,2025-01-27,Card,Delivered
+50232,1050,2025-01-27,Cash on Delivery,Delivered
+50233,1176,2025-01-28,Card,Delivered
+50234,1072,2025-01-28,Cash on Delivery,Delivered
+50235,1180,2025-01-28,Cash on Delivery,Delivered
+50236,1008,2025-01-28,Cash on Delivery,Delivered
+50237,1083,2025-01-28,Cash on Delivery,Delivered
+50238,1546,2025-01-28,Card,Delivered
+50239,1069,2025-01-29,Card,Delivered
+50240,1013,2025-01-29,Cash on Delivery,Delivered
+50241,1276,2025-01-29,Cash on Delivery,Delivered
+50242,1499,2025-01-29,Bank Transfer,Delivered
+50243,1248,2025-01-29,Cash on Delivery,Delivered
+50244,1499,2025-01-29,Bank Transfer,Delivered
+50245,1300,2025-01-29,Cash on Delivery,Delivered
+50246,1172,2025-01-29,Cash on Delivery,Cancelled
+50247,1452,2025-01-29,Mobile Wallet,Returned
+50248,1168,2025-01-29,Mobile Wallet,Delivered
+50249,1019,2025-01-29,Cash on Delivery,Delivered
+50250,1218,2025-01-30,Bank Transfer,Cancelled
+50251,1122,2025-01-30,Cash on Delivery,Delivered
+50252,1048,2025-01-30,Mobile Wallet,Delivered
+50253,1115,2025-01-30,Bank Transfer,Delivered
+50254,1048,2025-01-30,Card,Delivered
+50255,1145,2025-01-30,Card,Delivered
+50256,1312,2025-01-30,Card,Delivered
+50257,1360,2025-01-30,Cash on Delivery,Delivered
+50258,1510,2025-01-30,Cash on Delivery,Delivered
+50259,1055,2025-01-30,Bank Transfer,Delivered
+50260,1135,2025-01-30,Bank Transfer,Returned
+50261,1232,2025-01-30,Bank Transfer,Delivered
+50262,1525,2025-01-31,Bank Transfer,Delivered
+50263,1147,2025-01-31,Mobile Wallet,Delivered
+50264,1275,2025-01-31,Mobile Wallet,Delivered
+50265,1118,2025-01-31,Cash on Delivery,Delivered
+50266,1546,2025-01-31,Card,Delivered
+50267,1361,2025-01-31,Mobile Wallet,Delivered
+50268,1289,2025-01-31,Card,Delivered
+50269,1225,2025-01-31,Mobile Wallet,Delivered
+50270,1498,2025-01-31,Card,Delivered
+50271,1558,2025-01-31,Cash on Delivery,Delivered
+50272,1408,2025-01-31,Card,Delivered
+50273,1332,2025-01-31,Card,Delivered
+50274,1532,2025-02-01,Card,Delivered
+50275,1546,2025-02-01,Card,Delivered
+50276,1070,2025-02-01,Cash on Delivery,Delivered
+50277,1490,2025-02-01,Cash on Delivery,Returned
+50278,1415,2025-02-01,Card,Cancelled
+50279,1443,2025-02-01,Cash on Delivery,Cancelled
+50280,1315,2025-02-01,Cash on Delivery,Delivered
+50281,1539,2025-02-01,Mobile Wallet,Delivered
+50282,1358,2025-02-02,Cash on Delivery,Delivered
+50283,1315,2025-02-02,Card,Delivered
+50284,1454,2025-02-02,Card,Delivered
+50285,1026,2025-02-02,Mobile Wallet,Delivered
+50286,1205,2025-02-02,Cash on Delivery,Delivered
+50287,1425,2025-02-02,Card,Delivered
+50288,1024,2025-02-02,Mobile Wallet,Delivered
+50289,1151,2025-02-02,Cash on Delivery,Delivered
+50290,1285,2025-02-02,Cash on Delivery,Delivered
+50291,1436,2025-02-03,Cash on Delivery,Delivered
+50292,1375,2025-02-03,Cash on Delivery,Delivered
+50293,1448,2025-02-03,Cash on Delivery,Delivered
+50294,1552,2025-02-03,Cash on Delivery,Delivered
+50295,1347,2025-02-03,Cash on Delivery,Delivered
+50296,1360,2025-02-03,Mobile Wallet,Delivered
+50297,1139,2025-02-03,Cash on Delivery,Returned
+50298,1480,2025-02-03,Card,Delivered
+50299,1007,2025-02-03,Bank Transfer,Delivered
+50300,1374,2025-02-03,Cash on Delivery,Delivered
+50301,1032,2025-02-04,Cash on Delivery,Delivered
+50302,1331,2025-02-04,Card,Delivered
+50303,1454,2025-02-04,Cash on Delivery,Delivered
+50304,1536,2025-02-04,Cash on Delivery,Delivered
+50305,1166,2025-02-04,Cash on Delivery,Delivered
+50306,1421,2025-02-04,Cash on Delivery,Delivered
+50307,1028,2025-02-05,Cash on Delivery,Delivered
+50308,1469,2025-02-05,Cash on Delivery,Delivered
+50309,1532,2025-02-05,Mobile Wallet,Delivered
+50310,1495,2025-02-05,Cash on Delivery,Returned
+50311,1379,2025-02-05,Card,Delivered
+50312,1298,2025-02-05,Card,Delivered
+50313,1154,2025-02-05,Bank Transfer,Returned
+50314,1146,2025-02-05,Cash on Delivery,Cancelled
+50315,1124,2025-02-06,Cash on Delivery,Delivered
+50316,1151,2025-02-06,Mobile Wallet,Delivered
+50317,1273,2025-02-06,Bank Transfer,Delivered
+50318,1422,2025-02-06,Card,Delivered
+50319,1409,2025-02-06,Card,Delivered
+50320,1449,2025-02-06,Bank Transfer,Delivered
+50321,1375,2025-02-06,Bank Transfer,Delivered
+50322,1424,2025-02-06,Bank Transfer,Delivered
+50323,1336,2025-02-06,Mobile Wallet,Delivered
+50324,1152,2025-02-06,Mobile Wallet,Delivered
+50325,1393,2025-02-06,Cash on Delivery,Delivered
+50326,1549,2025-02-06,Bank Transfer,Delivered
+50327,1480,2025-02-06,Cash on Delivery,Returned
+50328,1152,2025-02-06,Cash on Delivery,Delivered
+50329,1358,2025-02-06,Card,Cancelled
+50330,1126,2025-02-06,Mobile Wallet,Delivered
+50331,1176,2025-02-06,Bank Transfer,Returned
+50332,1321,2025-02-07,Bank Transfer,Delivered
+50333,1558,2025-02-07,Card,Delivered
+50334,1532,2025-02-07,Card,Cancelled
+50335,1008,2025-02-07,Cash on Delivery,Delivered
+50336,1492,2025-02-07,Mobile Wallet,Delivered
+50337,1537,2025-02-07,Mobile Wallet,Delivered
+50338,1452,2025-02-07,Mobile Wallet,Delivered
+50339,1149,2025-02-07,Cash on Delivery,Delivered
+50340,1340,2025-02-08,Cash on Delivery,Delivered
+50341,1349,2025-02-08,Cash on Delivery,Delivered
+50342,1332,2025-02-08,Cash on Delivery,Delivered
+50343,1113,2025-02-08,Card,Delivered
+50344,1183,2025-02-08,Card,Delivered
+50345,1454,2025-02-08,Cash on Delivery,Delivered
+50346,1151,2025-02-08,Card,Delivered
+50347,1103,2025-02-08,Card,Delivered
+50348,1107,2025-02-08,Bank Transfer,Delivered
+50349,1404,2025-02-08,Cash on Delivery,Delivered
+50350,1542,2025-02-09,Cash on Delivery,Delivered
+50351,1111,2025-02-09,Card,Delivered
+50352,1252,2025-02-09,Card,Delivered
+50353,1154,2025-02-09,Card,Cancelled
+50354,1137,2025-02-09,Cash on Delivery,Delivered
+50355,1007,2025-02-09,Cash on Delivery,Delivered
+50356,1499,2025-02-09,Cash on Delivery,Delivered
+50357,1158,2025-02-09,Cash on Delivery,Delivered
+50358,1397,2025-02-09,Bank Transfer,Delivered
+50359,1513,2025-02-09,Mobile Wallet,Delivered
+50360,1252,2025-02-10,Mobile Wallet,Delivered
+50361,1045,2025-02-10,Bank Transfer,Returned
+50362,1533,2025-02-10,Mobile Wallet,Delivered
+50363,1510,2025-02-10,Cash on Delivery,Delivered
+50364,1062,2025-02-10,Cash on Delivery,Delivered
+50365,1195,2025-02-10,Cash on Delivery,Delivered
+50366,1455,2025-02-10,Cash on Delivery,Delivered
+50367,1084,2025-02-10,Cash on Delivery,Delivered
+50368,1288,2025-02-10,Mobile Wallet,Cancelled
+50369,1330,2025-02-10,Bank Transfer,Delivered
+50370,1166,2025-02-10,Cash on Delivery,Delivered
+50371,1462,2025-02-10,Cash on Delivery,Delivered
+50372,1327,2025-02-10,Cash on Delivery,Delivered
+50373,1473,2025-02-11,Cash on Delivery,Delivered
+50374,1393,2025-02-11,Cash on Delivery,Delivered
+50375,1233,2025-02-11,Card,Delivered
+50376,1084,2025-02-11,Cash on Delivery,Delivered
+50377,1360,2025-02-11,Card,Delivered
+50378,1190,2025-02-11,Cash on Delivery,Delivered
+50379,1274,2025-02-11,Cash on Delivery,Delivered
+50380,1072,2025-02-11,Cash on Delivery,Cancelled
+50381,1442,2025-02-11,Cash on Delivery,Delivered
+50382,1458,2025-02-11,Cash on Delivery,Delivered
+50383,1546,2025-02-11,Card,Delivered
+50384,1343,2025-02-11,Card,Delivered
+50385,1120,2025-02-12,Card,Delivered
+50386,1510,2025-02-12,Card,Delivered
+50387,1008,2025-02-12,Card,Delivered
+50388,1232,2025-02-12,Mobile Wallet,Cancelled
+50389,1210,2025-02-12,Card,Delivered
+50390,1315,2025-02-12,Cash on Delivery,Delivered
+50391,1183,2025-02-13,Bank Transfer,Delivered
+50392,1257,2025-02-13,Mobile Wallet,Cancelled
+50393,1374,2025-02-13,Cash on Delivery,Delivered
+50394,1305,2025-02-13,Cash on Delivery,Delivered
+50395,1008,2025-02-13,Cash on Delivery,Delivered
+50396,1084,2025-02-13,Bank Transfer,Returned
+50397,1014,2025-02-13,Cash on Delivery,Delivered
+50398,1539,2025-02-13,Cash on Delivery,Delivered
+50399,1156,2025-02-13,Cash on Delivery,Delivered
+50400,1485,2025-02-13,Cash on Delivery,Delivered
+50401,1306,2025-02-13,Card,Delivered
+50402,1320,2025-02-13,Cash on Delivery,Delivered
+50403,1099,2025-02-13,Card,Delivered
+50404,1048,2025-02-13,Mobile Wallet,Delivered
+50405,1295,2025-02-13,Cash on Delivery,Delivered
+50406,1124,2025-02-13,Cash on Delivery,Returned
+50407,1546,2025-02-13,Cash on Delivery,Delivered
+50408,1421,2025-02-13,Bank Transfer,Delivered
+50409,1054,2025-02-13,Card,Delivered
+50410,1176,2025-02-13,Cash on Delivery,Delivered
+50411,1394,2025-02-14,Cash on Delivery,Delivered
+50412,1382,2025-02-14,Cash on Delivery,Delivered
+50413,1345,2025-02-14,Cash on Delivery,Delivered
+50414,1532,2025-02-14,Cash on Delivery,Delivered
+50415,1030,2025-02-14,Cash on Delivery,Delivered
+50416,1493,2025-02-14,Bank Transfer,Delivered
+50417,1332,2025-02-14,Cash on Delivery,Returned
+50418,1454,2025-02-14,Bank Transfer,Delivered
+50419,1046,2025-02-15,Bank Transfer,Delivered
+50420,1066,2025-02-15,Cash on Delivery,Delivered
+50421,1453,2025-02-15,Card,Cancelled
+50422,1395,2025-02-15,Bank Transfer,Delivered
+50423,1154,2025-02-15,Cash on Delivery,Cancelled
+50424,1229,2025-02-15,Mobile Wallet,Delivered
+50425,1435,2025-02-15,Cash on Delivery,Delivered
+50426,1420,2025-02-15,Card,Cancelled
+50427,1409,2025-02-15,Card,Cancelled
+50428,1539,2025-02-15,Card,Delivered
+50429,1485,2025-02-15,Cash on Delivery,Delivered
+50430,1336,2025-02-15,Mobile Wallet,Delivered
+50431,1455,2025-02-15,Cash on Delivery,Delivered
+50432,1422,2025-02-15,Mobile Wallet,Delivered
+50433,1330,2025-02-15,Cash on Delivery,Delivered
+50434,1093,2025-02-15,Mobile Wallet,Delivered
+50435,1358,2025-02-15,Cash on Delivery,Delivered
+50436,1347,2025-02-15,Cash on Delivery,Delivered
+50437,1095,2025-02-15,Bank Transfer,Delivered
+50438,1443,2025-02-15,Mobile Wallet,Delivered
+50439,1443,2025-02-15,Cash on Delivery,Delivered
+50440,1459,2025-02-16,Cash on Delivery,Delivered
+50441,1335,2025-02-16,Cash on Delivery,Delivered
+50442,1537,2025-02-16,Cash on Delivery,Delivered
+50443,1096,2025-02-16,Cash on Delivery,Cancelled
+50444,1516,2025-02-16,Bank Transfer,Delivered
+50445,1114,2025-02-16,Card,Delivered
+50446,1193,2025-02-16,Card,Returned
+50447,1048,2025-02-16,Cash on Delivery,Returned
+50448,1161,2025-02-16,Cash on Delivery,Delivered
+50449,1022,2025-02-17,Cash on Delivery,Delivered
+50450,1311,2025-02-17,Cash on Delivery,Returned
+50451,1252,2025-02-17,Card,Delivered
+50452,1334,2025-02-17,Bank Transfer,Delivered
+50453,1432,2025-02-17,Cash on Delivery,Cancelled
+50454,1089,2025-02-18,Card,Delivered
+50455,1510,2025-02-18,Bank Transfer,Delivered
+50456,1137,2025-02-18,Card,Delivered
+50457,1315,2025-02-18,Cash on Delivery,Delivered
+50458,1539,2025-02-18,Cash on Delivery,Returned
+50459,1150,2025-02-18,Card,Delivered
+50460,1475,2025-02-18,Cash on Delivery,Delivered
+50461,1544,2025-02-18,Mobile Wallet,Delivered
+50462,1442,2025-02-18,Mobile Wallet,Delivered
+50463,1524,2025-02-18,Cash on Delivery,Delivered
+50464,1546,2025-02-18,Cash on Delivery,Delivered
+50465,1112,2025-02-19,Cash on Delivery,Delivered
+50466,1459,2025-02-19,Cash on Delivery,Delivered
+50467,1032,2025-02-19,Mobile Wallet,Delivered
+50468,1132,2025-02-19,Bank Transfer,Delivered
+50469,1048,2025-02-19,Cash on Delivery,Delivered
+50470,1447,2025-02-19,Cash on Delivery,Delivered
+50471,1127,2025-02-19,Bank Transfer,Delivered
+50472,1207,2025-02-19,Card,Returned
+50473,1006,2025-02-19,Card,Delivered
+50474,1358,2025-02-19,Card,Delivered
+50475,1337,2025-02-19,Cash on Delivery,Delivered
+50476,1393,2025-02-20,Card,Delivered
+50477,1405,2025-02-20,Cash on Delivery,Delivered
+50478,1036,2025-02-20,Mobile Wallet,Delivered
+50479,1301,2025-02-20,Mobile Wallet,Delivered
+50480,1443,2025-02-20,Card,Delivered
+50481,1443,2025-02-20,Cash on Delivery,Delivered
+50482,1395,2025-02-20,Cash on Delivery,Delivered
+50483,1539,2025-02-20,Bank Transfer,Delivered
+50484,1359,2025-02-20,Card,Delivered
+50485,1452,2025-02-20,Mobile Wallet,Delivered
+50486,1256,2025-02-20,Bank Transfer,Delivered
+50487,1299,2025-02-20,Bank Transfer,Delivered
+50488,1018,2025-02-20,Cash on Delivery,Delivered
+50489,1266,2025-02-21,Cash on Delivery,Returned
+50490,1067,2025-02-21,Bank Transfer,Delivered
+50491,1289,2025-02-21,Mobile Wallet,Delivered
+50492,1118,2025-02-21,Mobile Wallet,Delivered
+50493,1007,2025-02-21,Cash on Delivery,Delivered
+50494,1301,2025-02-21,Mobile Wallet,Returned
+50495,1335,2025-02-21,Cash on Delivery,Delivered
+50496,1560,2025-02-21,Card,Delivered
+50497,1542,2025-02-21,Mobile Wallet,Delivered
+50498,1332,2025-02-22,Cash on Delivery,Delivered
+50499,1360,2025-02-22,Cash on Delivery,Delivered
+50500,1455,2025-02-22,Bank Transfer,Delivered
+50501,1372,2025-02-22,Mobile Wallet,Delivered
+50502,1004,2025-02-22,Mobile Wallet,Delivered
+50503,1276,2025-02-22,Bank Transfer,Delivered
+50504,1387,2025-02-22,Card,Delivered
+50505,1279,2025-02-22,Cash on Delivery,Delivered
+50506,1332,2025-02-23,Cash on Delivery,Delivered
+50507,1553,2025-02-23,Cash on Delivery,Delivered
+50508,1184,2025-02-23,Cash on Delivery,Delivered
+50509,1062,2025-02-23,Cash on Delivery,Delivered
+50510,1186,2025-02-23,Mobile Wallet,Delivered
+50511,1070,2025-02-23,Bank Transfer,Delivered
+50512,1083,2025-02-23,Cash on Delivery,Delivered
+50513,1433,2025-02-23,Cash on Delivery,Delivered
+50514,1390,2025-02-23,Cash on Delivery,Delivered
+50515,1183,2025-02-23,Cash on Delivery,Delivered
+50516,1409,2025-02-23,Mobile Wallet,Returned
+50517,1553,2025-02-24,Cash on Delivery,Delivered
+50518,1539,2025-02-24,Mobile Wallet,Delivered
+50519,1315,2025-02-24,Bank Transfer,Delivered
+50520,1254,2025-02-24,Mobile Wallet,Delivered
+50521,1330,2025-02-24,Cash on Delivery,Delivered
+50522,1312,2025-02-24,Cash on Delivery,Delivered
+50523,1147,2025-02-24,Bank Transfer,Delivered
+50524,1435,2025-02-24,Bank Transfer,Delivered
+50525,1447,2025-02-24,Card,Returned
+50526,1332,2025-02-24,Cash on Delivery,Delivered
+50527,1326,2025-02-24,Bank Transfer,Delivered
+50528,1478,2025-02-25,Mobile Wallet,Delivered
+50529,1070,2025-02-25,Cash on Delivery,Cancelled
+50530,1086,2025-02-25,Cash on Delivery,Delivered
+50531,1270,2025-02-25,Cash on Delivery,Delivered
+50532,1372,2025-02-25,Bank Transfer,Delivered
+50533,1527,2025-02-25,Bank Transfer,Delivered
+50534,1385,2025-02-25,Mobile Wallet,Cancelled
+50535,1222,2025-02-25,Cash on Delivery,Delivered
+50536,1061,2025-02-25,Mobile Wallet,Delivered
+50537,1125,2025-02-25,Mobile Wallet,Delivered
+50538,1166,2025-02-25,Mobile Wallet,Delivered
+50539,1544,2025-02-26,Cash on Delivery,Delivered
+50540,1521,2025-02-26,Cash on Delivery,Delivered
+50541,1374,2025-02-26,Card,Delivered
+50542,1493,2025-02-26,Cash on Delivery,Delivered
+50543,1536,2025-02-26,Card,Delivered
+50544,1445,2025-02-26,Cash on Delivery,Delivered
+50545,1315,2025-02-26,Cash on Delivery,Delivered
+50546,1503,2025-02-26,Cash on Delivery,Returned
+50547,1301,2025-02-26,Card,Delivered
+50548,1015,2025-02-26,Bank Transfer,Delivered
+50549,1288,2025-02-27,Card,Delivered
+50550,1442,2025-02-27,Bank Transfer,Delivered
+50551,1332,2025-02-27,Cash on Delivery,Delivered
+50552,1398,2025-02-27,Cash on Delivery,Delivered
+50553,1498,2025-02-27,Card,Delivered
+50554,1046,2025-02-28,Cash on Delivery,Cancelled
+50555,1038,2025-02-28,Cash on Delivery,Delivered
+50556,1325,2025-02-28,Bank Transfer,Delivered
+50557,1233,2025-02-28,Card,Delivered
+50558,1205,2025-02-28,Cash on Delivery,Cancelled
+50559,1139,2025-02-28,Bank Transfer,Cancelled
+50560,1493,2025-02-28,Card,Delivered
+50561,1539,2025-02-28,Mobile Wallet,Delivered
+50562,1245,2025-03-01,Cash on Delivery,Delivered
+50563,1281,2025-03-01,Cash on Delivery,Cancelled
+50564,1200,2025-03-01,Card,Returned
+50565,1070,2025-03-01,Cash on Delivery,Delivered
+50566,1337,2025-03-01,Card,Delivered
+50567,1232,2025-03-01,Mobile Wallet,Delivered
+50568,1492,2025-03-01,Cash on Delivery,Delivered
+50569,1048,2025-03-01,Cash on Delivery,Delivered
+50570,1361,2025-03-02,Bank Transfer,Delivered
+50571,1036,2025-03-02,Card,Delivered
+50572,1344,2025-03-02,Cash on Delivery,Delivered
+50573,1367,2025-03-02,Card,Delivered
+50574,1150,2025-03-02,Bank Transfer,Delivered
+50575,1083,2025-03-02,Card,Delivered
+50576,1162,2025-03-02,Cash on Delivery,Delivered
+50577,1190,2025-03-02,Card,Delivered
+50578,1475,2025-03-02,Cash on Delivery,Delivered
+50579,1125,2025-03-02,Cash on Delivery,Delivered
+50580,1284,2025-03-02,Card,Delivered
+50581,1537,2025-03-02,Cash on Delivery,Delivered
+50582,1361,2025-03-02,Card,Delivered
+50583,1442,2025-03-02,Card,Delivered
+50584,1005,2025-03-03,Card,Delivered
+50585,1232,2025-03-03,Cash on Delivery,Delivered
+50586,1025,2025-03-03,Cash on Delivery,Delivered
+50587,1385,2025-03-03,Card,Delivered
+50588,1546,2025-03-03,Mobile Wallet,Delivered
+50589,1025,2025-03-03,Cash on Delivery,Delivered
+50590,1368,2025-03-03,Mobile Wallet,Delivered
+50591,1345,2025-03-04,Cash on Delivery,Delivered
+50592,1092,2025-03-04,Card,Delivered
+50593,1520,2025-03-04,Cash on Delivery,Returned
+50594,1526,2025-03-04,Cash on Delivery,Delivered
+50595,1098,2025-03-04,Cash on Delivery,Delivered
+50596,1233,2025-03-04,Cash on Delivery,Delivered
+50597,1337,2025-03-04,Mobile Wallet,Delivered
+50598,1504,2025-03-04,Cash on Delivery,Delivered
+50599,1341,2025-03-04,Cash on Delivery,Delivered
+50600,1025,2025-03-04,Mobile Wallet,Delivered
+50601,1005,2025-03-04,Card,Delivered
+50602,1529,2025-03-04,Cash on Delivery,Delivered
+50603,1553,2025-03-05,Card,Delivered
+50604,1445,2025-03-05,Card,Delivered
+50605,1339,2025-03-05,Card,Delivered
+50606,1187,2025-03-05,Cash on Delivery,Delivered
+50607,1008,2025-03-05,Mobile Wallet,Delivered
+50608,1227,2025-03-05,Bank Transfer,Delivered
+50609,1365,2025-03-05,Cash on Delivery,Delivered
+50610,1151,2025-03-06,Mobile Wallet,Delivered
+50611,1330,2025-03-06,Cash on Delivery,Delivered
+50612,1008,2025-03-06,Card,Delivered
+50613,1025,2025-03-06,Cash on Delivery,Delivered
+50614,1032,2025-03-06,Cash on Delivery,Delivered
+50615,1365,2025-03-06,Mobile Wallet,Delivered
+50616,1303,2025-03-06,Card,Returned
+50617,1085,2025-03-07,Cash on Delivery,Delivered
+50618,1468,2025-03-07,Mobile Wallet,Delivered
+50619,1395,2025-03-07,Card,Delivered
+50620,1103,2025-03-07,Card,Delivered
+50621,1143,2025-03-07,Cash on Delivery,Cancelled
+50622,1459,2025-03-07,Mobile Wallet,Delivered
+50623,1084,2025-03-07,Bank Transfer,Delivered
+50624,1019,2025-03-07,Bank Transfer,Delivered
+50625,1160,2025-03-07,Card,Delivered
+50626,1067,2025-03-07,Card,Delivered
+50627,1359,2025-03-08,Cash on Delivery,Delivered
+50628,1166,2025-03-08,Card,Delivered
+50629,1338,2025-03-08,Mobile Wallet,Delivered
+50630,1433,2025-03-08,Mobile Wallet,Delivered
+50631,1168,2025-03-08,Cash on Delivery,Delivered
+50632,1520,2025-03-08,Mobile Wallet,Delivered
+50633,1546,2025-03-08,Mobile Wallet,Cancelled
+50634,1331,2025-03-08,Mobile Wallet,Delivered
+50635,1288,2025-03-08,Cash on Delivery,Returned
+50636,1046,2025-03-08,Mobile Wallet,Delivered
+50637,1361,2025-03-08,Cash on Delivery,Delivered
+50638,1560,2025-03-08,Cash on Delivery,Delivered
+50639,1312,2025-03-08,Card,Delivered
+50640,1137,2025-03-09,Cash on Delivery,Delivered
+50641,1083,2025-03-09,Bank Transfer,Delivered
+50642,1332,2025-03-09,Cash on Delivery,Delivered
+50643,1004,2025-03-09,Cash on Delivery,Delivered
+50644,1085,2025-03-09,Card,Delivered
+50645,1083,2025-03-09,Cash on Delivery,Delivered
+50646,1513,2025-03-09,Card,Delivered
+50647,1400,2025-03-09,Cash on Delivery,Delivered
+50648,1437,2025-03-09,Mobile Wallet,Delivered
+50649,1289,2025-03-09,Bank Transfer,Delivered
+50650,1397,2025-03-09,Card,Returned
+50651,1289,2025-03-09,Cash on Delivery,Delivered
+50652,1224,2025-03-09,Cash on Delivery,Delivered
+50653,1081,2025-03-10,Cash on Delivery,Delivered
+50654,1344,2025-03-10,Mobile Wallet,Delivered
+50655,1270,2025-03-10,Mobile Wallet,Delivered
+50656,1281,2025-03-10,Cash on Delivery,Delivered
+50657,1510,2025-03-10,Card,Delivered
+50658,1514,2025-03-10,Mobile Wallet,Delivered
+50659,1225,2025-03-11,Cash on Delivery,Delivered
+50660,1197,2025-03-11,Mobile Wallet,Delivered
+50661,1274,2025-03-11,Cash on Delivery,Delivered
+50662,1195,2025-03-11,Cash on Delivery,Delivered
+50663,1245,2025-03-11,Card,Delivered
+50664,1067,2025-03-11,Cash on Delivery,Delivered
+50665,1008,2025-03-11,Cash on Delivery,Delivered
+50666,1370,2025-03-11,Mobile Wallet,Delivered
+50667,1284,2025-03-12,Card,Delivered
+50668,1249,2025-03-12,Cash on Delivery,Delivered
+50669,1347,2025-03-12,Cash on Delivery,Delivered
+50670,1083,2025-03-12,Cash on Delivery,Delivered
+50671,1492,2025-03-12,Cash on Delivery,Delivered
+50672,1043,2025-03-12,Cash on Delivery,Delivered
+50673,1349,2025-03-12,Cash on Delivery,Delivered
+50674,1083,2025-03-12,Card,Delivered
+50675,1492,2025-03-12,Cash on Delivery,Delivered
+50676,1546,2025-03-12,Card,Delivered
+50677,1195,2025-03-12,Cash on Delivery,Delivered
+50678,1146,2025-03-12,Cash on Delivery,Delivered
+50679,1510,2025-03-13,Mobile Wallet,Delivered
+50680,1552,2025-03-13,Card,Delivered
+50681,1443,2025-03-13,Mobile Wallet,Cancelled
+50682,1184,2025-03-13,Cash on Delivery,Delivered
+50683,1113,2025-03-13,Card,Delivered
+50684,1408,2025-03-13,Card,Delivered
+50685,1422,2025-03-13,Mobile Wallet,Delivered
+50686,1053,2025-03-13,Cash on Delivery,Delivered
+50687,1315,2025-03-13,Cash on Delivery,Delivered
+50688,1264,2025-03-13,Bank Transfer,Delivered
+50689,1290,2025-03-13,Cash on Delivery,Delivered
+50690,1320,2025-03-13,Cash on Delivery,Cancelled
+50691,1315,2025-03-13,Cash on Delivery,Delivered
+50692,1315,2025-03-14,Card,Cancelled
+50693,1334,2025-03-14,Bank Transfer,Delivered
+50694,1067,2025-03-14,Card,Delivered
+50695,1264,2025-03-14,Cash on Delivery,Delivered
+50696,1381,2025-03-14,Bank Transfer,Delivered
+50697,1359,2025-03-14,Bank Transfer,Delivered
+50698,1459,2025-03-15,Card,Delivered
+50699,1227,2025-03-15,Bank Transfer,Delivered
+50700,1314,2025-03-15,Card,Delivered
+50701,1034,2025-03-15,Card,Delivered
+50702,1192,2025-03-15,Card,Delivered
+50703,1351,2025-03-15,Mobile Wallet,Delivered
+50704,1455,2025-03-15,Cash on Delivery,Delivered
+50705,1220,2025-03-15,Cash on Delivery,Delivered
+50706,1285,2025-03-16,Mobile Wallet,Delivered
+50707,1062,2025-03-16,Cash on Delivery,Delivered
+50708,1036,2025-03-16,Cash on Delivery,Delivered
+50709,1043,2025-03-16,Cash on Delivery,Delivered
+50710,1121,2025-03-16,Cash on Delivery,Delivered
+50711,1048,2025-03-16,Cash on Delivery,Delivered
+50712,1235,2025-03-16,Cash on Delivery,Returned
+50713,1127,2025-03-16,Mobile Wallet,Cancelled
+50714,1056,2025-03-16,Cash on Delivery,Delivered
+50715,1156,2025-03-16,Card,Delivered
+50716,1296,2025-03-16,Cash on Delivery,Delivered
+50717,1232,2025-03-16,Cash on Delivery,Delivered
+50718,1460,2025-03-16,Cash on Delivery,Delivered
+50719,1104,2025-03-17,Cash on Delivery,Delivered
+50720,1015,2025-03-17,Cash on Delivery,Delivered
+50721,1357,2025-03-17,Cash on Delivery,Returned
+50722,1495,2025-03-17,Bank Transfer,Delivered
+50723,1156,2025-03-17,Bank Transfer,Delivered
+50724,1164,2025-03-17,Cash on Delivery,Delivered
+50725,1332,2025-03-17,Cash on Delivery,Delivered
+50726,1043,2025-03-17,Card,Returned
+50727,1329,2025-03-17,Mobile Wallet,Delivered
+50728,1528,2025-03-17,Cash on Delivery,Delivered
+50729,1372,2025-03-17,Cash on Delivery,Delivered
+50730,1185,2025-03-18,Cash on Delivery,Delivered
+50731,1099,2025-03-18,Bank Transfer,Returned
+50732,1271,2025-03-18,Cash on Delivery,Delivered
+50733,1353,2025-03-18,Cash on Delivery,Delivered
+50734,1007,2025-03-18,Mobile Wallet,Delivered
+50735,1381,2025-03-18,Cash on Delivery,Delivered
+50736,1160,2025-03-18,Bank Transfer,Cancelled
+50737,1053,2025-03-18,Cash on Delivery,Delivered
+50738,1480,2025-03-18,Mobile Wallet,Delivered
+50739,1162,2025-03-18,Cash on Delivery,Delivered
+50740,1295,2025-03-18,Bank Transfer,Delivered
+50741,1205,2025-03-19,Cash on Delivery,Delivered
+50742,1546,2025-03-19,Cash on Delivery,Cancelled
+50743,1416,2025-03-19,Card,Delivered
+50744,1099,2025-03-19,Cash on Delivery,Delivered
+50745,1033,2025-03-19,Card,Delivered
+50746,1326,2025-03-19,Cash on Delivery,Delivered
+50747,1358,2025-03-19,Mobile Wallet,Delivered
+50748,1418,2025-03-19,Mobile Wallet,Delivered
+50749,1336,2025-03-19,Cash on Delivery,Delivered
+50750,1351,2025-03-20,Cash on Delivery,Delivered
+50751,1439,2025-03-20,Card,Delivered
+50752,1054,2025-03-20,Card,Returned
+50753,1025,2025-03-20,Cash on Delivery,Delivered
+50754,1532,2025-03-20,Cash on Delivery,Delivered
+50755,1422,2025-03-20,Card,Returned
+50756,1070,2025-03-20,Mobile Wallet,Cancelled
+50757,1404,2025-03-20,Cash on Delivery,Delivered
+50758,1094,2025-03-21,Cash on Delivery,Delivered
+50759,1010,2025-03-21,Cash on Delivery,Delivered
+50760,1265,2025-03-21,Card,Delivered
+50761,1152,2025-03-21,Cash on Delivery,Delivered
+50762,1533,2025-03-21,Card,Returned
+50763,1010,2025-03-21,Mobile Wallet,Delivered
+50764,1212,2025-03-21,Bank Transfer,Delivered
+50765,1048,2025-03-21,Cash on Delivery,Delivered
+50766,1126,2025-03-21,Cash on Delivery,Delivered
+50767,1019,2025-03-21,Cash on Delivery,Delivered
+50768,1064,2025-03-21,Bank Transfer,Returned
+50769,1506,2025-03-22,Cash on Delivery,Delivered
+50770,1152,2025-03-22,Cash on Delivery,Delivered
+50771,1505,2025-03-22,Cash on Delivery,Delivered
+50772,1159,2025-03-22,Cash on Delivery,Returned
+50773,1290,2025-03-22,Cash on Delivery,Delivered
+50774,1156,2025-03-22,Card,Delivered
+50775,1514,2025-03-22,Cash on Delivery,Returned
+50776,1546,2025-03-22,Cash on Delivery,Delivered
+50777,1053,2025-03-22,Card,Delivered
+50778,1498,2025-03-22,Cash on Delivery,Returned
+50779,1227,2025-03-22,Cash on Delivery,Delivered
+50780,1133,2025-03-22,Cash on Delivery,Delivered
+50781,1301,2025-03-22,Card,Delivered
+50782,1127,2025-03-22,Mobile Wallet,Delivered
+50783,1062,2025-03-22,Cash on Delivery,Delivered
+50784,1062,2025-03-22,Cash on Delivery,Cancelled
+50785,1067,2025-03-23,Card,Delivered
+50786,1083,2025-03-23,Card,Delivered
+50787,1392,2025-03-23,Cash on Delivery,Delivered
+50788,1021,2025-03-23,Cash on Delivery,Cancelled
+50789,1376,2025-03-23,Card,Delivered
+50790,1048,2025-03-23,Bank Transfer,Returned
+50791,1159,2025-03-23,Cash on Delivery,Delivered
+50792,1232,2025-03-23,Cash on Delivery,Delivered
+50793,1506,2025-03-23,Mobile Wallet,Delivered
+50794,1119,2025-03-23,Mobile Wallet,Delivered
+50795,1521,2025-03-23,Mobile Wallet,Delivered
+50796,1469,2025-03-23,Cash on Delivery,Delivered
+50797,1263,2025-03-23,Cash on Delivery,Delivered
+50798,1281,2025-03-23,Cash on Delivery,Delivered
+50799,1157,2025-03-24,Cash on Delivery,Delivered
+50800,1144,2025-03-24,Mobile Wallet,Delivered
+50801,1045,2025-03-24,Card,Delivered
+50802,1019,2025-03-24,Cash on Delivery,Delivered
+50803,1191,2025-03-24,Mobile Wallet,Delivered
+50804,1469,2025-03-24,Card,Delivered
+50805,1111,2025-03-24,Cash on Delivery,Returned
+50806,1422,2025-03-24,Mobile Wallet,Delivered
+50807,1022,2025-03-25,Cash on Delivery,Delivered
+50808,1315,2025-03-25,Cash on Delivery,Delivered
+50809,1340,2025-03-25,Cash on Delivery,Delivered
+50810,1360,2025-03-25,Cash on Delivery,Delivered
+50811,1195,2025-03-25,Cash on Delivery,Returned
+50812,1347,2025-03-25,Cash on Delivery,Delivered
+50813,1137,2025-03-25,Cash on Delivery,Delivered
+50814,1400,2025-03-25,Cash on Delivery,Cancelled
+50815,1323,2025-03-25,Card,Delivered
+50816,1238,2025-03-25,Card,Delivered
+50817,1284,2025-03-25,Cash on Delivery,Returned
+50818,1514,2025-03-26,Cash on Delivery,Returned
+50819,1172,2025-03-26,Cash on Delivery,Delivered
+50820,1179,2025-03-27,Cash on Delivery,Delivered
+50821,1170,2025-03-27,Cash on Delivery,Delivered
+50822,1019,2025-03-27,Cash on Delivery,Delivered
+50823,1034,2025-03-27,Bank Transfer,Delivered
+50824,1014,2025-03-27,Cash on Delivery,Delivered
+50825,1358,2025-03-27,Cash on Delivery,Delivered
+50826,1151,2025-03-27,Cash on Delivery,Delivered
+50827,1245,2025-03-28,Mobile Wallet,Delivered
+50828,1492,2025-03-28,Mobile Wallet,Delivered
+50829,1227,2025-03-28,Bank Transfer,Delivered
+50830,1450,2025-03-28,Mobile Wallet,Delivered
+50831,1266,2025-03-28,Mobile Wallet,Delivered
+50832,1232,2025-03-28,Bank Transfer,Delivered
+50833,1151,2025-03-28,Mobile Wallet,Delivered
+50834,1455,2025-03-28,Bank Transfer,Delivered
+50835,1202,2025-03-29,Cash on Delivery,Delivered
+50836,1404,2025-03-29,Cash on Delivery,Returned
+50837,1048,2025-03-29,Cash on Delivery,Delivered
+50838,1105,2025-03-29,Cash on Delivery,Delivered
+50839,1526,2025-03-29,Card,Delivered
+50840,1559,2025-03-29,Card,Delivered
+50841,1248,2025-03-29,Mobile Wallet,Delivered
+50842,1515,2025-03-29,Cash on Delivery,Delivered
+50843,1332,2025-03-29,Cash on Delivery,Delivered
+50844,1510,2025-03-29,Card,Delivered
+50845,1458,2025-03-29,Cash on Delivery,Returned
+50846,1546,2025-03-29,Cash on Delivery,Delivered
+50847,1305,2025-03-29,Cash on Delivery,Delivered
+50848,1531,2025-03-29,Cash on Delivery,Delivered
+50849,1167,2025-03-29,Cash on Delivery,Returned
+50850,1472,2025-03-29,Card,Cancelled
+50851,1330,2025-03-29,Card,Delivered
+50852,1475,2025-03-30,Cash on Delivery,Delivered
+50853,1374,2025-03-30,Bank Transfer,Delivered
+50854,1157,2025-03-30,Mobile Wallet,Delivered
+50855,1411,2025-03-30,Cash on Delivery,Delivered
+50856,1248,2025-03-30,Mobile Wallet,Delivered
+50857,1002,2025-03-30,Cash on Delivery,Returned
+50858,1539,2025-03-30,Cash on Delivery,Cancelled
+50859,1544,2025-03-30,Cash on Delivery,Delivered
+50860,1020,2025-03-31,Card,Delivered
+50861,1019,2025-03-31,Cash on Delivery,Delivered
+50862,1077,2025-03-31,Cash on Delivery,Delivered
+50863,1360,2025-03-31,Cash on Delivery,Delivered
+50864,1189,2025-03-31,Cash on Delivery,Delivered
+50865,1262,2025-03-31,Cash on Delivery,Returned
+50866,1067,2025-03-31,Cash on Delivery,Cancelled
+50867,1158,2025-03-31,Cash on Delivery,Delivered
+50868,1546,2025-03-31,Cash on Delivery,Cancelled
+50869,1246,2025-03-31,Cash on Delivery,Cancelled
+50870,1425,2025-03-31,Bank Transfer,Delivered
+50871,1344,2025-04-01,Card,Delivered
+50872,1532,2025-04-01,Card,Cancelled
+50873,1053,2025-04-01,Mobile Wallet,Delivered
+50874,1037,2025-04-01,Mobile Wallet,Delivered
+50875,1444,2025-04-01,Cash on Delivery,Cancelled
+50876,1095,2025-04-01,Cash on Delivery,Delivered
+50877,1081,2025-04-01,Card,Delivered
+50878,1273,2025-04-01,Card,Delivered
+50879,1290,2025-04-01,Cash on Delivery,Delivered
+50880,1152,2025-04-01,Mobile Wallet,Delivered
+50881,1368,2025-04-01,Bank Transfer,Delivered
+50882,1444,2025-04-01,Card,Delivered
+50883,1025,2025-04-01,Cash on Delivery,Delivered
+50884,1455,2025-04-01,Bank Transfer,Delivered
+50885,1462,2025-04-02,Bank Transfer,Delivered
+50886,1385,2025-04-02,Cash on Delivery,Delivered
+50887,1388,2025-04-02,Mobile Wallet,Delivered
+50888,1095,2025-04-02,Mobile Wallet,Delivered
+50889,1542,2025-04-02,Mobile Wallet,Delivered
+50890,1546,2025-04-03,Cash on Delivery,Delivered
+50891,1232,2025-04-03,Cash on Delivery,Delivered
+50892,1308,2025-04-03,Cash on Delivery,Returned
+50893,1444,2025-04-03,Bank Transfer,Delivered
+50894,1442,2025-04-03,Card,Delivered
+50895,1380,2025-04-03,Cash on Delivery,Delivered
+50896,1142,2025-04-03,Cash on Delivery,Delivered
+50897,1008,2025-04-03,Cash on Delivery,Delivered
+50898,1504,2025-04-04,Cash on Delivery,Delivered
+50899,1151,2025-04-04,Cash on Delivery,Delivered
+50900,1124,2025-04-04,Cash on Delivery,Delivered
+50901,1273,2025-04-04,Bank Transfer,Delivered
+50902,1269,2025-04-04,Cash on Delivery,Delivered
+50903,1436,2025-04-04,Mobile Wallet,Delivered
+50904,1103,2025-04-04,Mobile Wallet,Delivered
+50905,1453,2025-04-04,Cash on Delivery,Delivered
+50906,1450,2025-04-05,Bank Transfer,Delivered
+50907,1139,2025-04-05,Bank Transfer,Delivered
+50908,1295,2025-04-05,Bank Transfer,Delivered
+50909,1499,2025-04-05,Cash on Delivery,Delivered
+50910,1271,2025-04-05,Card,Delivered
+50911,1164,2025-04-05,Cash on Delivery,Delivered
+50912,1281,2025-04-05,Mobile Wallet,Returned
+50913,1469,2025-04-05,Cash on Delivery,Delivered
+50914,1103,2025-04-05,Card,Delivered
+50915,1336,2025-04-05,Card,Delivered
+50916,1443,2025-04-05,Cash on Delivery,Delivered
+50917,1398,2025-04-06,Card,Delivered
+50918,1010,2025-04-06,Cash on Delivery,Delivered
+50919,1098,2025-04-06,Mobile Wallet,Delivered
+50920,1315,2025-04-06,Cash on Delivery,Delivered
+50921,1312,2025-04-06,Cash on Delivery,Delivered
+50922,1005,2025-04-06,Card,Delivered
+50923,1296,2025-04-06,Bank Transfer,Delivered
+50924,1172,2025-04-06,Cash on Delivery,Cancelled
+50925,1149,2025-04-06,Cash on Delivery,Delivered
+50926,1008,2025-04-06,Cash on Delivery,Delivered
+50927,1341,2025-04-06,Cash on Delivery,Delivered
+50928,1047,2025-04-06,Cash on Delivery,Delivered
+50929,1415,2025-04-06,Mobile Wallet,Delivered
+50930,1054,2025-04-06,Cash on Delivery,Delivered
+50931,1064,2025-04-06,Mobile Wallet,Delivered
+50932,1511,2025-04-06,Card,Delivered
+50933,1360,2025-04-07,Cash on Delivery,Delivered
+50934,1290,2025-04-07,Cash on Delivery,Delivered
+50935,1317,2025-04-07,Card,Delivered
+50936,1162,2025-04-07,Cash on Delivery,Delivered
+50937,1204,2025-04-07,Cash on Delivery,Cancelled
+50938,1406,2025-04-07,Mobile Wallet,Delivered
+50939,1189,2025-04-07,Cash on Delivery,Delivered
+50940,1332,2025-04-07,Mobile Wallet,Delivered
+50941,1385,2025-04-07,Cash on Delivery,Delivered
+50942,1180,2025-04-07,Cash on Delivery,Returned
+50943,1358,2025-04-07,Bank Transfer,Delivered
+50944,1189,2025-04-07,Cash on Delivery,Delivered
+50945,1008,2025-04-07,Cash on Delivery,Delivered
+50946,1093,2025-04-08,Mobile Wallet,Delivered
+50947,1509,2025-04-08,Mobile Wallet,Delivered
+50948,1184,2025-04-08,Card,Delivered
+50949,1298,2025-04-08,Bank Transfer,Delivered
+50950,1452,2025-04-08,Card,Delivered
+50951,1444,2025-04-08,Bank Transfer,Delivered
+50952,1438,2025-04-08,Bank Transfer,Delivered
+50953,1158,2025-04-08,Bank Transfer,Delivered
+50954,1349,2025-04-08,Cash on Delivery,Delivered
+50955,1421,2025-04-08,Cash on Delivery,Delivered
+50956,1343,2025-04-09,Bank Transfer,Cancelled
+50957,1200,2025-04-09,Cash on Delivery,Delivered
+50958,1374,2025-04-09,Bank Transfer,Delivered
+50959,1156,2025-04-09,Cash on Delivery,Cancelled
+50960,1332,2025-04-09,Card,Delivered
+50961,1402,2025-04-09,Bank Transfer,Delivered
+50962,1300,2025-04-09,Mobile Wallet,Delivered
+50963,1443,2025-04-09,Card,Delivered
+50964,1207,2025-04-09,Cash on Delivery,Delivered
+50965,1329,2025-04-10,Cash on Delivery,Delivered
+50966,1234,2025-04-10,Cash on Delivery,Cancelled
+50967,1541,2025-04-10,Cash on Delivery,Delivered
+50968,1101,2025-04-10,Cash on Delivery,Delivered
+50969,1212,2025-04-10,Bank Transfer,Delivered
+50970,1392,2025-04-10,Card,Delivered
+50971,1459,2025-04-10,Cash on Delivery,Delivered
+50972,1455,2025-04-10,Cash on Delivery,Delivered
+50973,1129,2025-04-10,Cash on Delivery,Delivered
+50974,1390,2025-04-10,Cash on Delivery,Delivered
+50975,1019,2025-04-10,Card,Delivered
+50976,1393,2025-04-10,Mobile Wallet,Delivered
+50977,1273,2025-04-11,Card,Delivered
+50978,1427,2025-04-11,Cash on Delivery,Delivered
+50979,1072,2025-04-11,Cash on Delivery,Delivered
+50980,1196,2025-04-11,Cash on Delivery,Delivered
+50981,1431,2025-04-11,Mobile Wallet,Delivered
+50982,1046,2025-04-11,Mobile Wallet,Delivered
+50983,1444,2025-04-11,Bank Transfer,Delivered
+50984,1137,2025-04-11,Bank Transfer,Delivered
+50985,1558,2025-04-12,Mobile Wallet,Delivered
+50986,1448,2025-04-12,Bank Transfer,Delivered
+50987,1427,2025-04-12,Cash on Delivery,Delivered
+50988,1036,2025-04-12,Bank Transfer,Delivered
+50989,1179,2025-04-12,Mobile Wallet,Delivered
+50990,1397,2025-04-12,Bank Transfer,Delivered
+50991,1090,2025-04-12,Cash on Delivery,Delivered
+50992,1495,2025-04-12,Cash on Delivery,Delivered
+50993,1537,2025-04-12,Cash on Delivery,Delivered
+50994,1039,2025-04-12,Cash on Delivery,Delivered
+50995,1374,2025-04-12,Card,Returned
+50996,1525,2025-04-12,Mobile Wallet,Delivered
+50997,1094,2025-04-12,Cash on Delivery,Delivered
+50998,1168,2025-04-12,Bank Transfer,Delivered
+50999,1359,2025-04-12,Bank Transfer,Delivered
+51000,1395,2025-04-12,Mobile Wallet,Delivered
+51001,1421,2025-04-12,Cash on Delivery,Delivered
+51002,1232,2025-04-13,Cash on Delivery,Delivered
+51003,1156,2025-04-13,Card,Delivered
+51004,1545,2025-04-13,Cash on Delivery,Delivered
+51005,1067,2025-04-13,Bank Transfer,Delivered
+51006,1295,2025-04-13,Cash on Delivery,Delivered
+51007,1331,2025-04-13,Card,Delivered
+51008,1370,2025-04-13,Cash on Delivery,Delivered
+51009,1553,2025-04-13,Cash on Delivery,Delivered
+51010,1374,2025-04-13,Mobile Wallet,Delivered
+51011,1492,2025-04-13,Bank Transfer,Delivered
+51012,1359,2025-04-13,Cash on Delivery,Delivered
+51013,1137,2025-04-13,Card,Delivered
+51014,1121,2025-04-13,Cash on Delivery,Delivered
+51015,1544,2025-04-13,Cash on Delivery,Delivered
+51016,1361,2025-04-14,Bank Transfer,Delivered
+51017,1115,2025-04-14,Cash on Delivery,Delivered
+51018,1223,2025-04-14,Cash on Delivery,Delivered
+51019,1447,2025-04-14,Mobile Wallet,Delivered
+51020,1330,2025-04-15,Cash on Delivery,Delivered
+51021,1145,2025-04-15,Cash on Delivery,Delivered
+51022,1443,2025-04-15,Cash on Delivery,Delivered
+51023,1124,2025-04-15,Cash on Delivery,Delivered
+51024,1217,2025-04-15,Card,Delivered
+51025,1083,2025-04-15,Card,Delivered
+51026,1168,2025-04-15,Cash on Delivery,Returned
+51027,1445,2025-04-15,Card,Delivered
+51028,1414,2025-04-16,Cash on Delivery,Delivered
+51029,1464,2025-04-16,Bank Transfer,Delivered
+51030,1067,2025-04-16,Cash on Delivery,Delivered
+51031,1266,2025-04-16,Bank Transfer,Delivered
+51032,1095,2025-04-16,Mobile Wallet,Delivered
+51033,1099,2025-04-16,Cash on Delivery,Delivered
+51034,1217,2025-04-16,Cash on Delivery,Delivered
+51035,1062,2025-04-16,Bank Transfer,Delivered
+51036,1053,2025-04-16,Cash on Delivery,Delivered
+51037,1315,2025-04-16,Card,Delivered
+51038,1226,2025-04-16,Cash on Delivery,Delivered
+51039,1404,2025-04-16,Cash on Delivery,Delivered
+51040,1249,2025-04-17,Bank Transfer,Delivered
+51041,1248,2025-04-17,Cash on Delivery,Delivered
+51042,1347,2025-04-17,Cash on Delivery,Delivered
+51043,1495,2025-04-17,Bank Transfer,Cancelled
+51044,1388,2025-04-17,Card,Delivered
+51045,1552,2025-04-17,Card,Delivered
+51046,1430,2025-04-17,Card,Delivered
+51047,1326,2025-04-17,Cash on Delivery,Delivered
+51048,1204,2025-04-17,Card,Delivered
+51049,1161,2025-04-17,Mobile Wallet,Delivered
+51050,1160,2025-04-17,Mobile Wallet,Delivered
+51051,1086,2025-04-18,Cash on Delivery,Delivered
+51052,1331,2025-04-18,Card,Delivered
+51053,1025,2025-04-18,Card,Returned
+51054,1254,2025-04-18,Cash on Delivery,Delivered
+51055,1083,2025-04-18,Card,Delivered
+51056,1083,2025-04-19,Cash on Delivery,Delivered
+51057,1070,2025-04-19,Cash on Delivery,Delivered
+51058,1455,2025-04-19,Mobile Wallet,Delivered
+51059,1110,2025-04-19,Mobile Wallet,Delivered
+51060,1476,2025-04-19,Mobile Wallet,Delivered
+51061,1495,2025-04-19,Mobile Wallet,Delivered
+51062,1160,2025-04-19,Card,Delivered
+51063,1235,2025-04-20,Cash on Delivery,Delivered
+51064,1315,2025-04-20,Card,Delivered
+51065,1127,2025-04-20,Mobile Wallet,Returned
+51066,1308,2025-04-20,Mobile Wallet,Delivered
+51067,1502,2025-04-20,Cash on Delivery,Delivered
+51068,1224,2025-04-20,Cash on Delivery,Delivered
+51069,1524,2025-04-20,Card,Delivered
+51070,1161,2025-04-20,Card,Delivered
+51071,1546,2025-04-20,Cash on Delivery,Delivered
+51072,1422,2025-04-20,Cash on Delivery,Delivered
+51073,1514,2025-04-21,Mobile Wallet,Delivered
+51074,1021,2025-04-21,Mobile Wallet,Delivered
+51075,1272,2025-04-21,Card,Delivered
+51076,1308,2025-04-21,Cash on Delivery,Delivered
+51077,1495,2025-04-22,Card,Cancelled
+51078,1451,2025-04-22,Cash on Delivery,Delivered
+51079,1342,2025-04-22,Cash on Delivery,Returned
+51080,1495,2025-04-22,Mobile Wallet,Delivered
+51081,1438,2025-04-22,Cash on Delivery,Delivered
+51082,1085,2025-04-22,Mobile Wallet,Delivered
+51083,1454,2025-04-22,Card,Delivered
+51084,1085,2025-04-22,Card,Returned
+51085,1204,2025-04-22,Card,Delivered
+51086,1374,2025-04-22,Card,Delivered
+51087,1405,2025-04-23,Cash on Delivery,Delivered
+51088,1450,2025-04-23,Mobile Wallet,Delivered
+51089,1443,2025-04-23,Card,Delivered
+51090,1510,2025-04-23,Cash on Delivery,Delivered
+51091,1288,2025-04-23,Cash on Delivery,Cancelled
+51092,1379,2025-04-24,Card,Delivered
+51093,1545,2025-04-24,Cash on Delivery,Delivered
+51094,1171,2025-04-24,Cash on Delivery,Delivered
+51095,1134,2025-04-24,Bank Transfer,Returned
+51096,1149,2025-04-24,Cash on Delivery,Cancelled
+51097,1397,2025-04-24,Cash on Delivery,Delivered
+51098,1099,2025-04-24,Cash on Delivery,Delivered
+51099,1422,2025-04-25,Cash on Delivery,Delivered
+51100,1222,2025-04-25,Cash on Delivery,Delivered
+51101,1544,2025-04-25,Cash on Delivery,Delivered
+51102,1254,2025-04-25,Mobile Wallet,Delivered
+51103,1031,2025-04-25,Cash on Delivery,Delivered
+51104,1122,2025-04-25,Card,Delivered
+51105,1398,2025-04-25,Cash on Delivery,Delivered
+51106,1124,2025-04-25,Cash on Delivery,Delivered
+51107,1171,2025-04-25,Cash on Delivery,Delivered
+51108,1108,2025-04-25,Mobile Wallet,Delivered
+51109,1465,2025-04-25,Bank Transfer,Returned
+51110,1314,2025-04-26,Card,Cancelled
+51111,1421,2025-04-26,Mobile Wallet,Delivered
+51112,1532,2025-04-26,Bank Transfer,Delivered
+51113,1390,2025-04-26,Bank Transfer,Delivered
+51114,1459,2025-04-26,Card,Returned
+51115,1088,2025-04-26,Cash on Delivery,Delivered
+51116,1298,2025-04-26,Bank Transfer,Returned
+51117,1527,2025-04-26,Cash on Delivery,Delivered
+51118,1168,2025-04-26,Cash on Delivery,Cancelled
+51119,1092,2025-04-26,Cash on Delivery,Delivered
+51120,1339,2025-04-27,Card,Delivered
+51121,1522,2025-04-27,Cash on Delivery,Delivered
+51122,1036,2025-04-27,Cash on Delivery,Delivered
+51123,1413,2025-04-27,Card,Delivered
+51124,1492,2025-04-27,Cash on Delivery,Delivered
+51125,1462,2025-04-27,Mobile Wallet,Delivered
+51126,1233,2025-04-27,Mobile Wallet,Delivered
+51127,1546,2025-04-27,Cash on Delivery,Delivered
+51128,1522,2025-04-27,Bank Transfer,Delivered
+51129,1083,2025-04-27,Mobile Wallet,Delivered
+51130,1359,2025-04-27,Cash on Delivery,Delivered
+51131,1170,2025-04-27,Cash on Delivery,Delivered
+51132,1162,2025-04-27,Cash on Delivery,Delivered
+51133,1157,2025-04-27,Mobile Wallet,Returned
+51134,1125,2025-04-27,Bank Transfer,Delivered
+51135,1404,2025-04-27,Cash on Delivery,Delivered
+51136,1195,2025-04-27,Cash on Delivery,Delivered
+51137,1288,2025-04-27,Card,Returned
+51138,1379,2025-04-27,Mobile Wallet,Delivered
+51139,1145,2025-04-27,Card,Delivered
+51140,1018,2025-04-28,Cash on Delivery,Delivered
+51141,1374,2025-04-28,Card,Delivered
+51142,1204,2025-04-28,Card,Delivered
+51143,1010,2025-04-28,Mobile Wallet,Delivered
+51144,1127,2025-04-28,Cash on Delivery,Delivered
+51145,1124,2025-04-28,Cash on Delivery,Delivered
+51146,1454,2025-04-28,Bank Transfer,Delivered
+51147,1054,2025-04-28,Mobile Wallet,Returned
+51148,1296,2025-04-28,Cash on Delivery,Delivered
+51149,1459,2025-04-28,Mobile Wallet,Cancelled
+51150,1435,2025-04-28,Cash on Delivery,Delivered
+51151,1204,2025-04-28,Cash on Delivery,Delivered
+51152,1522,2025-04-29,Card,Delivered
+51153,1442,2025-04-29,Cash on Delivery,Delivered
+51154,1048,2025-04-29,Cash on Delivery,Delivered
+51155,1515,2025-04-29,Mobile Wallet,Delivered
+51156,1505,2025-04-29,Card,Delivered
+51157,1455,2025-04-29,Cash on Delivery,Delivered
+51158,1413,2025-04-29,Cash on Delivery,Delivered
+51159,1082,2025-04-29,Card,Delivered
+51160,1289,2025-04-29,Card,Delivered
+51161,1078,2025-04-29,Cash on Delivery,Delivered
+51162,1135,2025-04-29,Card,Delivered
+51163,1356,2025-04-30,Cash on Delivery,Delivered
+51164,1437,2025-04-30,Bank Transfer,Delivered
+51165,1175,2025-04-30,Cash on Delivery,Returned
+51166,1083,2025-04-30,Card,Delivered
+51167,1546,2025-04-30,Cash on Delivery,Delivered
+51168,1107,2025-04-30,Cash on Delivery,Delivered
+51169,1025,2025-04-30,Cash on Delivery,Delivered
+51170,1116,2025-04-30,Cash on Delivery,Delivered
+51171,1090,2025-04-30,Mobile Wallet,Delivered
+51172,1359,2025-04-30,Mobile Wallet,Delivered
+51173,1477,2025-05-01,Card,Delivered
+51174,1329,2025-05-01,Cash on Delivery,Delivered
+51175,1480,2025-05-01,Card,Delivered
+51176,1345,2025-05-01,Cash on Delivery,Delivered
+51177,1057,2025-05-01,Mobile Wallet,Delivered
+51178,1195,2025-05-01,Cash on Delivery,Delivered
+51179,1546,2025-05-01,Cash on Delivery,Delivered
+51180,1277,2025-05-01,Cash on Delivery,Delivered
+51181,1076,2025-05-01,Cash on Delivery,Delivered
+51182,1048,2025-05-02,Mobile Wallet,Delivered
+51183,1349,2025-05-02,Cash on Delivery,Delivered
+51184,1484,2025-05-02,Cash on Delivery,Cancelled
+51185,1374,2025-05-02,Card,Delivered
+51186,1506,2025-05-02,Bank Transfer,Delivered
+51187,1226,2025-05-02,Cash on Delivery,Delivered
+51188,1095,2025-05-02,Bank Transfer,Returned
+51189,1237,2025-05-02,Cash on Delivery,Delivered
+51190,1332,2025-05-02,Bank Transfer,Delivered
+51191,1233,2025-05-02,Cash on Delivery,Delivered
+51192,1529,2025-05-03,Cash on Delivery,Cancelled
+51193,1223,2025-05-03,Card,Delivered
+51194,1139,2025-05-03,Mobile Wallet,Cancelled
+51195,1118,2025-05-03,Cash on Delivery,Delivered
+51196,1467,2025-05-03,Mobile Wallet,Delivered
+51197,1330,2025-05-03,Card,Delivered
+51198,1334,2025-05-03,Card,Delivered
+51199,1183,2025-05-03,Mobile Wallet,Delivered
+51200,1332,2025-05-03,Bank Transfer,Delivered
+51201,1152,2025-05-03,Cash on Delivery,Delivered
+51202,1008,2025-05-03,Bank Transfer,Delivered
+51203,1452,2025-05-03,Card,Delivered
+51204,1367,2025-05-03,Card,Delivered
+51205,1245,2025-05-03,Mobile Wallet,Delivered
+51206,1184,2025-05-03,Cash on Delivery,Delivered
+51207,1271,2025-05-04,Bank Transfer,Delivered
+51208,1532,2025-05-04,Cash on Delivery,Delivered
+51209,1104,2025-05-04,Cash on Delivery,Delivered
+51210,1414,2025-05-04,Cash on Delivery,Returned
+51211,1390,2025-05-04,Cash on Delivery,Delivered
+51212,1408,2025-05-04,Cash on Delivery,Delivered
+51213,1204,2025-05-04,Bank Transfer,Delivered
+51214,1048,2025-05-04,Bank Transfer,Delivered
+51215,1406,2025-05-04,Cash on Delivery,Delivered
+51216,1375,2025-05-04,Card,Returned
+51217,1530,2025-05-04,Cash on Delivery,Delivered
+51218,1473,2025-05-04,Card,Delivered
+51219,1385,2025-05-04,Cash on Delivery,Cancelled
+51220,1225,2025-05-04,Mobile Wallet,Delivered
+51221,1363,2025-05-04,Cash on Delivery,Delivered
+51222,1273,2025-05-04,Card,Delivered
+51223,1277,2025-05-04,Cash on Delivery,Delivered
+51224,1245,2025-05-05,Cash on Delivery,Delivered
+51225,1355,2025-05-05,Cash on Delivery,Delivered
+51226,1216,2025-05-05,Mobile Wallet,Cancelled
+51227,1048,2025-05-05,Mobile Wallet,Delivered
+51228,1263,2025-05-05,Mobile Wallet,Delivered
+51229,1151,2025-05-05,Cash on Delivery,Delivered
+51230,1236,2025-05-05,Bank Transfer,Delivered
+51231,1213,2025-05-06,Cash on Delivery,Cancelled
+51232,1432,2025-05-06,Cash on Delivery,Delivered
+51233,1546,2025-05-06,Card,Delivered
+51234,1104,2025-05-06,Bank Transfer,Delivered
+51235,1146,2025-05-06,Mobile Wallet,Delivered
+51236,1043,2025-05-06,Bank Transfer,Delivered
+51237,1454,2025-05-06,Card,Delivered
+51238,1228,2025-05-06,Mobile Wallet,Delivered
+51239,1043,2025-05-06,Cash on Delivery,Delivered
+51240,1495,2025-05-07,Cash on Delivery,Delivered
+51241,1283,2025-05-07,Cash on Delivery,Delivered
+51242,1517,2025-05-07,Card,Delivered
+51243,1104,2025-05-07,Cash on Delivery,Delivered
+51244,1263,2025-05-07,Cash on Delivery,Delivered
+51245,1119,2025-05-07,Mobile Wallet,Delivered
+51246,1331,2025-05-07,Cash on Delivery,Returned
+51247,1530,2025-05-08,Cash on Delivery,Delivered
+51248,1409,2025-05-08,Card,Delivered
+51249,1189,2025-05-08,Cash on Delivery,Delivered
+51250,1312,2025-05-08,Cash on Delivery,Returned
+51251,1090,2025-05-08,Card,Delivered
+51252,1261,2025-05-08,Mobile Wallet,Delivered
+51253,1322,2025-05-08,Cash on Delivery,Delivered
+51254,1529,2025-05-08,Cash on Delivery,Delivered
+51255,1429,2025-05-08,Cash on Delivery,Delivered
+51256,1444,2025-05-09,Bank Transfer,Delivered
+51257,1277,2025-05-09,Mobile Wallet,Delivered
+51258,1245,2025-05-09,Cash on Delivery,Delivered
+51259,1176,2025-05-09,Cash on Delivery,Delivered
+51260,1025,2025-05-09,Cash on Delivery,Delivered
+51261,1152,2025-05-09,Cash on Delivery,Delivered
+51262,1107,2025-05-10,Cash on Delivery,Delivered
+51263,1299,2025-05-10,Card,Delivered
+51264,1372,2025-05-10,Cash on Delivery,Delivered
+51265,1452,2025-05-10,Bank Transfer,Delivered
+51266,1273,2025-05-10,Cash on Delivery,Delivered
+51267,1534,2025-05-10,Card,Delivered
+51268,1252,2025-05-10,Cash on Delivery,Delivered
+51269,1395,2025-05-10,Cash on Delivery,Delivered
+51270,1050,2025-05-10,Cash on Delivery,Delivered
+51271,1116,2025-05-10,Cash on Delivery,Delivered
+51272,1322,2025-05-10,Cash on Delivery,Delivered
+51273,1103,2025-05-10,Bank Transfer,Delivered
+51274,1442,2025-05-10,Cash on Delivery,Returned
+51275,1240,2025-05-10,Mobile Wallet,Delivered
+51276,1076,2025-05-11,Card,Delivered
+51277,1433,2025-05-11,Card,Delivered
+51278,1454,2025-05-11,Cash on Delivery,Delivered
+51279,1044,2025-05-11,Card,Delivered
+51280,1151,2025-05-11,Cash on Delivery,Delivered
+51281,1399,2025-05-11,Card,Delivered
+51282,1449,2025-05-11,Cash on Delivery,Delivered
+51283,1078,2025-05-11,Mobile Wallet,Returned
+51284,1530,2025-05-11,Cash on Delivery,Delivered
+51285,1514,2025-05-11,Bank Transfer,Returned
+51286,1135,2025-05-11,Cash on Delivery,Delivered
+51287,1387,2025-05-11,Cash on Delivery,Delivered
+51288,1443,2025-05-11,Cash on Delivery,Delivered
+51289,1095,2025-05-12,Cash on Delivery,Delivered
+51290,1405,2025-05-12,Cash on Delivery,Delivered
+51291,1526,2025-05-12,Mobile Wallet,Delivered
+51292,1330,2025-05-12,Mobile Wallet,Cancelled
+51293,1405,2025-05-12,Bank Transfer,Delivered
+51294,1157,2025-05-12,Cash on Delivery,Delivered
+51295,1412,2025-05-12,Cash on Delivery,Delivered
+51296,1008,2025-05-13,Mobile Wallet,Delivered
+51297,1073,2025-05-13,Cash on Delivery,Delivered
+51298,1115,2025-05-13,Mobile Wallet,Returned
+51299,1257,2025-05-13,Mobile Wallet,Delivered
+51300,1368,2025-05-13,Card,Delivered
+51301,1055,2025-05-13,Mobile Wallet,Returned
+51302,1273,2025-05-14,Card,Delivered
+51303,1358,2025-05-14,Cash on Delivery,Delivered
+51304,1263,2025-05-14,Cash on Delivery,Delivered
+51305,1353,2025-05-14,Card,Delivered
+51306,1448,2025-05-14,Card,Cancelled
+51307,1076,2025-05-14,Card,Returned
+51308,1492,2025-05-14,Cash on Delivery,Delivered
+51309,1459,2025-05-14,Mobile Wallet,Delivered
+51310,1112,2025-05-14,Cash on Delivery,Delivered
+51311,1279,2025-05-14,Cash on Delivery,Delivered
+51312,1330,2025-05-15,Mobile Wallet,Delivered
+51313,1359,2025-05-15,Mobile Wallet,Delivered
+51314,1248,2025-05-15,Card,Delivered
+51315,1149,2025-05-15,Cash on Delivery,Delivered
+51316,1538,2025-05-15,Cash on Delivery,Delivered
+51317,1158,2025-05-15,Cash on Delivery,Delivered
+51318,1146,2025-05-16,Bank Transfer,Cancelled
+51319,1292,2025-05-16,Card,Cancelled
+51320,1358,2025-05-16,Mobile Wallet,Delivered
+51321,1433,2025-05-16,Card,Delivered
+51322,1406,2025-05-16,Cash on Delivery,Cancelled
+51323,1210,2025-05-16,Cash on Delivery,Delivered
+51324,1114,2025-05-17,Mobile Wallet,Delivered
+51325,1080,2025-05-17,Bank Transfer,Delivered
+51326,1315,2025-05-17,Cash on Delivery,Delivered
+51327,1035,2025-05-17,Card,Delivered
+51328,1477,2025-05-17,Cash on Delivery,Delivered
+51329,1469,2025-05-17,Mobile Wallet,Delivered
+51330,1506,2025-05-17,Cash on Delivery,Delivered
+51331,1398,2025-05-17,Cash on Delivery,Delivered
+51332,1264,2025-05-18,Cash on Delivery,Delivered
+51333,1321,2025-05-18,Bank Transfer,Delivered
+51334,1115,2025-05-18,Mobile Wallet,Returned
+51335,1158,2025-05-18,Cash on Delivery,Delivered
+51336,1178,2025-05-18,Cash on Delivery,Delivered
+51337,1296,2025-05-18,Card,Delivered
+51338,1454,2025-05-18,Card,Delivered
+51339,1529,2025-05-18,Bank Transfer,Delivered
+51340,1427,2025-05-19,Mobile Wallet,Cancelled
+51341,1433,2025-05-19,Cash on Delivery,Delivered
+51342,1504,2025-05-19,Cash on Delivery,Cancelled
+51343,1184,2025-05-19,Cash on Delivery,Delivered
+51344,1301,2025-05-19,Cash on Delivery,Delivered
+51345,1517,2025-05-19,Cash on Delivery,Delivered
+51346,1477,2025-05-19,Cash on Delivery,Delivered
+51347,1204,2025-05-19,Card,Returned
+51348,1454,2025-05-19,Cash on Delivery,Delivered
+51349,1170,2025-05-20,Bank Transfer,Delivered
+51350,1256,2025-05-20,Mobile Wallet,Delivered
+51351,1549,2025-05-20,Cash on Delivery,Delivered
+51352,1519,2025-05-20,Card,Returned
+51353,1553,2025-05-20,Cash on Delivery,Delivered
+51354,1345,2025-05-20,Mobile Wallet,Delivered
+51355,1104,2025-05-20,Cash on Delivery,Delivered
+51356,1233,2025-05-20,Card,Delivered
+51357,1477,2025-05-21,Card,Cancelled
+51358,1124,2025-05-21,Card,Delivered
+51359,1089,2025-05-21,Cash on Delivery,Returned
+51360,1379,2025-05-21,Cash on Delivery,Delivered
+51361,1133,2025-05-21,Mobile Wallet,Delivered
+51362,1015,2025-05-21,Mobile Wallet,Delivered
+51363,1064,2025-05-21,Bank Transfer,Delivered
+51364,1543,2025-05-21,Bank Transfer,Returned
+51365,1195,2025-05-21,Mobile Wallet,Delivered
+51366,1175,2025-05-21,Cash on Delivery,Delivered
+51367,1334,2025-05-22,Mobile Wallet,Delivered
+51368,1345,2025-05-22,Cash on Delivery,Delivered
+51369,1559,2025-05-22,Mobile Wallet,Delivered
+51370,1166,2025-05-22,Bank Transfer,Delivered
+51371,1341,2025-05-22,Bank Transfer,Delivered
+51372,1158,2025-05-22,Cash on Delivery,Delivered
+51373,1553,2025-05-23,Bank Transfer,Delivered
+51374,1315,2025-05-23,Cash on Delivery,Delivered
+51375,1156,2025-05-23,Cash on Delivery,Delivered
+51376,1553,2025-05-23,Cash on Delivery,Delivered
+51377,1387,2025-05-23,Cash on Delivery,Delivered
+51378,1358,2025-05-23,Cash on Delivery,Delivered
+51379,1315,2025-05-23,Bank Transfer,Returned
+51380,1455,2025-05-23,Cash on Delivery,Delivered
+51381,1537,2025-05-23,Bank Transfer,Delivered
+51382,1358,2025-05-24,Cash on Delivery,Delivered
+51383,1554,2025-05-24,Card,Cancelled
+51384,1539,2025-05-24,Cash on Delivery,Delivered
+51385,1089,2025-05-24,Mobile Wallet,Delivered
+51386,1430,2025-05-24,Cash on Delivery,Delivered
+51387,1506,2025-05-24,Cash on Delivery,Delivered
+51388,1067,2025-05-24,Bank Transfer,Delivered
+51389,1101,2025-05-24,Card,Delivered
+51390,1089,2025-05-24,Mobile Wallet,Delivered
+51391,1301,2025-05-24,Card,Delivered
+51392,1046,2025-05-24,Cash on Delivery,Delivered
+51393,1096,2025-05-25,Cash on Delivery,Returned
+51394,1145,2025-05-25,Card,Delivered
+51395,1421,2025-05-25,Mobile Wallet,Delivered
+51396,1115,2025-05-25,Bank Transfer,Delivered
+51397,1521,2025-05-25,Bank Transfer,Delivered
+51398,1056,2025-05-25,Card,Delivered
+51399,1358,2025-05-25,Card,Delivered
+51400,1277,2025-05-25,Cash on Delivery,Delivered
+51401,1082,2025-05-25,Cash on Delivery,Returned
+51402,1175,2025-05-25,Card,Delivered
+51403,1388,2025-05-25,Bank Transfer,Delivered
+51404,1330,2025-05-25,Cash on Delivery,Delivered
+51405,1143,2025-05-26,Card,Returned
+51406,1285,2025-05-26,Card,Delivered
+51407,1078,2025-05-26,Mobile Wallet,Delivered
+51408,1083,2025-05-26,Cash on Delivery,Delivered
+51409,1165,2025-05-26,Card,Cancelled
+51410,1139,2025-05-26,Mobile Wallet,Delivered
+51411,1180,2025-05-26,Cash on Delivery,Delivered
+51412,1421,2025-05-26,Cash on Delivery,Delivered
+51413,1010,2025-05-27,Cash on Delivery,Cancelled
+51414,1360,2025-05-27,Card,Returned
+51415,1055,2025-05-27,Bank Transfer,Delivered
+51416,1553,2025-05-27,Bank Transfer,Delivered
+51417,1053,2025-05-27,Cash on Delivery,Cancelled
+51418,1331,2025-05-27,Mobile Wallet,Delivered
+51419,1427,2025-05-27,Cash on Delivery,Delivered
+51420,1041,2025-05-27,Mobile Wallet,Returned
+51421,1177,2025-05-27,Mobile Wallet,Delivered
+51422,1311,2025-05-27,Bank Transfer,Delivered
+51423,1462,2025-05-27,Card,Delivered
+51424,1242,2025-05-27,Mobile Wallet,Delivered
+51425,1127,2025-05-27,Cash on Delivery,Delivered
+51426,1396,2025-05-27,Mobile Wallet,Delivered
+51427,1015,2025-05-27,Mobile Wallet,Delivered
+51428,1404,2025-05-28,Cash on Delivery,Delivered
+51429,1084,2025-05-28,Card,Delivered
+51430,1274,2025-05-28,Cash on Delivery,Delivered
+51431,1205,2025-05-28,Bank Transfer,Delivered
+51432,1170,2025-05-28,Cash on Delivery,Delivered
+51433,1330,2025-05-28,Mobile Wallet,Delivered
+51434,1273,2025-05-28,Cash on Delivery,Delivered
+51435,1480,2025-05-29,Card,Delivered
+51436,1373,2025-05-29,Card,Delivered
+51437,1246,2025-05-29,Card,Delivered
+51438,1039,2025-05-29,Bank Transfer,Delivered
+51439,1012,2025-05-29,Cash on Delivery,Delivered
+51440,1055,2025-05-29,Mobile Wallet,Delivered
+51441,1468,2025-05-29,Cash on Delivery,Delivered
+51442,1147,2025-05-29,Cash on Delivery,Delivered
+51443,1308,2025-05-29,Card,Delivered
+51444,1295,2025-05-30,Cash on Delivery,Returned
+51445,1204,2025-05-30,Card,Delivered
+51446,1316,2025-05-30,Cash on Delivery,Cancelled
+51447,1457,2025-05-30,Bank Transfer,Delivered
+51448,1351,2025-05-30,Mobile Wallet,Delivered
+51449,1370,2025-05-30,Cash on Delivery,Delivered
+51450,1535,2025-05-30,Cash on Delivery,Delivered
+51451,1334,2025-05-30,Cash on Delivery,Delivered
+51452,1160,2025-05-31,Cash on Delivery,Delivered
+51453,1008,2025-05-31,Bank Transfer,Delivered
+51454,1149,2025-05-31,Bank Transfer,Delivered
+51455,1315,2025-05-31,Cash on Delivery,Delivered
+51456,1495,2025-05-31,Bank Transfer,Returned
+51457,1048,2025-05-31,Mobile Wallet,Delivered
+51458,1083,2025-05-31,Card,Delivered
+51459,1224,2025-05-31,Mobile Wallet,Delivered
+51460,1160,2025-06-01,Cash on Delivery,Delivered
+51461,1189,2025-06-01,Cash on Delivery,Delivered
+51462,1245,2025-06-01,Bank Transfer,Delivered
+51463,1374,2025-06-01,Cash on Delivery,Delivered
+51464,1107,2025-06-01,Bank Transfer,Delivered
+51465,1411,2025-06-01,Mobile Wallet,Cancelled
+51466,1305,2025-06-01,Cash on Delivery,Delivered
+51467,1031,2025-06-01,Cash on Delivery,Returned
+51468,1499,2025-06-02,Bank Transfer,Delivered
+51469,1202,2025-06-02,Card,Delivered
+51470,1420,2025-06-02,Card,Delivered
+51471,1372,2025-06-03,Cash on Delivery,Delivered
+51472,1151,2025-06-03,Cash on Delivery,Delivered
+51473,1385,2025-06-03,Cash on Delivery,Delivered
+51474,1038,2025-06-03,Cash on Delivery,Cancelled
+51475,1117,2025-06-03,Cash on Delivery,Delivered
+51476,1506,2025-06-03,Cash on Delivery,Delivered
+51477,1054,2025-06-03,Cash on Delivery,Delivered
+51478,1395,2025-06-03,Cash on Delivery,Delivered
+51479,1475,2025-06-03,Bank Transfer,Delivered
+51480,1257,2025-06-04,Bank Transfer,Delivered
+51481,1025,2025-06-04,Mobile Wallet,Delivered
+51482,1477,2025-06-04,Card,Delivered
+51483,1405,2025-06-04,Cash on Delivery,Delivered
+51484,1314,2025-06-04,Mobile Wallet,Delivered
+51485,1088,2025-06-04,Bank Transfer,Delivered
+51486,1416,2025-06-04,Cash on Delivery,Delivered
+51487,1433,2025-06-04,Cash on Delivery,Delivered
+51488,1124,2025-06-04,Cash on Delivery,Delivered
+51489,1049,2025-06-05,Bank Transfer,Delivered
+51490,1443,2025-06-05,Cash on Delivery,Delivered
+51491,1505,2025-06-05,Cash on Delivery,Delivered
+51492,1290,2025-06-05,Bank Transfer,Delivered
+51493,1079,2025-06-05,Cash on Delivery,Returned
+51494,1359,2025-06-05,Bank Transfer,Delivered
+51495,1273,2025-06-05,Bank Transfer,Delivered
+51496,1292,2025-06-05,Bank Transfer,Delivered
+51497,1229,2025-06-05,Cash on Delivery,Delivered
+51498,1032,2025-06-06,Cash on Delivery,Delivered
+51499,1205,2025-06-06,Bank Transfer,Returned
+51500,1162,2025-06-06,Cash on Delivery,Delivered
+51501,1438,2025-06-06,Cash on Delivery,Delivered
+51502,1522,2025-06-06,Cash on Delivery,Delivered
+51503,1195,2025-06-06,Bank Transfer,Delivered
+51504,1398,2025-06-07,Cash on Delivery,Delivered
+51505,1133,2025-06-07,Card,Delivered
+51506,1071,2025-06-07,Card,Delivered
+51507,1020,2025-06-07,Card,Delivered
+51508,1299,2025-06-07,Cash on Delivery,Delivered
+51509,1477,2025-06-07,Cash on Delivery,Delivered
+51510,1160,2025-06-07,Bank Transfer,Delivered
+51511,1443,2025-06-07,Cash on Delivery,Delivered
+51512,1392,2025-06-07,Bank Transfer,Delivered
+51513,1348,2025-06-07,Card,Delivered
+51514,1342,2025-06-07,Mobile Wallet,Delivered
+51515,1128,2025-06-07,Cash on Delivery,Delivered
+51516,1494,2025-06-07,Card,Cancelled
+51517,1347,2025-06-07,Card,Cancelled
+51518,1559,2025-06-08,Mobile Wallet,Delivered
+51519,1360,2025-06-08,Cash on Delivery,Delivered
+51520,1083,2025-06-08,Cash on Delivery,Delivered
+51521,1358,2025-06-08,Card,Delivered
+51522,1088,2025-06-08,Cash on Delivery,Delivered
+51523,1240,2025-06-08,Cash on Delivery,Delivered
+51524,1246,2025-06-08,Cash on Delivery,Cancelled
+51525,1093,2025-06-08,Card,Delivered
+51526,1467,2025-06-08,Mobile Wallet,Delivered
+51527,1076,2025-06-08,Card,Delivered
+51528,1421,2025-06-08,Cash on Delivery,Delivered
+51529,1298,2025-06-08,Card,Delivered
+51530,1399,2025-06-09,Mobile Wallet,Delivered
+51531,1277,2025-06-09,Card,Delivered
+51532,1083,2025-06-09,Card,Delivered
+51533,1345,2025-06-09,Card,Delivered
+51534,1334,2025-06-09,Mobile Wallet,Delivered
+51535,1200,2025-06-09,Cash on Delivery,Cancelled
+51536,1126,2025-06-09,Cash on Delivery,Delivered
+51537,1130,2025-06-09,Cash on Delivery,Delivered
+51538,1040,2025-06-09,Mobile Wallet,Delivered
+51539,1228,2025-06-09,Card,Delivered
+51540,1503,2025-06-09,Cash on Delivery,Delivered
+51541,1345,2025-06-09,Cash on Delivery,Delivered
+51542,1025,2025-06-10,Mobile Wallet,Delivered
+51543,1302,2025-06-10,Bank Transfer,Delivered
+51544,1553,2025-06-10,Card,Delivered
+51545,1346,2025-06-10,Cash on Delivery,Delivered
+51546,1151,2025-06-10,Cash on Delivery,Delivered
+51547,1076,2025-06-11,Cash on Delivery,Delivered
+51548,1372,2025-06-11,Cash on Delivery,Delivered
+51549,1067,2025-06-11,Cash on Delivery,Delivered
+51550,1069,2025-06-11,Bank Transfer,Delivered
+51551,1158,2025-06-11,Cash on Delivery,Cancelled
+51552,1151,2025-06-11,Cash on Delivery,Delivered
+51553,1542,2025-06-11,Cash on Delivery,Delivered
+51554,1370,2025-06-11,Cash on Delivery,Delivered
+51555,1195,2025-06-11,Mobile Wallet,Delivered
+51556,1529,2025-06-11,Cash on Delivery,Delivered
+51557,1467,2025-06-11,Cash on Delivery,Returned
+51558,1546,2025-06-12,Cash on Delivery,Delivered
+51559,1420,2025-06-12,Cash on Delivery,Delivered
+51560,1055,2025-06-12,Card,Delivered
+51561,1312,2025-06-12,Bank Transfer,Delivered
+51562,1224,2025-06-12,Cash on Delivery,Delivered
+51563,1424,2025-06-12,Cash on Delivery,Delivered
+51564,1008,2025-06-12,Cash on Delivery,Delivered
+51565,1408,2025-06-12,Cash on Delivery,Delivered
+51566,1499,2025-06-12,Card,Delivered
+51567,1512,2025-06-13,Cash on Delivery,Delivered
+51568,1183,2025-06-13,Bank Transfer,Delivered
+51569,1122,2025-06-13,Cash on Delivery,Delivered
+51570,1448,2025-06-13,Card,Returned
+51571,1440,2025-06-13,Mobile Wallet,Delivered
+51572,1269,2025-06-13,Card,Delivered
+51573,1420,2025-06-13,Cash on Delivery,Delivered
+51574,1395,2025-06-13,Cash on Delivery,Delivered
+51575,1027,2025-06-13,Cash on Delivery,Returned
+51576,1502,2025-06-14,Cash on Delivery,Delivered
+51577,1172,2025-06-14,Card,Delivered
+51578,1012,2025-06-14,Cash on Delivery,Returned
+51579,1400,2025-06-14,Cash on Delivery,Delivered
+51580,1485,2025-06-14,Cash on Delivery,Delivered
+51581,1411,2025-06-14,Cash on Delivery,Delivered
+51582,1551,2025-06-14,Card,Delivered
+51583,1421,2025-06-14,Card,Returned
+51584,1217,2025-06-14,Cash on Delivery,Delivered
+51585,1299,2025-06-14,Mobile Wallet,Delivered
+51586,1025,2025-06-15,Card,Delivered
+51587,1455,2025-06-15,Cash on Delivery,Cancelled
+51588,1232,2025-06-15,Cash on Delivery,Delivered
+51589,1238,2025-06-15,Mobile Wallet,Delivered
+51590,1359,2025-06-15,Mobile Wallet,Delivered
+51591,1197,2025-06-15,Card,Delivered
+51592,1336,2025-06-15,Mobile Wallet,Delivered
+51593,1485,2025-06-16,Bank Transfer,Delivered
+51594,1155,2025-06-16,Cash on Delivery,Delivered
+51595,1339,2025-06-16,Card,Delivered
+51596,1130,2025-06-16,Cash on Delivery,Delivered
+51597,1344,2025-06-16,Card,Delivered
+51598,1514,2025-06-16,Card,Delivered
+51599,1217,2025-06-17,Mobile Wallet,Delivered
+51600,1013,2025-06-17,Mobile Wallet,Cancelled
+51601,1123,2025-06-17,Cash on Delivery,Delivered
+51602,1305,2025-06-18,Cash on Delivery,Delivered
+51603,1190,2025-06-18,Bank Transfer,Delivered
+51604,1305,2025-06-18,Card,Delivered
+51605,1358,2025-06-18,Cash on Delivery,Delivered
+51606,1077,2025-06-18,Cash on Delivery,Delivered
+51607,1133,2025-06-18,Mobile Wallet,Delivered
+51608,1312,2025-06-18,Card,Returned
+51609,1081,2025-06-18,Mobile Wallet,Delivered
+51610,1406,2025-06-18,Card,Cancelled
+51611,1295,2025-06-18,Cash on Delivery,Delivered
+51612,1360,2025-06-18,Card,Delivered
+51613,1084,2025-06-18,Cash on Delivery,Delivered
+51614,1528,2025-06-18,Cash on Delivery,Returned
+51615,1546,2025-06-19,Cash on Delivery,Delivered
+51616,1361,2025-06-19,Card,Cancelled
+51617,1195,2025-06-19,Cash on Delivery,Delivered
+51618,1404,2025-06-19,Cash on Delivery,Delivered
+51619,1174,2025-06-19,Cash on Delivery,Delivered
+51620,1362,2025-06-19,Cash on Delivery,Delivered
+51621,1235,2025-06-19,Card,Delivered
+51622,1358,2025-06-19,Card,Returned
+51623,1506,2025-06-19,Cash on Delivery,Delivered
+51624,1139,2025-06-19,Card,Delivered
+51625,1300,2025-06-19,Cash on Delivery,Delivered
+51626,1164,2025-06-19,Mobile Wallet,Delivered
+51627,1505,2025-06-19,Card,Delivered
+51628,1533,2025-06-19,Cash on Delivery,Delivered
+51629,1169,2025-06-20,Cash on Delivery,Delivered
+51630,1409,2025-06-20,Cash on Delivery,Delivered
+51631,1129,2025-06-20,Cash on Delivery,Delivered
+51632,1289,2025-06-20,Bank Transfer,Delivered
+51633,1369,2025-06-20,Cash on Delivery,Delivered
+51634,1406,2025-06-20,Cash on Delivery,Delivered
+51635,1529,2025-06-20,Cash on Delivery,Returned
+51636,1289,2025-06-20,Cash on Delivery,Delivered
+51637,1247,2025-06-20,Card,Cancelled
+51638,1360,2025-06-20,Card,Returned
+51639,1241,2025-06-20,Card,Returned
+51640,1526,2025-06-20,Mobile Wallet,Delivered
+51641,1452,2025-06-21,Card,Returned
+51642,1261,2025-06-21,Card,Delivered
+51643,1336,2025-06-21,Cash on Delivery,Delivered
+51644,1094,2025-06-21,Cash on Delivery,Delivered
+51645,1344,2025-06-21,Cash on Delivery,Delivered
+51646,1522,2025-06-21,Cash on Delivery,Delivered
+51647,1435,2025-06-21,Mobile Wallet,Returned
+51648,1327,2025-06-21,Card,Delivered
+51649,1531,2025-06-21,Cash on Delivery,Delivered
+51650,1350,2025-06-22,Bank Transfer,Delivered
+51651,1449,2025-06-22,Cash on Delivery,Delivered
+51652,1521,2025-06-22,Mobile Wallet,Returned
+51653,1113,2025-06-22,Card,Delivered
+51654,1422,2025-06-22,Card,Delivered
+51655,1342,2025-06-22,Cash on Delivery,Delivered
+51656,1503,2025-06-22,Cash on Delivery,Delivered
+51657,1492,2025-06-22,Cash on Delivery,Delivered
+51658,1502,2025-06-22,Cash on Delivery,Cancelled
+51659,1004,2025-06-22,Bank Transfer,Delivered
+51660,1087,2025-06-22,Mobile Wallet,Delivered
+51661,1425,2025-06-22,Cash on Delivery,Delivered
+51662,1048,2025-06-22,Mobile Wallet,Delivered
+51663,1459,2025-06-23,Card,Delivered
+51664,1009,2025-06-23,Card,Delivered
+51665,1277,2025-06-23,Card,Delivered
+51666,1452,2025-06-23,Bank Transfer,Delivered
+51667,1492,2025-06-23,Cash on Delivery,Delivered
+51668,1220,2025-06-23,Cash on Delivery,Delivered
+51669,1550,2025-06-23,Cash on Delivery,Delivered
+51670,1339,2025-06-24,Cash on Delivery,Delivered
+51671,1525,2025-06-24,Cash on Delivery,Delivered
+51672,1197,2025-06-24,Card,Delivered
+51673,1222,2025-06-24,Bank Transfer,Delivered
+51674,1158,2025-06-24,Cash on Delivery,Delivered
+51675,1385,2025-06-24,Card,Delivered
+51676,1050,2025-06-24,Bank Transfer,Returned
+51677,1234,2025-06-24,Cash on Delivery,Delivered
+51678,1468,2025-06-24,Mobile Wallet,Delivered
+51679,1151,2025-06-25,Cash on Delivery,Delivered
+51680,1231,2025-06-25,Card,Delivered
+51681,1227,2025-06-25,Cash on Delivery,Delivered
+51682,1067,2025-06-25,Bank Transfer,Delivered
+51683,1128,2025-06-25,Card,Delivered
+51684,1546,2025-06-25,Mobile Wallet,Returned
+51685,1193,2025-06-25,Mobile Wallet,Delivered
+51686,1090,2025-06-25,Cash on Delivery,Delivered
+51687,1089,2025-06-25,Card,Delivered
+51688,1357,2025-06-26,Card,Delivered
+51689,1237,2025-06-27,Card,Returned
+51690,1019,2025-06-27,Cash on Delivery,Delivered
+51691,1373,2025-06-27,Mobile Wallet,Delivered
+51692,1351,2025-06-27,Mobile Wallet,Cancelled
+51693,1516,2025-06-27,Card,Delivered
+51694,1174,2025-06-27,Cash on Delivery,Delivered
+51695,1380,2025-06-27,Bank Transfer,Delivered
+51696,1025,2025-06-27,Cash on Delivery,Delivered
+51697,1315,2025-06-27,Card,Delivered
+51698,1469,2025-06-27,Bank Transfer,Delivered
+51699,1072,2025-06-27,Card,Delivered
+51700,1545,2025-06-27,Cash on Delivery,Delivered
+51701,1291,2025-06-27,Cash on Delivery,Returned
+51702,1071,2025-06-27,Cash on Delivery,Delivered
+51703,1315,2025-06-28,Cash on Delivery,Delivered
+51704,1124,2025-06-28,Cash on Delivery,Delivered
+51705,1388,2025-06-28,Cash on Delivery,Cancelled
+51706,1127,2025-06-28,Mobile Wallet,Delivered
+51707,1542,2025-06-28,Cash on Delivery,Delivered
+51708,1436,2025-06-28,Mobile Wallet,Delivered
+51709,1478,2025-06-28,Card,Delivered
+51710,1315,2025-06-28,Bank Transfer,Delivered
+51711,1513,2025-06-28,Cash on Delivery,Delivered
+51712,1073,2025-06-28,Cash on Delivery,Delivered
+51713,1122,2025-06-28,Cash on Delivery,Delivered
+51714,1151,2025-06-28,Card,Delivered
+51715,1385,2025-06-29,Card,Delivered
+51716,1124,2025-06-29,Card,Returned
+51717,1221,2025-06-29,Mobile Wallet,Delivered
+51718,1358,2025-06-29,Cash on Delivery,Delivered
+51719,1053,2025-06-29,Bank Transfer,Delivered
+51720,1165,2025-06-29,Bank Transfer,Delivered
+51721,1332,2025-06-29,Mobile Wallet,Delivered
+51722,1383,2025-06-29,Cash on Delivery,Delivered
+51723,1075,2025-06-29,Cash on Delivery,Delivered
+51724,1385,2025-06-29,Cash on Delivery,Delivered
+51725,1279,2025-06-29,Cash on Delivery,Delivered
+51726,1443,2025-06-29,Card,Delivered
+51727,1358,2025-06-30,Cash on Delivery,Delivered
+51728,1409,2025-06-30,Cash on Delivery,Delivered
+51729,1036,2025-06-30,Mobile Wallet,Delivered
+51730,1359,2025-06-30,Cash on Delivery,Delivered
+51731,1098,2025-06-30,Card,Delivered
+51732,1427,2025-06-30,Cash on Delivery,Delivered
+51733,1062,2025-06-30,Card,Delivered
+51734,1380,2025-06-30,Mobile Wallet,Delivered
+51735,1549,2025-06-30,Card,Returned
+51736,1067,2025-07-01,Bank Transfer,Delivered
+51737,1008,2025-07-01,Cash on Delivery,Delivered
+51738,1409,2025-07-01,Card,Delivered
+51739,1084,2025-07-01,Card,Cancelled
+51740,1186,2025-07-01,Card,Delivered
+51741,1158,2025-07-01,Cash on Delivery,Delivered
+51742,1004,2025-07-02,Cash on Delivery,Delivered
+51743,1458,2025-07-02,Card,Delivered
+51744,1454,2025-07-02,Cash on Delivery,Cancelled
+51745,1360,2025-07-02,Card,Delivered
+51746,1150,2025-07-02,Cash on Delivery,Cancelled
+51747,1487,2025-07-02,Cash on Delivery,Cancelled
+51748,1233,2025-07-02,Cash on Delivery,Delivered
+51749,1225,2025-07-02,Cash on Delivery,Delivered
+51750,1452,2025-07-02,Bank Transfer,Delivered
+51751,1158,2025-07-02,Cash on Delivery,Delivered
+51752,1273,2025-07-02,Cash on Delivery,Delivered
+51753,1531,2025-07-02,Card,Delivered
+51754,1103,2025-07-02,Mobile Wallet,Delivered
+51755,1002,2025-07-02,Cash on Delivery,Returned
+51756,1453,2025-07-02,Bank Transfer,Returned
+51757,1053,2025-07-02,Bank Transfer,Delivered
+51758,1094,2025-07-02,Card,Delivered
+51759,1153,2025-07-03,Cash on Delivery,Delivered
+51760,1036,2025-07-03,Mobile Wallet,Delivered
+51761,1315,2025-07-03,Card,Cancelled
+51762,1491,2025-07-03,Cash on Delivery,Delivered
+51763,1130,2025-07-03,Cash on Delivery,Delivered
+51764,1255,2025-07-03,Cash on Delivery,Delivered
+51765,1553,2025-07-03,Mobile Wallet,Delivered
+51766,1546,2025-07-03,Cash on Delivery,Delivered
+51767,1055,2025-07-04,Card,Delivered
+51768,1404,2025-07-04,Card,Delivered
+51769,1504,2025-07-04,Mobile Wallet,Delivered
+51770,1344,2025-07-04,Card,Delivered
+51771,1522,2025-07-04,Cash on Delivery,Delivered
+51772,1546,2025-07-04,Cash on Delivery,Cancelled
+51773,1501,2025-07-04,Cash on Delivery,Delivered
+51774,1510,2025-07-04,Bank Transfer,Delivered
+51775,1416,2025-07-04,Mobile Wallet,Delivered
+51776,1204,2025-07-05,Cash on Delivery,Delivered
+51777,1047,2025-07-05,Bank Transfer,Delivered
+51778,1305,2025-07-05,Card,Delivered
+51779,1292,2025-07-05,Cash on Delivery,Delivered
+51780,1120,2025-07-05,Mobile Wallet,Cancelled
+51781,1417,2025-07-05,Card,Delivered
+51782,1520,2025-07-05,Cash on Delivery,Delivered
+51783,1278,2025-07-05,Cash on Delivery,Delivered
+51784,1492,2025-07-05,Cash on Delivery,Delivered
+51785,1358,2025-07-05,Mobile Wallet,Delivered
+51786,1558,2025-07-05,Cash on Delivery,Delivered
+51787,1343,2025-07-05,Mobile Wallet,Delivered
+51788,1459,2025-07-06,Cash on Delivery,Delivered
+51789,1181,2025-07-06,Cash on Delivery,Delivered
+51790,1073,2025-07-06,Bank Transfer,Delivered
+51791,1211,2025-07-06,Card,Delivered
+51792,1379,2025-07-06,Mobile Wallet,Delivered
+51793,1249,2025-07-06,Card,Delivered
+51794,1360,2025-07-06,Cash on Delivery,Returned
+51795,1289,2025-07-06,Bank Transfer,Delivered
+51796,1554,2025-07-06,Mobile Wallet,Delivered
+51797,1082,2025-07-06,Card,Delivered
+51798,1074,2025-07-06,Card,Delivered
+51799,1046,2025-07-06,Cash on Delivery,Delivered
+51800,1218,2025-07-06,Card,Delivered
+51801,1411,2025-07-06,Mobile Wallet,Cancelled
+51802,1443,2025-07-06,Cash on Delivery,Delivered
+51803,1292,2025-07-07,Cash on Delivery,Delivered
+51804,1095,2025-07-07,Mobile Wallet,Delivered
+51805,1030,2025-07-07,Card,Delivered
+51806,1190,2025-07-07,Card,Delivered
+51807,1312,2025-07-07,Card,Delivered
+51808,1097,2025-07-07,Mobile Wallet,Delivered
+51809,1243,2025-07-07,Cash on Delivery,Delivered
+51810,1236,2025-07-07,Bank Transfer,Delivered
+51811,1342,2025-07-08,Mobile Wallet,Delivered
+51812,1369,2025-07-08,Mobile Wallet,Delivered
+51813,1259,2025-07-08,Bank Transfer,Delivered
+51814,1152,2025-07-08,Cash on Delivery,Delivered
+51815,1233,2025-07-08,Card,Delivered
+51816,1325,2025-07-08,Cash on Delivery,Delivered
+51817,1223,2025-07-08,Card,Delivered
+51818,1385,2025-07-08,Bank Transfer,Delivered
+51819,1239,2025-07-09,Cash on Delivery,Delivered
+51820,1127,2025-07-09,Cash on Delivery,Delivered
+51821,1343,2025-07-09,Mobile Wallet,Delivered
+51822,1226,2025-07-09,Bank Transfer,Cancelled
+51823,1544,2025-07-09,Cash on Delivery,Delivered
+51824,1021,2025-07-09,Card,Delivered
+51825,1007,2025-07-09,Mobile Wallet,Delivered
+51826,1332,2025-07-09,Bank Transfer,Delivered
+51827,1288,2025-07-09,Cash on Delivery,Delivered
+51828,1166,2025-07-09,Card,Delivered
+51829,1177,2025-07-09,Cash on Delivery,Delivered
+51830,1053,2025-07-10,Cash on Delivery,Delivered
+51831,1224,2025-07-10,Card,Delivered
+51832,1243,2025-07-10,Mobile Wallet,Delivered
+51833,1385,2025-07-10,Mobile Wallet,Delivered
+51834,1559,2025-07-10,Bank Transfer,Returned
+51835,1048,2025-07-10,Card,Delivered
+51836,1152,2025-07-10,Cash on Delivery,Delivered
+51837,1030,2025-07-10,Cash on Delivery,Delivered
+51838,1243,2025-07-10,Mobile Wallet,Delivered
+51839,1553,2025-07-10,Cash on Delivery,Delivered
+51840,1083,2025-07-10,Cash on Delivery,Delivered
+51841,1484,2025-07-11,Cash on Delivery,Delivered
+51842,1315,2025-07-11,Cash on Delivery,Delivered
+51843,1083,2025-07-11,Cash on Delivery,Delivered
+51844,1189,2025-07-12,Bank Transfer,Cancelled
+51845,1071,2025-07-12,Cash on Delivery,Delivered
+51846,1290,2025-07-12,Mobile Wallet,Delivered
+51847,1202,2025-07-12,Mobile Wallet,Delivered
+51848,1495,2025-07-12,Bank Transfer,Delivered
+51849,1314,2025-07-12,Cash on Delivery,Returned
+51850,1168,2025-07-12,Mobile Wallet,Delivered
+51851,1078,2025-07-12,Cash on Delivery,Returned
+51852,1076,2025-07-12,Bank Transfer,Delivered
+51853,1230,2025-07-12,Cash on Delivery,Delivered
+51854,1162,2025-07-12,Card,Delivered
+51855,1443,2025-07-12,Cash on Delivery,Delivered
+51856,1451,2025-07-12,Mobile Wallet,Returned
+51857,1134,2025-07-12,Cash on Delivery,Delivered
+51858,1467,2025-07-12,Cash on Delivery,Returned
+51859,1024,2025-07-13,Card,Delivered
+51860,1055,2025-07-13,Mobile Wallet,Delivered
+51861,1192,2025-07-13,Cash on Delivery,Delivered
+51862,1054,2025-07-13,Mobile Wallet,Delivered
+51863,1424,2025-07-13,Card,Delivered
+51864,1451,2025-07-13,Card,Delivered
+51865,1546,2025-07-13,Bank Transfer,Delivered
+51866,1382,2025-07-13,Cash on Delivery,Returned
+51867,1083,2025-07-13,Card,Delivered
+51868,1521,2025-07-13,Cash on Delivery,Delivered
+51869,1399,2025-07-13,Cash on Delivery,Delivered
+51870,1379,2025-07-13,Card,Delivered
+51871,1157,2025-07-13,Mobile Wallet,Delivered
+51872,1160,2025-07-13,Cash on Delivery,Returned
+51873,1336,2025-07-13,Cash on Delivery,Returned
+51874,1453,2025-07-13,Bank Transfer,Delivered
+51875,1258,2025-07-14,Cash on Delivery,Delivered
+51876,1139,2025-07-14,Mobile Wallet,Delivered
+51877,1189,2025-07-14,Cash on Delivery,Delivered
+51878,1137,2025-07-14,Cash on Delivery,Returned
+51879,1490,2025-07-14,Cash on Delivery,Delivered
+51880,1544,2025-07-14,Card,Delivered
+51881,1259,2025-07-14,Cash on Delivery,Delivered
+51882,1305,2025-07-14,Cash on Delivery,Delivered
+51883,1115,2025-07-14,Cash on Delivery,Delivered
+51884,1323,2025-07-14,Cash on Delivery,Delivered
+51885,1321,2025-07-15,Mobile Wallet,Delivered
+51886,1055,2025-07-15,Mobile Wallet,Delivered
+51887,1513,2025-07-15,Mobile Wallet,Delivered
+51888,1054,2025-07-15,Bank Transfer,Delivered
+51889,1220,2025-07-15,Mobile Wallet,Delivered
+51890,1030,2025-07-16,Bank Transfer,Delivered
+51891,1079,2025-07-16,Bank Transfer,Delivered
+51892,1277,2025-07-16,Cash on Delivery,Delivered
+51893,1018,2025-07-16,Card,Delivered
+51894,1539,2025-07-16,Cash on Delivery,Delivered
+51895,1409,2025-07-16,Cash on Delivery,Delivered
+51896,1015,2025-07-16,Mobile Wallet,Delivered
+51897,1427,2025-07-16,Mobile Wallet,Delivered
+51898,1484,2025-07-16,Card,Cancelled
+51899,1066,2025-07-16,Cash on Delivery,Delivered
+51900,1410,2025-07-16,Cash on Delivery,Delivered
+51901,1315,2025-07-16,Cash on Delivery,Delivered
+51902,1416,2025-07-17,Cash on Delivery,Delivered
+51903,1184,2025-07-17,Cash on Delivery,Delivered
+51904,1422,2025-07-17,Bank Transfer,Delivered
+51905,1160,2025-07-17,Cash on Delivery,Delivered
+51906,1404,2025-07-17,Bank Transfer,Delivered
+51907,1360,2025-07-17,Mobile Wallet,Delivered
+51908,1232,2025-07-17,Cash on Delivery,Delivered
+51909,1179,2025-07-17,Cash on Delivery,Delivered
+51910,1315,2025-07-17,Bank Transfer,Delivered
+51911,1559,2025-07-18,Cash on Delivery,Delivered
+51912,1084,2025-07-18,Bank Transfer,Delivered
+51913,1156,2025-07-18,Card,Returned
+51914,1090,2025-07-18,Card,Delivered
+51915,1275,2025-07-18,Cash on Delivery,Delivered
+51916,1112,2025-07-18,Cash on Delivery,Delivered
+51917,1115,2025-07-18,Card,Delivered
+51918,1553,2025-07-18,Cash on Delivery,Delivered
+51919,1047,2025-07-18,Card,Returned
+51920,1365,2025-07-18,Cash on Delivery,Returned
+51921,1273,2025-07-18,Card,Delivered
+51922,1532,2025-07-19,Card,Delivered
+51923,1440,2025-07-19,Card,Delivered
+51924,1120,2025-07-19,Bank Transfer,Delivered
+51925,1542,2025-07-19,Bank Transfer,Delivered
+51926,1177,2025-07-19,Cash on Delivery,Delivered
+51927,1008,2025-07-19,Card,Delivered
+51928,1360,2025-07-19,Mobile Wallet,Delivered
+51929,1475,2025-07-19,Mobile Wallet,Delivered
+51930,1555,2025-07-19,Cash on Delivery,Delivered
+51931,1021,2025-07-19,Cash on Delivery,Delivered
+51932,1509,2025-07-19,Cash on Delivery,Delivered
+51933,1095,2025-07-20,Bank Transfer,Delivered
+51934,1436,2025-07-20,Card,Delivered
+51935,1340,2025-07-20,Bank Transfer,Delivered
+51936,1289,2025-07-20,Card,Delivered
+51937,1083,2025-07-20,Cash on Delivery,Delivered
+51938,1165,2025-07-20,Bank Transfer,Delivered
+51939,1077,2025-07-20,Cash on Delivery,Delivered
+51940,1546,2025-07-20,Mobile Wallet,Delivered
+51941,1081,2025-07-21,Mobile Wallet,Delivered
+51942,1241,2025-07-21,Card,Delivered
+51943,1020,2025-07-21,Mobile Wallet,Delivered
+51944,1332,2025-07-21,Card,Delivered
+51945,1482,2025-07-21,Cash on Delivery,Delivered
+51946,1409,2025-07-21,Mobile Wallet,Delivered
+51947,1072,2025-07-21,Cash on Delivery,Returned
+51948,1150,2025-07-21,Cash on Delivery,Delivered
+51949,1458,2025-07-22,Card,Delivered
+51950,1493,2025-07-22,Card,Delivered
+51951,1305,2025-07-22,Bank Transfer,Delivered
+51952,1008,2025-07-22,Card,Delivered
+51953,1422,2025-07-22,Card,Delivered
+51954,1018,2025-07-22,Cash on Delivery,Delivered
+51955,1043,2025-07-23,Cash on Delivery,Delivered
+51956,1388,2025-07-23,Cash on Delivery,Delivered
+51957,1314,2025-07-23,Bank Transfer,Returned
+51958,1112,2025-07-23,Cash on Delivery,Delivered
+51959,1176,2025-07-23,Cash on Delivery,Cancelled
+51960,1382,2025-07-23,Cash on Delivery,Cancelled
+51961,1499,2025-07-23,Bank Transfer,Delivered
+51962,1334,2025-07-23,Cash on Delivery,Delivered
+51963,1156,2025-07-23,Bank Transfer,Delivered
+51964,1280,2025-07-23,Bank Transfer,Delivered
+51965,1519,2025-07-23,Card,Returned
+51966,1546,2025-07-23,Cash on Delivery,Cancelled
+51967,1404,2025-07-24,Card,Delivered
+51968,1454,2025-07-24,Cash on Delivery,Delivered
+51969,1224,2025-07-24,Cash on Delivery,Delivered
+51970,1234,2025-07-24,Card,Delivered
+51971,1453,2025-07-24,Cash on Delivery,Delivered
+51972,1143,2025-07-24,Mobile Wallet,Delivered
+51973,1189,2025-07-24,Card,Delivered
+51974,1298,2025-07-24,Cash on Delivery,Delivered
+51975,1205,2025-07-24,Cash on Delivery,Delivered
+51976,1505,2025-07-25,Cash on Delivery,Cancelled
+51977,1535,2025-07-25,Card,Delivered
+51978,1379,2025-07-25,Mobile Wallet,Returned
+51979,1545,2025-07-25,Mobile Wallet,Delivered
+51980,1281,2025-07-25,Cash on Delivery,Returned
+51981,1388,2025-07-25,Cash on Delivery,Delivered
+51982,1472,2025-07-26,Cash on Delivery,Delivered
+51983,1544,2025-07-26,Mobile Wallet,Delivered
+51984,1464,2025-07-26,Cash on Delivery,Delivered
+51985,1344,2025-07-26,Mobile Wallet,Returned
+51986,1532,2025-07-26,Cash on Delivery,Delivered
+51987,1544,2025-07-26,Bank Transfer,Delivered
+51988,1300,2025-07-26,Mobile Wallet,Delivered
+51989,1162,2025-07-26,Mobile Wallet,Returned
+51990,1370,2025-07-26,Bank Transfer,Delivered
+51991,1174,2025-07-26,Cash on Delivery,Delivered
+51992,1098,2025-07-26,Cash on Delivery,Delivered
+51993,1386,2025-07-26,Cash on Delivery,Delivered
+51994,1235,2025-07-26,Cash on Delivery,Cancelled
+51995,1510,2025-07-27,Mobile Wallet,Delivered
+51996,1548,2025-07-27,Bank Transfer,Delivered
+51997,1107,2025-07-27,Mobile Wallet,Delivered
+51998,1172,2025-07-27,Cash on Delivery,Delivered
+51999,1193,2025-07-27,Card,Delivered
+52000,1200,2025-07-27,Cash on Delivery,Delivered
+52001,1305,2025-07-27,Cash on Delivery,Delivered
+52002,1550,2025-07-27,Cash on Delivery,Delivered
+52003,1237,2025-07-27,Cash on Delivery,Delivered
+52004,1117,2025-07-27,Mobile Wallet,Delivered
+52005,1129,2025-07-27,Cash on Delivery,Delivered
+52006,1394,2025-07-27,Cash on Delivery,Delivered
+52007,1036,2025-07-28,Cash on Delivery,Delivered
+52008,1451,2025-07-28,Bank Transfer,Delivered
+52009,1408,2025-07-28,Mobile Wallet,Delivered
+52010,1103,2025-07-28,Cash on Delivery,Delivered
+52011,1192,2025-07-28,Mobile Wallet,Delivered
+52012,1139,2025-07-28,Mobile Wallet,Delivered
+52013,1437,2025-07-28,Mobile Wallet,Delivered
+52014,1315,2025-07-28,Cash on Delivery,Delivered
+52015,1542,2025-07-28,Cash on Delivery,Returned
+52016,1353,2025-07-29,Card,Delivered
+52017,1076,2025-07-29,Mobile Wallet,Delivered
+52018,1112,2025-07-29,Cash on Delivery,Returned
+52019,1162,2025-07-29,Bank Transfer,Delivered
+52020,1326,2025-07-29,Mobile Wallet,Delivered
+52021,1505,2025-07-29,Card,Delivered
+52022,1363,2025-07-29,Mobile Wallet,Delivered
+52023,1512,2025-07-29,Bank Transfer,Delivered
+52024,1103,2025-07-29,Mobile Wallet,Delivered
+52025,1151,2025-07-29,Cash on Delivery,Delivered
+52026,1342,2025-07-30,Mobile Wallet,Cancelled
+52027,1072,2025-07-30,Cash on Delivery,Delivered
+52028,1358,2025-07-30,Cash on Delivery,Delivered
+52029,1498,2025-07-30,Mobile Wallet,Delivered
+52030,1459,2025-07-30,Bank Transfer,Delivered
+52031,1385,2025-07-30,Mobile Wallet,Delivered
+52032,1394,2025-07-30,Cash on Delivery,Delivered
+52033,1259,2025-07-30,Mobile Wallet,Delivered
+52034,1020,2025-07-31,Card,Delivered
+52035,1452,2025-07-31,Card,Delivered
+52036,1252,2025-07-31,Cash on Delivery,Delivered
+52037,1273,2025-07-31,Cash on Delivery,Delivered
+52038,1247,2025-07-31,Bank Transfer,Delivered
+52039,1292,2025-07-31,Bank Transfer,Delivered
+52040,1360,2025-07-31,Bank Transfer,Delivered
+52041,1284,2025-07-31,Card,Delivered
+52042,1247,2025-07-31,Mobile Wallet,Delivered
+52043,1300,2025-08-01,Cash on Delivery,Delivered
+52044,1204,2025-08-01,Cash on Delivery,Delivered
+52045,1443,2025-08-01,Card,Delivered
+52046,1457,2025-08-01,Card,Delivered
+52047,1055,2025-08-01,Cash on Delivery,Delivered
+52048,1345,2025-08-02,Bank Transfer,Delivered
+52049,1094,2025-08-02,Card,Delivered
+52050,1085,2025-08-02,Bank Transfer,Delivered
+52051,1158,2025-08-02,Cash on Delivery,Delivered
+52052,1225,2025-08-02,Mobile Wallet,Delivered
+52053,1014,2025-08-02,Card,Delivered
+52054,1127,2025-08-03,Bank Transfer,Delivered
+52055,1048,2025-08-03,Card,Delivered
+52056,1083,2025-08-03,Mobile Wallet,Delivered
+52057,1178,2025-08-03,Card,Delivered
+52058,1305,2025-08-03,Bank Transfer,Delivered
+52059,1493,2025-08-03,Cash on Delivery,Delivered
+52060,1490,2025-08-03,Cash on Delivery,Delivered
+52061,1547,2025-08-03,Cash on Delivery,Delivered
+52062,1460,2025-08-03,Cash on Delivery,Delivered
+52063,1019,2025-08-03,Card,Delivered
+52064,1525,2025-08-03,Cash on Delivery,Delivered
+52065,1224,2025-08-03,Cash on Delivery,Delivered
+52066,1493,2025-08-03,Cash on Delivery,Delivered
+52067,1493,2025-08-03,Card,Returned
+52068,1010,2025-08-04,Cash on Delivery,Returned
+52069,1291,2025-08-04,Cash on Delivery,Cancelled
+52070,1504,2025-08-04,Bank Transfer,Delivered
+52071,1375,2025-08-04,Mobile Wallet,Delivered
+52072,1289,2025-08-04,Cash on Delivery,Delivered
+52073,1030,2025-08-04,Cash on Delivery,Delivered
+52074,1408,2025-08-04,Mobile Wallet,Delivered
+52075,1129,2025-08-04,Card,Delivered
+52076,1504,2025-08-04,Cash on Delivery,Delivered
+52077,1243,2025-08-04,Cash on Delivery,Delivered
+52078,1147,2025-08-04,Cash on Delivery,Delivered
+52079,1542,2025-08-04,Card,Cancelled
+52080,1385,2025-08-05,Mobile Wallet,Delivered
+52081,1083,2025-08-05,Cash on Delivery,Delivered
+52082,1151,2025-08-05,Bank Transfer,Returned
+52083,1152,2025-08-05,Mobile Wallet,Delivered
+52084,1051,2025-08-05,Card,Delivered
+52085,1200,2025-08-05,Bank Transfer,Delivered
+52086,1103,2025-08-05,Cash on Delivery,Delivered
+52087,1433,2025-08-05,Cash on Delivery,Delivered
+52088,1128,2025-08-05,Cash on Delivery,Delivered
+52089,1553,2025-08-06,Bank Transfer,Delivered
+52090,1233,2025-08-06,Cash on Delivery,Delivered
+52091,1168,2025-08-06,Bank Transfer,Delivered
+52092,1531,2025-08-06,Cash on Delivery,Delivered
+52093,1460,2025-08-06,Card,Delivered
+52094,1295,2025-08-07,Bank Transfer,Delivered
+52095,1166,2025-08-07,Bank Transfer,Delivered
+52096,1537,2025-08-07,Card,Delivered
+52097,1247,2025-08-07,Cash on Delivery,Cancelled
+52098,1356,2025-08-07,Cash on Delivery,Delivered
+52099,1093,2025-08-07,Card,Delivered
+52100,1468,2025-08-07,Card,Delivered
+52101,1197,2025-08-07,Bank Transfer,Delivered
+52102,1461,2025-08-07,Card,Delivered
+52103,1130,2025-08-07,Cash on Delivery,Delivered
+52104,1083,2025-08-07,Card,Returned
+52105,1124,2025-08-08,Cash on Delivery,Cancelled
+52106,1515,2025-08-08,Cash on Delivery,Delivered
+52107,1340,2025-08-08,Cash on Delivery,Delivered
+52108,1305,2025-08-08,Card,Delivered
+52109,1103,2025-08-08,Mobile Wallet,Delivered
+52110,1519,2025-08-08,Cash on Delivery,Delivered
+52111,1450,2025-08-08,Mobile Wallet,Delivered
+52112,1295,2025-08-08,Cash on Delivery,Delivered
+52113,1393,2025-08-08,Cash on Delivery,Delivered
+52114,1062,2025-08-08,Cash on Delivery,Delivered
+52115,1453,2025-08-08,Card,Delivered
+52116,1395,2025-08-08,Cash on Delivery,Delivered
+52117,1072,2025-08-09,Card,Delivered
+52118,1273,2025-08-09,Card,Delivered
+52119,1539,2025-08-09,Mobile Wallet,Delivered
+52120,1244,2025-08-09,Mobile Wallet,Delivered
+52121,1505,2025-08-09,Cash on Delivery,Delivered
+52122,1409,2025-08-09,Mobile Wallet,Delivered
+52123,1442,2025-08-09,Card,Delivered
+52124,1546,2025-08-09,Bank Transfer,Delivered
+52125,1459,2025-08-09,Card,Delivered
+52126,1442,2025-08-09,Bank Transfer,Delivered
+52127,1339,2025-08-09,Cash on Delivery,Delivered
+52128,1501,2025-08-09,Cash on Delivery,Delivered
+52129,1004,2025-08-09,Cash on Delivery,Delivered
+52130,1152,2025-08-09,Card,Delivered
+52131,1134,2025-08-09,Cash on Delivery,Delivered
+52132,1450,2025-08-09,Cash on Delivery,Delivered
+52133,1008,2025-08-09,Card,Delivered
+52134,1546,2025-08-09,Mobile Wallet,Delivered
+52135,1117,2025-08-10,Cash on Delivery,Delivered
+52136,1300,2025-08-10,Bank Transfer,Delivered
+52137,1046,2025-08-10,Cash on Delivery,Delivered
+52138,1077,2025-08-10,Cash on Delivery,Delivered
+52139,1151,2025-08-10,Cash on Delivery,Delivered
+52140,1390,2025-08-10,Card,Returned
+52141,1019,2025-08-10,Cash on Delivery,Delivered
+52142,1437,2025-08-10,Cash on Delivery,Delivered
+52143,1241,2025-08-10,Cash on Delivery,Delivered
+52144,1245,2025-08-10,Mobile Wallet,Delivered
+52145,1229,2025-08-10,Cash on Delivery,Cancelled
+52146,1019,2025-08-10,Cash on Delivery,Delivered
+52147,1261,2025-08-10,Cash on Delivery,Delivered
+52148,1522,2025-08-11,Cash on Delivery,Delivered
+52149,1361,2025-08-11,Card,Delivered
+52150,1318,2025-08-11,Bank Transfer,Delivered
+52151,1340,2025-08-11,Cash on Delivery,Returned
+52152,1195,2025-08-11,Cash on Delivery,Delivered
+52153,1064,2025-08-11,Card,Delivered
+52154,1365,2025-08-11,Bank Transfer,Delivered
+52155,1087,2025-08-11,Cash on Delivery,Returned
+52156,1495,2025-08-11,Cash on Delivery,Delivered
+52157,1485,2025-08-12,Cash on Delivery,Delivered
+52158,1048,2025-08-12,Bank Transfer,Delivered
+52159,1079,2025-08-12,Cash on Delivery,Delivered
+52160,1426,2025-08-12,Cash on Delivery,Returned
+52161,1453,2025-08-12,Cash on Delivery,Delivered
+52162,1541,2025-08-12,Cash on Delivery,Returned
+52163,1421,2025-08-12,Cash on Delivery,Delivered
+52164,1263,2025-08-12,Cash on Delivery,Delivered
+52165,1168,2025-08-12,Bank Transfer,Delivered
+52166,1080,2025-08-12,Mobile Wallet,Delivered
+52167,1146,2025-08-12,Cash on Delivery,Delivered
+52168,1450,2025-08-12,Mobile Wallet,Delivered
+52169,1540,2025-08-13,Card,Delivered
+52170,1331,2025-08-13,Card,Delivered
+52171,1181,2025-08-13,Cash on Delivery,Delivered
+52172,1049,2025-08-13,Card,Cancelled
+52173,1435,2025-08-13,Mobile Wallet,Delivered
+52174,1048,2025-08-13,Cash on Delivery,Returned
+52175,1151,2025-08-13,Card,Delivered
+52176,1135,2025-08-13,Cash on Delivery,Delivered
+52177,1298,2025-08-14,Mobile Wallet,Delivered
+52178,1048,2025-08-14,Cash on Delivery,Delivered
+52179,1129,2025-08-14,Mobile Wallet,Returned
+52180,1529,2025-08-14,Bank Transfer,Delivered
+52181,1458,2025-08-14,Cash on Delivery,Delivered
+52182,1126,2025-08-15,Cash on Delivery,Delivered
+52183,1484,2025-08-15,Mobile Wallet,Delivered
+52184,1021,2025-08-15,Cash on Delivery,Delivered
+52185,1509,2025-08-15,Card,Delivered
+52186,1392,2025-08-15,Card,Delivered
+52187,1151,2025-08-15,Mobile Wallet,Returned
+52188,1104,2025-08-15,Cash on Delivery,Delivered
+52189,1233,2025-08-15,Mobile Wallet,Delivered
+52190,1164,2025-08-15,Mobile Wallet,Delivered
+52191,1521,2025-08-15,Card,Returned
+52192,1288,2025-08-15,Card,Delivered
+52193,1217,2025-08-15,Card,Delivered
+52194,1408,2025-08-15,Cash on Delivery,Delivered
+52195,1166,2025-08-15,Bank Transfer,Delivered
+52196,1290,2025-08-15,Cash on Delivery,Delivered
+52197,1417,2025-08-16,Cash on Delivery,Delivered
+52198,1172,2025-08-16,Card,Delivered
+52199,1160,2025-08-16,Mobile Wallet,Delivered
+52200,1380,2025-08-16,Mobile Wallet,Delivered
+52201,1288,2025-08-16,Cash on Delivery,Delivered
+52202,1174,2025-08-16,Cash on Delivery,Delivered
+52203,1430,2025-08-16,Cash on Delivery,Delivered
+52204,1082,2025-08-16,Cash on Delivery,Delivered
+52205,1104,2025-08-16,Cash on Delivery,Delivered
+52206,1184,2025-08-16,Mobile Wallet,Delivered
+52207,1392,2025-08-16,Mobile Wallet,Delivered
+52208,1070,2025-08-16,Card,Delivered
+52209,1151,2025-08-16,Mobile Wallet,Delivered
+52210,1315,2025-08-17,Cash on Delivery,Delivered
+52211,1002,2025-08-17,Cash on Delivery,Delivered
+52212,1358,2025-08-17,Mobile Wallet,Delivered
+52213,1237,2025-08-17,Bank Transfer,Delivered
+52214,1409,2025-08-17,Mobile Wallet,Delivered
+52215,1452,2025-08-17,Bank Transfer,Cancelled
+52216,1473,2025-08-17,Cash on Delivery,Delivered
+52217,1375,2025-08-17,Cash on Delivery,Delivered
+52218,1184,2025-08-18,Card,Cancelled
+52219,1242,2025-08-18,Cash on Delivery,Delivered
+52220,1541,2025-08-18,Cash on Delivery,Delivered
+52221,1278,2025-08-18,Card,Delivered
+52222,1443,2025-08-18,Cash on Delivery,Delivered
+52223,1300,2025-08-18,Card,Delivered
+52224,1361,2025-08-19,Cash on Delivery,Delivered
+52225,1359,2025-08-19,Mobile Wallet,Delivered
+52226,1220,2025-08-19,Mobile Wallet,Delivered
+52227,1189,2025-08-19,Mobile Wallet,Delivered
+52228,1405,2025-08-19,Bank Transfer,Delivered
+52229,1067,2025-08-19,Mobile Wallet,Returned
+52230,1484,2025-08-19,Cash on Delivery,Returned
+52231,1036,2025-08-19,Bank Transfer,Delivered
+52232,1305,2025-08-19,Mobile Wallet,Delivered
+52233,1361,2025-08-19,Mobile Wallet,Delivered
+52234,1150,2025-08-20,Cash on Delivery,Delivered
+52235,1166,2025-08-20,Bank Transfer,Delivered
+52236,1316,2025-08-20,Cash on Delivery,Delivered
+52237,1181,2025-08-20,Card,Delivered
+52238,1298,2025-08-20,Card,Delivered
+52239,1095,2025-08-20,Cash on Delivery,Delivered
+52240,1024,2025-08-20,Cash on Delivery,Delivered
+52241,1241,2025-08-20,Card,Delivered
+52242,1537,2025-08-20,Cash on Delivery,Delivered
+52243,1170,2025-08-20,Mobile Wallet,Delivered
+52244,1124,2025-08-20,Cash on Delivery,Delivered
+52245,1104,2025-08-20,Mobile Wallet,Delivered
+52246,1120,2025-08-21,Card,Delivered
+52247,1532,2025-08-21,Card,Delivered
+52248,1433,2025-08-21,Cash on Delivery,Delivered
+52249,1165,2025-08-21,Cash on Delivery,Returned
+52250,1043,2025-08-21,Cash on Delivery,Delivered
+52251,1018,2025-08-21,Cash on Delivery,Delivered
+52252,1091,2025-08-21,Mobile Wallet,Delivered
+52253,1526,2025-08-21,Card,Delivered
+52254,1012,2025-08-21,Card,Delivered
+52255,1197,2025-08-22,Bank Transfer,Delivered
+52256,1054,2025-08-22,Card,Returned
+52257,1156,2025-08-22,Cash on Delivery,Returned
+52258,1442,2025-08-22,Mobile Wallet,Cancelled
+52259,1165,2025-08-22,Card,Delivered
+52260,1142,2025-08-22,Bank Transfer,Returned
+52261,1336,2025-08-22,Bank Transfer,Delivered
+52262,1373,2025-08-22,Cash on Delivery,Delivered
+52263,1124,2025-08-22,Cash on Delivery,Delivered
+52264,1103,2025-08-22,Cash on Delivery,Delivered
+52265,1326,2025-08-22,Cash on Delivery,Delivered
+52266,1351,2025-08-22,Mobile Wallet,Delivered
+52267,1064,2025-08-22,Mobile Wallet,Cancelled
+52268,1388,2025-08-22,Cash on Delivery,Delivered
+52269,1084,2025-08-22,Bank Transfer,Delivered
+52270,1054,2025-08-22,Cash on Delivery,Delivered
+52271,1414,2025-08-22,Cash on Delivery,Delivered
+52272,1343,2025-08-23,Cash on Delivery,Delivered
+52273,1158,2025-08-23,Cash on Delivery,Delivered
+52274,1006,2025-08-23,Cash on Delivery,Delivered
+52275,1154,2025-08-23,Cash on Delivery,Delivered
+52276,1385,2025-08-23,Mobile Wallet,Delivered
+52277,1017,2025-08-23,Cash on Delivery,Delivered
+52278,1541,2025-08-23,Cash on Delivery,Delivered
+52279,1300,2025-08-23,Bank Transfer,Delivered
+52280,1403,2025-08-23,Card,Delivered
+52281,1149,2025-08-24,Cash on Delivery,Delivered
+52282,1232,2025-08-24,Cash on Delivery,Delivered
+52283,1103,2025-08-24,Bank Transfer,Delivered
+52284,1299,2025-08-24,Bank Transfer,Returned
+52285,1559,2025-08-24,Cash on Delivery,Delivered
+52286,1121,2025-08-24,Card,Delivered
+52287,1121,2025-08-24,Cash on Delivery,Returned
+52288,1008,2025-08-24,Cash on Delivery,Cancelled
+52289,1350,2025-08-25,Mobile Wallet,Delivered
+52290,1107,2025-08-25,Mobile Wallet,Delivered
+52291,1084,2025-08-25,Cash on Delivery,Cancelled
+52292,1147,2025-08-25,Cash on Delivery,Delivered
+52293,1241,2025-08-25,Cash on Delivery,Delivered
+52294,1152,2025-08-25,Cash on Delivery,Delivered
+52295,1050,2025-08-25,Cash on Delivery,Delivered
+52296,1284,2025-08-25,Cash on Delivery,Delivered
+52297,1485,2025-08-26,Mobile Wallet,Delivered
+52298,1443,2025-08-26,Bank Transfer,Delivered
+52299,1358,2025-08-26,Cash on Delivery,Delivered
+52300,1202,2025-08-26,Cash on Delivery,Delivered
+52301,1462,2025-08-26,Mobile Wallet,Delivered
+52302,1356,2025-08-26,Cash on Delivery,Delivered
+52303,1066,2025-08-27,Mobile Wallet,Delivered
+52304,1447,2025-08-27,Card,Delivered
+52305,1279,2025-08-27,Cash on Delivery,Delivered
+52306,1263,2025-08-27,Card,Delivered
+52307,1021,2025-08-27,Mobile Wallet,Delivered
+52308,1048,2025-08-27,Cash on Delivery,Delivered
+52309,1492,2025-08-27,Cash on Delivery,Returned
+52310,1195,2025-08-27,Cash on Delivery,Delivered
+52311,1124,2025-08-27,Cash on Delivery,Delivered
+52312,1285,2025-08-27,Cash on Delivery,Delivered
+52313,1408,2025-08-28,Card,Delivered
+52314,1115,2025-08-28,Mobile Wallet,Delivered
+52315,1113,2025-08-28,Cash on Delivery,Delivered
+52316,1477,2025-08-28,Cash on Delivery,Delivered
+52317,1305,2025-08-28,Mobile Wallet,Delivered
+52318,1177,2025-08-28,Cash on Delivery,Delivered
+52319,1165,2025-08-28,Cash on Delivery,Delivered
+52320,1387,2025-08-28,Mobile Wallet,Delivered
+52321,1144,2025-08-28,Mobile Wallet,Delivered
+52322,1154,2025-08-28,Cash on Delivery,Cancelled
+52323,1025,2025-08-28,Cash on Delivery,Delivered
+52324,1245,2025-08-29,Bank Transfer,Delivered
+52325,1195,2025-08-29,Cash on Delivery,Returned
+52326,1084,2025-08-29,Bank Transfer,Delivered
+52327,1390,2025-08-29,Cash on Delivery,Delivered
+52328,1056,2025-08-29,Cash on Delivery,Delivered
+52329,1145,2025-08-29,Mobile Wallet,Delivered
+52330,1095,2025-08-29,Cash on Delivery,Returned
+52331,1397,2025-08-29,Bank Transfer,Delivered
+52332,1004,2025-08-29,Cash on Delivery,Delivered
+52333,1427,2025-08-30,Mobile Wallet,Delivered
+52334,1192,2025-08-30,Card,Delivered
+52335,1273,2025-08-30,Cash on Delivery,Delivered
+52336,1311,2025-08-30,Mobile Wallet,Returned
+52337,1170,2025-08-30,Cash on Delivery,Delivered
+52338,1361,2025-08-30,Cash on Delivery,Delivered
+52339,1330,2025-08-30,Card,Delivered
+52340,1406,2025-08-30,Cash on Delivery,Delivered
+52341,1255,2025-08-30,Cash on Delivery,Returned
+52342,1295,2025-08-30,Card,Delivered
+52343,1536,2025-08-30,Cash on Delivery,Delivered
+52344,1495,2025-08-30,Cash on Delivery,Delivered
+52345,1529,2025-08-31,Cash on Delivery,Delivered
+52346,1250,2025-08-31,Cash on Delivery,Delivered
+52347,1418,2025-08-31,Cash on Delivery,Delivered
+52348,1261,2025-08-31,Card,Delivered
+52349,1090,2025-08-31,Cash on Delivery,Delivered
+52350,1099,2025-08-31,Cash on Delivery,Delivered
+52351,1326,2025-08-31,Mobile Wallet,Delivered
+52352,1062,2025-08-31,Cash on Delivery,Delivered
+52353,1124,2025-09-01,Cash on Delivery,Delivered
+52354,1048,2025-09-01,Mobile Wallet,Cancelled
+52355,1054,2025-09-01,Mobile Wallet,Delivered
+52356,1455,2025-09-01,Cash on Delivery,Delivered
+52357,1359,2025-09-01,Cash on Delivery,Delivered
+52358,1238,2025-09-01,Cash on Delivery,Delivered
+52359,1122,2025-09-01,Mobile Wallet,Delivered
+52360,1537,2025-09-01,Cash on Delivery,Delivered
+52361,1005,2025-09-01,Cash on Delivery,Delivered
+52362,1549,2025-09-01,Card,Delivered
+52363,1329,2025-09-01,Card,Delivered
+52364,1292,2025-09-01,Cash on Delivery,Returned
+52365,1289,2025-09-02,Cash on Delivery,Delivered
+52366,1330,2025-09-02,Cash on Delivery,Delivered
+52367,1321,2025-09-02,Cash on Delivery,Delivered
+52368,1526,2025-09-02,Card,Delivered
+52369,1331,2025-09-02,Card,Delivered
+52370,1289,2025-09-02,Cash on Delivery,Delivered
+52371,1160,2025-09-02,Bank Transfer,Delivered
+52372,1149,2025-09-03,Cash on Delivery,Delivered
+52373,1095,2025-09-03,Bank Transfer,Cancelled
+52374,1153,2025-09-03,Cash on Delivery,Delivered
+52375,1462,2025-09-03,Mobile Wallet,Delivered
+52376,1023,2025-09-03,Card,Delivered
+52377,1453,2025-09-03,Bank Transfer,Delivered
+52378,1139,2025-09-03,Card,Delivered
+52379,1146,2025-09-04,Cash on Delivery,Delivered
+52380,1184,2025-09-04,Card,Delivered
+52381,1424,2025-09-04,Cash on Delivery,Delivered
+52382,1462,2025-09-04,Cash on Delivery,Delivered
+52383,1358,2025-09-04,Mobile Wallet,Delivered
+52384,1487,2025-09-04,Mobile Wallet,Delivered
+52385,1379,2025-09-04,Cash on Delivery,Delivered
+52386,1506,2025-09-04,Card,Delivered
+52387,1516,2025-09-05,Cash on Delivery,Delivered
+52388,1524,2025-09-05,Mobile Wallet,Delivered
+52389,1308,2025-09-05,Mobile Wallet,Delivered
+52390,1146,2025-09-05,Card,Delivered
+52391,1299,2025-09-05,Mobile Wallet,Cancelled
+52392,1519,2025-09-06,Bank Transfer,Delivered
+52393,1122,2025-09-06,Cash on Delivery,Delivered
+52394,1353,2025-09-06,Mobile Wallet,Delivered
+52395,1248,2025-09-06,Cash on Delivery,Delivered
+52396,1145,2025-09-06,Mobile Wallet,Delivered
+52397,1122,2025-09-06,Cash on Delivery,Delivered
+52398,1448,2025-09-06,Cash on Delivery,Returned
+52399,1361,2025-09-06,Cash on Delivery,Delivered
+52400,1151,2025-09-06,Cash on Delivery,Delivered
+52401,1406,2025-09-06,Cash on Delivery,Delivered
+52402,1504,2025-09-07,Mobile Wallet,Delivered
+52403,1143,2025-09-07,Cash on Delivery,Returned
+52404,1406,2025-09-07,Cash on Delivery,Delivered
+52405,1492,2025-09-07,Cash on Delivery,Delivered
+52406,1178,2025-09-07,Mobile Wallet,Delivered
+52407,1035,2025-09-07,Cash on Delivery,Delivered
+52408,1312,2025-09-07,Bank Transfer,Delivered
+52409,1211,2025-09-07,Cash on Delivery,Delivered
+52410,1528,2025-09-07,Cash on Delivery,Delivered
+52411,1019,2025-09-07,Card,Delivered
+52412,1137,2025-09-08,Card,Returned
+52413,1131,2025-09-08,Cash on Delivery,Delivered
+52414,1097,2025-09-08,Bank Transfer,Cancelled
+52415,1529,2025-09-08,Bank Transfer,Cancelled
+52416,1404,2025-09-08,Cash on Delivery,Delivered
+52417,1408,2025-09-08,Cash on Delivery,Delivered
+52418,1277,2025-09-08,Cash on Delivery,Delivered
+52419,1453,2025-09-08,Cash on Delivery,Delivered
+52420,1316,2025-09-08,Cash on Delivery,Delivered
+52421,1252,2025-09-09,Cash on Delivery,Delivered
+52422,1532,2025-09-09,Card,Delivered
+52423,1113,2025-09-09,Cash on Delivery,Delivered
+52424,1466,2025-09-09,Cash on Delivery,Delivered
+52425,1295,2025-09-09,Card,Cancelled
+52426,1013,2025-09-09,Cash on Delivery,Delivered
+52427,1067,2025-09-09,Card,Delivered
+52428,1088,2025-09-09,Bank Transfer,Delivered
+52429,1204,2025-09-09,Cash on Delivery,Cancelled
+52430,1358,2025-09-10,Card,Delivered
+52431,1118,2025-09-10,Cash on Delivery,Delivered
+52432,1157,2025-09-10,Card,Delivered
+52433,1162,2025-09-10,Bank Transfer,Delivered
+52434,1443,2025-09-10,Cash on Delivery,Returned
+52435,1290,2025-09-10,Cash on Delivery,Delivered
+52436,1157,2025-09-10,Mobile Wallet,Delivered
+52437,1367,2025-09-10,Cash on Delivery,Delivered
+52438,1252,2025-09-10,Card,Delivered
+52439,1492,2025-09-10,Mobile Wallet,Delivered
+52440,1484,2025-09-10,Cash on Delivery,Delivered
+52441,1455,2025-09-10,Bank Transfer,Delivered
+52442,1229,2025-09-10,Card,Delivered
+52443,1449,2025-09-11,Mobile Wallet,Delivered
+52444,1254,2025-09-11,Cash on Delivery,Delivered
+52445,1510,2025-09-11,Cash on Delivery,Delivered
+52446,1457,2025-09-11,Cash on Delivery,Delivered
+52447,1432,2025-09-11,Cash on Delivery,Delivered
+52448,1347,2025-09-11,Card,Delivered
+52449,1010,2025-09-11,Cash on Delivery,Returned
+52450,1073,2025-09-11,Cash on Delivery,Delivered
+52451,1537,2025-09-11,Bank Transfer,Delivered
+52452,1490,2025-09-11,Cash on Delivery,Delivered
+52453,1093,2025-09-12,Cash on Delivery,Delivered
+52454,1416,2025-09-12,Card,Cancelled
+52455,1358,2025-09-12,Card,Delivered
+52456,1264,2025-09-12,Cash on Delivery,Cancelled
+52457,1009,2025-09-12,Card,Delivered
+52458,1099,2025-09-12,Bank Transfer,Delivered
+52459,1540,2025-09-12,Bank Transfer,Delivered
+52460,1433,2025-09-12,Cash on Delivery,Delivered
+52461,1045,2025-09-12,Cash on Delivery,Delivered
+52462,1168,2025-09-12,Cash on Delivery,Delivered
+52463,1189,2025-09-12,Cash on Delivery,Returned
+52464,1387,2025-09-12,Mobile Wallet,Returned
+52465,1305,2025-09-13,Card,Delivered
+52466,1445,2025-09-13,Bank Transfer,Delivered
+52467,1462,2025-09-13,Cash on Delivery,Cancelled
+52468,1505,2025-09-13,Card,Delivered
+52469,1085,2025-09-13,Cash on Delivery,Delivered
+52470,1560,2025-09-13,Cash on Delivery,Delivered
+52471,1544,2025-09-13,Cash on Delivery,Delivered
+52472,1155,2025-09-13,Cash on Delivery,Delivered
+52473,1273,2025-09-13,Card,Delivered
+52474,1166,2025-09-13,Cash on Delivery,Delivered
+52475,1281,2025-09-13,Cash on Delivery,Returned
+52476,1189,2025-09-13,Cash on Delivery,Cancelled
+52477,1372,2025-09-13,Card,Delivered
+52478,1021,2025-09-13,Cash on Delivery,Delivered
+52479,1240,2025-09-14,Card,Delivered
+52480,1300,2025-09-14,Cash on Delivery,Delivered
+52481,1315,2025-09-14,Cash on Delivery,Delivered
+52482,1113,2025-09-14,Mobile Wallet,Delivered
+52483,1492,2025-09-14,Card,Delivered
+52484,1008,2025-09-14,Cash on Delivery,Returned
+52485,1474,2025-09-14,Card,Returned
+52486,1008,2025-09-14,Card,Delivered
+52487,1533,2025-09-14,Cash on Delivery,Returned
+52488,1539,2025-09-14,Cash on Delivery,Cancelled
+52489,1336,2025-09-14,Cash on Delivery,Delivered
+52490,1522,2025-09-15,Cash on Delivery,Delivered
+52491,1048,2025-09-15,Cash on Delivery,Delivered
+52492,1438,2025-09-15,Cash on Delivery,Delivered
+52493,1287,2025-09-15,Cash on Delivery,Delivered
+52494,1189,2025-09-15,Card,Delivered
+52495,1265,2025-09-15,Card,Delivered
+52496,1139,2025-09-15,Mobile Wallet,Delivered
+52497,1360,2025-09-15,Cash on Delivery,Delivered
+52498,1372,2025-09-15,Cash on Delivery,Delivered
+52499,1082,2025-09-16,Cash on Delivery,Delivered
+52500,1344,2025-09-16,Card,Delivered
+52501,1453,2025-09-16,Cash on Delivery,Delivered
+52502,1343,2025-09-16,Cash on Delivery,Delivered
+52503,1020,2025-09-16,Cash on Delivery,Delivered
+52504,1263,2025-09-16,Cash on Delivery,Delivered
+52505,1398,2025-09-17,Card,Delivered
+52506,1086,2025-09-17,Cash on Delivery,Delivered
+52507,1255,2025-09-17,Card,Delivered
+52508,1537,2025-09-17,Cash on Delivery,Delivered
+52509,1247,2025-09-17,Mobile Wallet,Delivered
+52510,1447,2025-09-17,Cash on Delivery,Returned
+52511,1454,2025-09-17,Cash on Delivery,Delivered
+52512,1180,2025-09-17,Cash on Delivery,Delivered
+52513,1412,2025-09-17,Bank Transfer,Delivered
+52514,1077,2025-09-18,Cash on Delivery,Delivered
+52515,1150,2025-09-18,Cash on Delivery,Delivered
+52516,1359,2025-09-18,Bank Transfer,Delivered
+52517,1084,2025-09-18,Cash on Delivery,Delivered
+52518,1544,2025-09-18,Card,Delivered
+52519,1532,2025-09-18,Bank Transfer,Delivered
+52520,1118,2025-09-18,Cash on Delivery,Cancelled
+52521,1297,2025-09-19,Bank Transfer,Delivered
+52522,1326,2025-09-19,Card,Delivered
+52523,1445,2025-09-19,Mobile Wallet,Delivered
+52524,1137,2025-09-19,Mobile Wallet,Delivered
+52525,1533,2025-09-19,Cash on Delivery,Delivered
+52526,1070,2025-09-19,Bank Transfer,Delivered
+52527,1443,2025-09-19,Bank Transfer,Delivered
+52528,1146,2025-09-19,Cash on Delivery,Delivered
+52529,1496,2025-09-20,Cash on Delivery,Delivered
+52530,1089,2025-09-20,Bank Transfer,Delivered
+52531,1266,2025-09-20,Cash on Delivery,Delivered
+52532,1076,2025-09-20,Card,Delivered
+52533,1381,2025-09-20,Mobile Wallet,Cancelled
+52534,1225,2025-09-20,Cash on Delivery,Delivered
+52535,1488,2025-09-20,Cash on Delivery,Delivered
+52536,1542,2025-09-20,Mobile Wallet,Delivered
+52537,1475,2025-09-20,Card,Delivered
+52538,1151,2025-09-20,Card,Cancelled
+52539,1442,2025-09-20,Mobile Wallet,Delivered
+52540,1289,2025-09-20,Bank Transfer,Delivered
+52541,1217,2025-09-20,Mobile Wallet,Delivered
+52542,1204,2025-09-21,Cash on Delivery,Delivered
+52543,1186,2025-09-21,Cash on Delivery,Delivered
+52544,1105,2025-09-21,Mobile Wallet,Delivered
+52545,1162,2025-09-21,Bank Transfer,Delivered
+52546,1444,2025-09-21,Card,Delivered
+52547,1008,2025-09-21,Mobile Wallet,Delivered
+52548,1473,2025-09-21,Cash on Delivery,Delivered
+52549,1482,2025-09-21,Bank Transfer,Delivered
+52550,1512,2025-09-21,Bank Transfer,Delivered
+52551,1004,2025-09-21,Cash on Delivery,Delivered
+52552,1553,2025-09-22,Cash on Delivery,Delivered
+52553,1273,2025-09-22,Cash on Delivery,Delivered
+52554,1478,2025-09-22,Cash on Delivery,Delivered
+52555,1360,2025-09-22,Cash on Delivery,Delivered
+52556,1103,2025-09-22,Bank Transfer,Delivered
+52557,1039,2025-09-22,Card,Delivered
+52558,1326,2025-09-22,Card,Delivered
+52559,1010,2025-09-22,Card,Delivered
+52560,1495,2025-09-22,Cash on Delivery,Delivered
+52561,1323,2025-09-23,Cash on Delivery,Delivered
+52562,1498,2025-09-23,Bank Transfer,Delivered
+52563,1429,2025-09-23,Cash on Delivery,Cancelled
+52564,1495,2025-09-23,Cash on Delivery,Delivered
+52565,1375,2025-09-23,Cash on Delivery,Delivered
+52566,1478,2025-09-23,Cash on Delivery,Delivered
+52567,1090,2025-09-23,Cash on Delivery,Delivered
+52568,1300,2025-09-23,Cash on Delivery,Returned
+52569,1086,2025-09-24,Cash on Delivery,Delivered
+52570,1028,2025-09-24,Cash on Delivery,Delivered
+52571,1043,2025-09-24,Cash on Delivery,Returned
+52572,1197,2025-09-24,Mobile Wallet,Delivered
+52573,1380,2025-09-24,Mobile Wallet,Delivered
+52574,1225,2025-09-24,Mobile Wallet,Delivered
+52575,1176,2025-09-24,Card,Delivered
+52576,1505,2025-09-25,Cash on Delivery,Delivered
+52577,1386,2025-09-25,Card,Delivered
+52578,1057,2025-09-25,Cash on Delivery,Delivered
+52579,1236,2025-09-25,Cash on Delivery,Delivered
+52580,1344,2025-09-25,Cash on Delivery,Delivered
+52581,1433,2025-09-25,Cash on Delivery,Returned
+52582,1200,2025-09-25,Cash on Delivery,Delivered
+52583,1334,2025-09-25,Card,Delivered
+52584,1337,2025-09-25,Mobile Wallet,Delivered
+52585,1454,2025-09-25,Card,Returned
+52586,1083,2025-09-25,Card,Delivered
+52587,1110,2025-09-25,Bank Transfer,Delivered
+52588,1018,2025-09-25,Bank Transfer,Delivered
+52589,1314,2025-09-25,Card,Cancelled
+52590,1137,2025-09-26,Bank Transfer,Returned
+52591,1348,2025-09-26,Card,Delivered
+52592,1506,2025-09-26,Cash on Delivery,Delivered
+52593,1131,2025-09-26,Card,Delivered
+52594,1539,2025-09-26,Cash on Delivery,Delivered
+52595,1346,2025-09-26,Cash on Delivery,Delivered
+52596,1415,2025-09-26,Cash on Delivery,Delivered
+52597,1145,2025-09-26,Mobile Wallet,Delivered
+52598,1442,2025-09-26,Card,Delivered
+52599,1006,2025-09-26,Cash on Delivery,Delivered
+52600,1503,2025-09-27,Cash on Delivery,Delivered
+52601,1435,2025-09-27,Mobile Wallet,Delivered
+52602,1137,2025-09-27,Cash on Delivery,Delivered
+52603,1432,2025-09-27,Cash on Delivery,Delivered
+52604,1560,2025-09-27,Cash on Delivery,Returned
+52605,1415,2025-09-27,Cash on Delivery,Delivered
+52606,1023,2025-09-27,Cash on Delivery,Delivered
+52607,1273,2025-09-27,Card,Delivered
+52608,1554,2025-09-27,Mobile Wallet,Delivered
+52609,1454,2025-09-27,Cash on Delivery,Delivered
+52610,1437,2025-09-27,Mobile Wallet,Delivered
+52611,1077,2025-09-27,Card,Delivered
+52612,1295,2025-09-28,Cash on Delivery,Delivered
+52613,1062,2025-09-28,Cash on Delivery,Delivered
+52614,1455,2025-09-28,Cash on Delivery,Delivered
+52615,1249,2025-09-28,Cash on Delivery,Delivered
+52616,1488,2025-09-28,Cash on Delivery,Delivered
+52617,1153,2025-09-28,Mobile Wallet,Delivered
+52618,1112,2025-09-28,Bank Transfer,Delivered
+52619,1460,2025-09-28,Cash on Delivery,Delivered
+52620,1040,2025-09-28,Bank Transfer,Delivered
+52621,1151,2025-09-28,Mobile Wallet,Delivered
+52622,1288,2025-09-28,Card,Delivered
+52623,1004,2025-09-28,Cash on Delivery,Delivered
+52624,1406,2025-09-29,Mobile Wallet,Delivered
+52625,1358,2025-09-29,Cash on Delivery,Delivered
+52626,1532,2025-09-29,Cash on Delivery,Delivered
+52627,1023,2025-09-29,Cash on Delivery,Delivered
+52628,1315,2025-09-30,Mobile Wallet,Delivered
+52629,1484,2025-09-30,Cash on Delivery,Delivered
+52630,1332,2025-09-30,Card,Delivered
+52631,1322,2025-09-30,Card,Delivered
+52632,1239,2025-09-30,Bank Transfer,Delivered
+52633,1332,2025-09-30,Mobile Wallet,Delivered
+52634,1118,2025-09-30,Mobile Wallet,Returned
+52635,1452,2025-09-30,Card,Delivered
+52636,1448,2025-09-30,Cash on Delivery,Delivered
+52637,1499,2025-09-30,Mobile Wallet,Delivered
+52638,1510,2025-09-30,Bank Transfer,Delivered
+52639,1127,2025-09-30,Card,Delivered
+52640,1385,2025-10-01,Cash on Delivery,Delivered
+52641,1124,2025-10-01,Cash on Delivery,Delivered
+52642,1217,2025-10-01,Card,Delivered
+52643,1396,2025-10-01,Cash on Delivery,Cancelled
+52644,1179,2025-10-01,Card,Delivered
+52645,1336,2025-10-01,Cash on Delivery,Delivered
+52646,1345,2025-10-01,Cash on Delivery,Returned
+52647,1137,2025-10-01,Cash on Delivery,Delivered
+52648,1160,2025-10-01,Cash on Delivery,Delivered
+52649,1164,2025-10-02,Cash on Delivery,Delivered
+52650,1117,2025-10-02,Cash on Delivery,Delivered
+52651,1329,2025-10-02,Mobile Wallet,Delivered
+52652,1107,2025-10-02,Cash on Delivery,Cancelled
+52653,1540,2025-10-03,Bank Transfer,Delivered
+52654,1233,2025-10-03,Cash on Delivery,Delivered
+52655,1266,2025-10-03,Cash on Delivery,Returned
+52656,1475,2025-10-03,Mobile Wallet,Delivered
+52657,1252,2025-10-03,Cash on Delivery,Delivered
+52658,1095,2025-10-03,Cash on Delivery,Delivered
+52659,1079,2025-10-03,Cash on Delivery,Cancelled
+52660,1360,2025-10-03,Cash on Delivery,Delivered
+52661,1230,2025-10-04,Cash on Delivery,Returned
+52662,1469,2025-10-04,Card,Delivered
+52663,1019,2025-10-04,Card,Delivered
+52664,1103,2025-10-04,Cash on Delivery,Delivered
+52665,1459,2025-10-04,Card,Delivered
+52666,1344,2025-10-04,Bank Transfer,Delivered
+52667,1409,2025-10-04,Cash on Delivery,Delivered
+52668,1184,2025-10-04,Cash on Delivery,Delivered
+52669,1107,2025-10-04,Cash on Delivery,Delivered
+52670,1281,2025-10-04,Card,Delivered
+52671,1008,2025-10-04,Cash on Delivery,Delivered
+52672,1547,2025-10-04,Bank Transfer,Delivered
+52673,1067,2025-10-04,Cash on Delivery,Delivered
+52674,1495,2025-10-04,Card,Delivered
+52675,1081,2025-10-05,Cash on Delivery,Delivered
+52676,1127,2025-10-05,Cash on Delivery,Returned
+52677,1242,2025-10-05,Cash on Delivery,Delivered
+52678,1204,2025-10-05,Card,Returned
+52679,1537,2025-10-05,Cash on Delivery,Delivered
+52680,1292,2025-10-05,Bank Transfer,Delivered
+52681,1103,2025-10-05,Cash on Delivery,Delivered
+52682,1513,2025-10-05,Cash on Delivery,Delivered
+52683,1422,2025-10-05,Bank Transfer,Cancelled
+52684,1375,2025-10-05,Cash on Delivery,Delivered
+52685,1022,2025-10-05,Mobile Wallet,Delivered
+52686,1083,2025-10-05,Cash on Delivery,Delivered
+52687,1497,2025-10-05,Cash on Delivery,Delivered
+52688,1010,2025-10-05,Card,Delivered
+52689,1156,2025-10-06,Cash on Delivery,Delivered
+52690,1158,2025-10-06,Cash on Delivery,Delivered
+52691,1544,2025-10-06,Cash on Delivery,Delivered
+52692,1095,2025-10-06,Cash on Delivery,Returned
+52693,1162,2025-10-06,Card,Delivered
+52694,1390,2025-10-06,Card,Delivered
+52695,1127,2025-10-06,Cash on Delivery,Delivered
+52696,1139,2025-10-06,Cash on Delivery,Returned
+52697,1546,2025-10-06,Cash on Delivery,Delivered
+52698,1404,2025-10-06,Cash on Delivery,Delivered
+52699,1061,2025-10-07,Cash on Delivery,Delivered
+52700,1422,2025-10-07,Mobile Wallet,Delivered
+52701,1037,2025-10-07,Card,Delivered
+52702,1051,2025-10-07,Card,Delivered
+52703,1366,2025-10-07,Cash on Delivery,Delivered
+52704,1229,2025-10-07,Cash on Delivery,Delivered
+52705,1546,2025-10-07,Cash on Delivery,Delivered
+52706,1372,2025-10-07,Cash on Delivery,Delivered
+52707,1083,2025-10-07,Card,Delivered
+52708,1238,2025-10-08,Cash on Delivery,Returned
+52709,1358,2025-10-08,Mobile Wallet,Delivered
+52710,1331,2025-10-08,Cash on Delivery,Delivered
+52711,1491,2025-10-08,Mobile Wallet,Delivered
+52712,1473,2025-10-08,Card,Cancelled
+52713,1360,2025-10-08,Mobile Wallet,Delivered
+52714,1246,2025-10-08,Mobile Wallet,Delivered
+52715,1190,2025-10-08,Cash on Delivery,Delivered
+52716,1209,2025-10-08,Mobile Wallet,Delivered
+52717,1514,2025-10-08,Cash on Delivery,Delivered
+52718,1084,2025-10-08,Bank Transfer,Delivered
+52719,1338,2025-10-09,Bank Transfer,Delivered
+52720,1222,2025-10-09,Bank Transfer,Delivered
+52721,1389,2025-10-09,Card,Delivered
+52722,1078,2025-10-09,Mobile Wallet,Delivered
+52723,1542,2025-10-09,Cash on Delivery,Delivered
+52724,1506,2025-10-09,Card,Delivered
+52725,1184,2025-10-09,Cash on Delivery,Delivered
+52726,1115,2025-10-09,Cash on Delivery,Delivered
+52727,1104,2025-10-09,Mobile Wallet,Delivered
+52728,1461,2025-10-10,Mobile Wallet,Cancelled
+52729,1083,2025-10-10,Cash on Delivery,Delivered
+52730,1151,2025-10-10,Cash on Delivery,Delivered
+52731,1321,2025-10-10,Bank Transfer,Cancelled
+52732,1444,2025-10-11,Mobile Wallet,Cancelled
+52733,1452,2025-10-11,Card,Delivered
+52734,1414,2025-10-11,Cash on Delivery,Delivered
+52735,1344,2025-10-11,Cash on Delivery,Delivered
+52736,1197,2025-10-11,Cash on Delivery,Delivered
+52737,1300,2025-10-11,Cash on Delivery,Delivered
+52738,1360,2025-10-11,Mobile Wallet,Delivered
+52739,1087,2025-10-12,Card,Delivered
+52740,1458,2025-10-12,Mobile Wallet,Delivered
+52741,1344,2025-10-12,Card,Delivered
+52742,1072,2025-10-12,Cash on Delivery,Delivered
+52743,1455,2025-10-12,Cash on Delivery,Delivered
+52744,1314,2025-10-12,Mobile Wallet,Delivered
+52745,1331,2025-10-12,Mobile Wallet,Delivered
+52746,1009,2025-10-12,Cash on Delivery,Delivered
+52747,1238,2025-10-13,Cash on Delivery,Delivered
+52748,1193,2025-10-13,Bank Transfer,Delivered
+52749,1025,2025-10-13,Bank Transfer,Cancelled
+52750,1063,2025-10-13,Bank Transfer,Delivered
+52751,1512,2025-10-13,Card,Delivered
+52752,1235,2025-10-13,Cash on Delivery,Cancelled
+52753,1195,2025-10-13,Cash on Delivery,Delivered
+52754,1374,2025-10-13,Cash on Delivery,Delivered
+52755,1443,2025-10-13,Cash on Delivery,Delivered
+52756,1233,2025-10-13,Cash on Delivery,Delivered
+52757,1539,2025-10-13,Cash on Delivery,Delivered
+52758,1073,2025-10-13,Card,Delivered
+52759,1248,2025-10-13,Mobile Wallet,Delivered
+52760,1495,2025-10-13,Card,Delivered
+52761,1327,2025-10-13,Cash on Delivery,Delivered
+52762,1397,2025-10-13,Bank Transfer,Delivered
+52763,1024,2025-10-13,Card,Delivered
+52764,1506,2025-10-13,Mobile Wallet,Delivered
+52765,1010,2025-10-13,Cash on Delivery,Delivered
+52766,1441,2025-10-14,Card,Delivered
+52767,1134,2025-10-14,Cash on Delivery,Delivered
+52768,1166,2025-10-14,Bank Transfer,Delivered
+52769,1152,2025-10-14,Cash on Delivery,Delivered
+52770,1021,2025-10-14,Mobile Wallet,Delivered
+52771,1433,2025-10-14,Cash on Delivery,Cancelled
+52772,1071,2025-10-14,Cash on Delivery,Delivered
+52773,1290,2025-10-14,Cash on Delivery,Delivered
+52774,1532,2025-10-14,Cash on Delivery,Delivered
+52775,1327,2025-10-14,Bank Transfer,Delivered
+52776,1232,2025-10-14,Card,Delivered
+52777,1189,2025-10-15,Mobile Wallet,Delivered
+52778,1072,2025-10-15,Cash on Delivery,Delivered
+52779,1295,2025-10-15,Cash on Delivery,Cancelled
+52780,1332,2025-10-15,Bank Transfer,Returned
+52781,1012,2025-10-15,Cash on Delivery,Delivered
+52782,1117,2025-10-15,Card,Delivered
+52783,1152,2025-10-15,Mobile Wallet,Delivered
+52784,1408,2025-10-15,Card,Delivered
+52785,1186,2025-10-15,Cash on Delivery,Delivered
+52786,1248,2025-10-15,Cash on Delivery,Delivered
+52787,1179,2025-10-15,Cash on Delivery,Delivered
+52788,1384,2025-10-16,Mobile Wallet,Delivered
+52789,1151,2025-10-16,Cash on Delivery,Delivered
+52790,1506,2025-10-16,Cash on Delivery,Delivered
+52791,1013,2025-10-16,Cash on Delivery,Delivered
+52792,1340,2025-10-16,Bank Transfer,Returned
+52793,1480,2025-10-16,Cash on Delivery,Delivered
+52794,1334,2025-10-16,Cash on Delivery,Returned
+52795,1546,2025-10-16,Cash on Delivery,Returned
+52796,1420,2025-10-16,Cash on Delivery,Delivered
+52797,1327,2025-10-16,Card,Delivered
+52798,1007,2025-10-16,Mobile Wallet,Delivered
+52799,1192,2025-10-16,Cash on Delivery,Delivered
+52800,1046,2025-10-16,Card,Cancelled
+52801,1510,2025-10-16,Card,Delivered
+52802,1480,2025-10-16,Card,Delivered
+52803,1160,2025-10-17,Cash on Delivery,Delivered
+52804,1295,2025-10-17,Card,Delivered
+52805,1071,2025-10-17,Card,Delivered
+52806,1241,2025-10-17,Cash on Delivery,Delivered
+52807,1455,2025-10-17,Cash on Delivery,Delivered
+52808,1453,2025-10-17,Mobile Wallet,Delivered
+52809,1011,2025-10-17,Mobile Wallet,Delivered
+52810,1053,2025-10-17,Card,Delivered
+52811,1229,2025-10-17,Cash on Delivery,Delivered
+52812,1228,2025-10-18,Cash on Delivery,Cancelled
+52813,1179,2025-10-18,Mobile Wallet,Returned
+52814,1167,2025-10-18,Cash on Delivery,Delivered
+52815,1285,2025-10-18,Card,Delivered
+52816,1462,2025-10-18,Cash on Delivery,Delivered
+52817,1204,2025-10-18,Mobile Wallet,Delivered
+52818,1124,2025-10-18,Mobile Wallet,Delivered
+52819,1480,2025-10-18,Mobile Wallet,Delivered
+52820,1495,2025-10-18,Bank Transfer,Delivered
+52821,1555,2025-10-18,Card,Delivered
+52822,1089,2025-10-18,Mobile Wallet,Delivered
+52823,1343,2025-10-18,Card,Delivered
+52824,1086,2025-10-18,Bank Transfer,Delivered
+52825,1506,2025-10-18,Bank Transfer,Delivered
+52826,1271,2025-10-19,Cash on Delivery,Delivered
+52827,1534,2025-10-19,Cash on Delivery,Delivered
+52828,1300,2025-10-19,Cash on Delivery,Returned
+52829,1332,2025-10-19,Cash on Delivery,Delivered
+52830,1467,2025-10-19,Mobile Wallet,Delivered
+52831,1025,2025-10-19,Card,Returned
+52832,1010,2025-10-19,Card,Delivered
+52833,1359,2025-10-19,Bank Transfer,Delivered
+52834,1329,2025-10-19,Cash on Delivery,Delivered
+52835,1332,2025-10-19,Cash on Delivery,Delivered
+52836,1115,2025-10-19,Card,Delivered
+52837,1505,2025-10-19,Cash on Delivery,Delivered
+52838,1330,2025-10-19,Cash on Delivery,Delivered
+52839,1225,2025-10-19,Cash on Delivery,Delivered
+52840,1455,2025-10-20,Cash on Delivery,Delivered
+52841,1245,2025-10-20,Card,Delivered
+52842,1248,2025-10-20,Bank Transfer,Returned
+52843,1315,2025-10-20,Cash on Delivery,Delivered
+52844,1147,2025-10-20,Cash on Delivery,Delivered
+52845,1479,2025-10-20,Mobile Wallet,Delivered
+52846,1185,2025-10-20,Cash on Delivery,Delivered
+52847,1281,2025-10-20,Mobile Wallet,Returned
+52848,1531,2025-10-20,Cash on Delivery,Delivered
+52849,1360,2025-10-21,Cash on Delivery,Delivered
+52850,1264,2025-10-21,Cash on Delivery,Delivered
+52851,1051,2025-10-21,Mobile Wallet,Delivered
+52852,1188,2025-10-21,Mobile Wallet,Delivered
+52853,1530,2025-10-21,Cash on Delivery,Delivered
+52854,1334,2025-10-21,Cash on Delivery,Cancelled
+52855,1086,2025-10-21,Cash on Delivery,Delivered
+52856,1043,2025-10-22,Card,Delivered
+52857,1358,2025-10-22,Cash on Delivery,Delivered
+52858,1070,2025-10-22,Cash on Delivery,Cancelled
+52859,1510,2025-10-22,Cash on Delivery,Delivered
+52860,1422,2025-10-22,Card,Returned
+52861,1459,2025-10-22,Cash on Delivery,Delivered
+52862,1473,2025-10-22,Card,Delivered
+52863,1358,2025-10-22,Card,Delivered
+52864,1353,2025-10-22,Card,Delivered
+52865,1400,2025-10-22,Cash on Delivery,Delivered
+52866,1137,2025-10-23,Bank Transfer,Delivered
+52867,1540,2025-10-23,Mobile Wallet,Delivered
+52868,1139,2025-10-23,Cash on Delivery,Delivered
+52869,1345,2025-10-23,Cash on Delivery,Delivered
+52870,1086,2025-10-23,Cash on Delivery,Delivered
+52871,1243,2025-10-23,Card,Delivered
+52872,1107,2025-10-23,Cash on Delivery,Cancelled
+52873,1426,2025-10-23,Cash on Delivery,Delivered
+52874,1237,2025-10-23,Cash on Delivery,Delivered
+52875,1216,2025-10-24,Card,Delivered
+52876,1154,2025-10-24,Mobile Wallet,Delivered
+52877,1273,2025-10-24,Cash on Delivery,Delivered
+52878,1330,2025-10-24,Cash on Delivery,Delivered
+52879,1455,2025-10-24,Bank Transfer,Delivered
+52880,1553,2025-10-24,Card,Delivered
+52881,1021,2025-10-24,Cash on Delivery,Delivered
+52882,1356,2025-10-24,Bank Transfer,Delivered
+52883,1112,2025-10-24,Cash on Delivery,Delivered
+52884,1022,2025-10-24,Cash on Delivery,Delivered
+52885,1189,2025-10-24,Mobile Wallet,Delivered
+52886,1443,2025-10-24,Mobile Wallet,Delivered
+52887,1429,2025-10-25,Mobile Wallet,Delivered
+52888,1113,2025-10-25,Mobile Wallet,Delivered
+52889,1055,2025-10-25,Cash on Delivery,Delivered
+52890,1495,2025-10-25,Mobile Wallet,Delivered
+52891,1243,2025-10-25,Mobile Wallet,Delivered
+52892,1197,2025-10-25,Mobile Wallet,Cancelled
+52893,1004,2025-10-25,Mobile Wallet,Delivered
+52894,1012,2025-10-25,Card,Delivered
+52895,1258,2025-10-25,Card,Delivered
+52896,1173,2025-10-25,Card,Delivered
+52897,1404,2025-10-25,Cash on Delivery,Delivered
+52898,1245,2025-10-25,Cash on Delivery,Delivered
+52899,1229,2025-10-26,Mobile Wallet,Delivered
+52900,1285,2025-10-26,Cash on Delivery,Delivered
+52901,1053,2025-10-26,Mobile Wallet,Delivered
+52902,1053,2025-10-26,Cash on Delivery,Delivered
+52903,1189,2025-10-26,Mobile Wallet,Delivered
+52904,1010,2025-10-26,Bank Transfer,Delivered
+52905,1008,2025-10-26,Mobile Wallet,Delivered
+52906,1388,2025-10-26,Cash on Delivery,Delivered
+52907,1085,2025-10-27,Cash on Delivery,Delivered
+52908,1154,2025-10-27,Card,Delivered
+52909,1360,2025-10-27,Cash on Delivery,Delivered
+52910,1418,2025-10-27,Cash on Delivery,Delivered
+52911,1404,2025-10-27,Card,Delivered
+52912,1559,2025-10-27,Mobile Wallet,Delivered
+52913,1528,2025-10-27,Mobile Wallet,Delivered
+52914,1083,2025-10-27,Cash on Delivery,Delivered
+52915,1506,2025-10-27,Cash on Delivery,Delivered
+52916,1418,2025-10-27,Bank Transfer,Delivered
+52917,1152,2025-10-27,Cash on Delivery,Delivered
+52918,1344,2025-10-27,Cash on Delivery,Delivered
+52919,1485,2025-10-27,Cash on Delivery,Delivered
+52920,1242,2025-10-27,Cash on Delivery,Delivered
+52921,1197,2025-10-28,Card,Delivered
+52922,1518,2025-10-28,Cash on Delivery,Delivered
+52923,1095,2025-10-28,Cash on Delivery,Delivered
+52924,1323,2025-10-28,Cash on Delivery,Returned
+52925,1285,2025-10-28,Cash on Delivery,Delivered
+52926,1514,2025-10-28,Cash on Delivery,Delivered
+52927,1046,2025-10-28,Cash on Delivery,Delivered
+52928,1532,2025-10-29,Cash on Delivery,Delivered
+52929,1177,2025-10-29,Cash on Delivery,Delivered
+52930,1195,2025-10-29,Cash on Delivery,Returned
+52931,1544,2025-10-29,Bank Transfer,Delivered
+52932,1422,2025-10-29,Card,Delivered
+52933,1380,2025-10-29,Card,Delivered
+52934,1367,2025-10-29,Cash on Delivery,Cancelled
+52935,1025,2025-10-29,Bank Transfer,Returned
+52936,1255,2025-10-29,Card,Delivered
+52937,1019,2025-10-29,Card,Delivered
+52938,1537,2025-10-30,Card,Delivered
+52939,1406,2025-10-30,Bank Transfer,Delivered
+52940,1266,2025-10-30,Cash on Delivery,Delivered
+52941,1019,2025-10-30,Mobile Wallet,Delivered
+52942,1233,2025-10-30,Cash on Delivery,Delivered
+52943,1008,2025-10-30,Cash on Delivery,Cancelled
+52944,1083,2025-10-30,Cash on Delivery,Delivered
+52945,1008,2025-10-30,Cash on Delivery,Delivered
+52946,1054,2025-10-31,Cash on Delivery,Returned
+52947,1096,2025-10-31,Bank Transfer,Delivered
+52948,1379,2025-10-31,Cash on Delivery,Delivered
+52949,1071,2025-10-31,Card,Delivered
+52950,1158,2025-10-31,Cash on Delivery,Delivered
+52951,1292,2025-10-31,Bank Transfer,Delivered
+52952,1406,2025-10-31,Card,Delivered
+52953,1190,2025-10-31,Cash on Delivery,Returned
+52954,1418,2025-11-01,Mobile Wallet,Delivered
+52955,1466,2025-11-01,Mobile Wallet,Delivered
+52956,1493,2025-11-01,Cash on Delivery,Delivered
+52957,1418,2025-11-01,Cash on Delivery,Delivered
+52958,1235,2025-11-01,Card,Cancelled
+52959,1535,2025-11-01,Mobile Wallet,Delivered
+52960,1083,2025-11-01,Cash on Delivery,Delivered
+52961,1459,2025-11-01,Cash on Delivery,Delivered
+52962,1529,2025-11-01,Cash on Delivery,Delivered
+52963,1259,2025-11-01,Cash on Delivery,Delivered
+52964,1225,2025-11-01,Mobile Wallet,Delivered
+52965,1404,2025-11-01,Cash on Delivery,Delivered
+52966,1132,2025-11-01,Card,Delivered
+52967,1466,2025-11-01,Cash on Delivery,Delivered
+52968,1055,2025-11-02,Bank Transfer,Delivered
+52969,1068,2025-11-02,Bank Transfer,Delivered
+52970,1249,2025-11-02,Bank Transfer,Delivered
+52971,1501,2025-11-02,Cash on Delivery,Returned
+52972,1044,2025-11-02,Cash on Delivery,Delivered
+52973,1553,2025-11-02,Mobile Wallet,Delivered
+52974,1019,2025-11-02,Cash on Delivery,Delivered
+52975,1510,2025-11-02,Cash on Delivery,Delivered
+52976,1200,2025-11-02,Mobile Wallet,Returned
+52977,1330,2025-11-02,Cash on Delivery,Returned
+52978,1330,2025-11-02,Bank Transfer,Cancelled
+52979,1280,2025-11-02,Cash on Delivery,Delivered
+52980,1359,2025-11-02,Cash on Delivery,Delivered
+52981,1542,2025-11-02,Cash on Delivery,Delivered
+52982,1469,2025-11-03,Cash on Delivery,Delivered
+52983,1501,2025-11-03,Cash on Delivery,Delivered
+52984,1018,2025-11-03,Card,Delivered
+52985,1353,2025-11-03,Cash on Delivery,Delivered
+52986,1492,2025-11-03,Card,Delivered
+52987,1341,2025-11-03,Card,Delivered
+52988,1343,2025-11-03,Mobile Wallet,Delivered
+52989,1185,2025-11-03,Card,Delivered
+52990,1083,2025-11-03,Card,Delivered
+52991,1162,2025-11-03,Card,Delivered
+52992,1232,2025-11-04,Cash on Delivery,Delivered
+52993,1165,2025-11-04,Card,Delivered
+52994,1553,2025-11-04,Cash on Delivery,Delivered
+52995,1409,2025-11-04,Cash on Delivery,Delivered
+52996,1358,2025-11-04,Card,Returned
+52997,1444,2025-11-05,Bank Transfer,Delivered
+52998,1210,2025-11-05,Bank Transfer,Delivered
+52999,1277,2025-11-05,Mobile Wallet,Delivered
+53000,1414,2025-11-05,Cash on Delivery,Delivered
+53001,1113,2025-11-05,Cash on Delivery,Delivered
+53002,1288,2025-11-06,Cash on Delivery,Delivered
+53003,1348,2025-11-06,Cash on Delivery,Delivered
+53004,1510,2025-11-06,Cash on Delivery,Delivered
+53005,1330,2025-11-06,Cash on Delivery,Delivered
+53006,1149,2025-11-06,Cash on Delivery,Delivered
+53007,1154,2025-11-06,Card,Delivered
+53008,1204,2025-11-06,Card,Delivered
+53009,1408,2025-11-07,Cash on Delivery,Delivered
+53010,1149,2025-11-07,Card,Delivered
+53011,1443,2025-11-07,Mobile Wallet,Delivered
+53012,1146,2025-11-07,Cash on Delivery,Delivered
+53013,1289,2025-11-07,Card,Delivered
+53014,1374,2025-11-07,Mobile Wallet,Delivered
+53015,1083,2025-11-07,Mobile Wallet,Delivered
+53016,1161,2025-11-08,Mobile Wallet,Cancelled
+53017,1212,2025-11-08,Mobile Wallet,Delivered
+53018,1394,2025-11-08,Cash on Delivery,Delivered
+53019,1262,2025-11-08,Mobile Wallet,Returned
+53020,1249,2025-11-08,Cash on Delivery,Delivered
+53021,1289,2025-11-08,Card,Delivered
+53022,1330,2025-11-08,Cash on Delivery,Cancelled
+53023,1052,2025-11-08,Cash on Delivery,Delivered
+53024,1542,2025-11-08,Cash on Delivery,Returned
+53025,1137,2025-11-08,Card,Cancelled
+53026,1018,2025-11-09,Cash on Delivery,Delivered
+53027,1347,2025-11-09,Cash on Delivery,Delivered
+53028,1008,2025-11-09,Mobile Wallet,Delivered
+53029,1217,2025-11-09,Mobile Wallet,Delivered
+53030,1107,2025-11-09,Card,Cancelled
+53031,1054,2025-11-09,Mobile Wallet,Returned
+53032,1262,2025-11-09,Cash on Delivery,Delivered
+53033,1207,2025-11-09,Cash on Delivery,Delivered
+53034,1242,2025-11-09,Bank Transfer,Returned
+53035,1514,2025-11-09,Cash on Delivery,Returned
+53036,1514,2025-11-09,Mobile Wallet,Delivered
+53037,1336,2025-11-09,Card,Delivered
+53038,1300,2025-11-09,Cash on Delivery,Delivered
+53039,1314,2025-11-09,Bank Transfer,Delivered
+53040,1279,2025-11-09,Mobile Wallet,Delivered
+53041,1130,2025-11-09,Cash on Delivery,Delivered
+53042,1071,2025-11-09,Card,Delivered
+53043,1251,2025-11-09,Cash on Delivery,Delivered
+53044,1370,2025-11-09,Cash on Delivery,Delivered
+53045,1066,2025-11-09,Cash on Delivery,Delivered
+53046,1031,2025-11-09,Card,Delivered
+53047,1116,2025-11-09,Card,Delivered
+53048,1048,2025-11-09,Cash on Delivery,Delivered
+53049,1036,2025-11-09,Cash on Delivery,Delivered
+53050,1290,2025-11-09,Cash on Delivery,Delivered
+53051,1495,2025-11-09,Cash on Delivery,Returned
+53052,1546,2025-11-09,Cash on Delivery,Cancelled
+53053,1067,2025-11-09,Cash on Delivery,Delivered
+53054,1261,2025-11-09,Card,Delivered
+53055,1151,2025-11-09,Mobile Wallet,Delivered
+53056,1168,2025-11-09,Cash on Delivery,Delivered
+53057,1546,2025-11-09,Card,Delivered
+53058,1309,2025-11-09,Cash on Delivery,Delivered
+53059,1343,2025-11-09,Cash on Delivery,Delivered
+53060,1265,2025-11-09,Cash on Delivery,Returned
+53061,1432,2025-11-09,Card,Delivered
+53062,1152,2025-11-09,Cash on Delivery,Delivered
+53063,1160,2025-11-09,Cash on Delivery,Delivered
+53064,1107,2025-11-09,Cash on Delivery,Delivered
+53065,1200,2025-11-09,Mobile Wallet,Delivered
+53066,1305,2025-11-09,Cash on Delivery,Delivered
+53067,1393,2025-11-09,Mobile Wallet,Delivered
+53068,1064,2025-11-09,Cash on Delivery,Delivered
+53069,1332,2025-11-09,Cash on Delivery,Delivered
+53070,1043,2025-11-09,Cash on Delivery,Delivered
+53071,1103,2025-11-09,Cash on Delivery,Delivered
+53072,1006,2025-11-09,Cash on Delivery,Delivered
+53073,1137,2025-11-09,Card,Delivered
+53074,1281,2025-11-09,Card,Returned
+53075,1238,2025-11-09,Cash on Delivery,Delivered
+53076,1386,2025-11-09,Cash on Delivery,Delivered
+53077,1083,2025-11-09,Card,Delivered
+53078,1372,2025-11-09,Mobile Wallet,Delivered
+53079,1021,2025-11-09,Cash on Delivery,Delivered
+53080,1120,2025-11-09,Mobile Wallet,Delivered
+53081,1443,2025-11-09,Cash on Delivery,Delivered
+53082,1360,2025-11-09,Mobile Wallet,Returned
+53083,1504,2025-11-09,Cash on Delivery,Delivered
+53084,1200,2025-11-09,Card,Delivered
+53085,1370,2025-11-09,Card,Delivered
+53086,1337,2025-11-09,Mobile Wallet,Delivered
+53087,1180,2025-11-10,Cash on Delivery,Delivered
+53088,1473,2025-11-10,Cash on Delivery,Cancelled
+53089,1395,2025-11-10,Card,Delivered
+53090,1448,2025-11-10,Cash on Delivery,Delivered
+53091,1178,2025-11-10,Card,Returned
+53092,1451,2025-11-10,Cash on Delivery,Delivered
+53093,1098,2025-11-10,Bank Transfer,Delivered
+53094,1349,2025-11-10,Cash on Delivery,Delivered
+53095,1030,2025-11-10,Mobile Wallet,Cancelled
+53096,1462,2025-11-10,Mobile Wallet,Delivered
+53097,1359,2025-11-10,Cash on Delivery,Delivered
+53098,1130,2025-11-10,Mobile Wallet,Delivered
+53099,1470,2025-11-10,Mobile Wallet,Delivered
+53100,1412,2025-11-10,Cash on Delivery,Delivered
+53101,1019,2025-11-10,Cash on Delivery,Delivered
+53102,1088,2025-11-10,Bank Transfer,Delivered
+53103,1224,2025-11-10,Card,Delivered
+53104,1083,2025-11-10,Cash on Delivery,Cancelled
+53105,1334,2025-11-10,Cash on Delivery,Delivered
+53106,1156,2025-11-10,Bank Transfer,Delivered
+53107,1343,2025-11-10,Card,Returned
+53108,1453,2025-11-10,Mobile Wallet,Delivered
+53109,1348,2025-11-10,Mobile Wallet,Delivered
+53110,1112,2025-11-10,Cash on Delivery,Delivered
+53111,1438,2025-11-10,Mobile Wallet,Delivered
+53112,1315,2025-11-10,Card,Delivered
+53113,1358,2025-11-10,Cash on Delivery,Delivered
+53114,1025,2025-11-10,Cash on Delivery,Delivered
+53115,1322,2025-11-10,Card,Delivered
+53116,1444,2025-11-10,Card,Delivered
+53117,1255,2025-11-10,Cash on Delivery,Delivered
+53118,1299,2025-11-10,Card,Cancelled
+53119,1238,2025-11-10,Mobile Wallet,Delivered
+53120,1132,2025-11-10,Cash on Delivery,Delivered
+53121,1299,2025-11-10,Bank Transfer,Delivered
+53122,1366,2025-11-10,Cash on Delivery,Cancelled
+53123,1465,2025-11-10,Mobile Wallet,Delivered
+53124,1064,2025-11-10,Bank Transfer,Delivered
+53125,1112,2025-11-10,Card,Delivered
+53126,1088,2025-11-10,Mobile Wallet,Delivered
+53127,1533,2025-11-10,Bank Transfer,Returned
+53128,1151,2025-11-10,Cash on Delivery,Delivered
+53129,1076,2025-11-10,Cash on Delivery,Delivered
+53130,1161,2025-11-10,Bank Transfer,Returned
+53131,1504,2025-11-10,Bank Transfer,Cancelled
+53132,1493,2025-11-10,Cash on Delivery,Delivered
+53133,1263,2025-11-10,Card,Delivered
+53134,1189,2025-11-10,Bank Transfer,Returned
+53135,1390,2025-11-10,Cash on Delivery,Returned
+53136,1062,2025-11-10,Card,Delivered
+53137,1395,2025-11-10,Bank Transfer,Delivered
+53138,1137,2025-11-10,Cash on Delivery,Delivered
+53139,1532,2025-11-10,Cash on Delivery,Returned
+53140,1087,2025-11-10,Card,Delivered
+53141,1222,2025-11-10,Cash on Delivery,Delivered
+53142,1330,2025-11-10,Mobile Wallet,Delivered
+53143,1359,2025-11-10,Cash on Delivery,Delivered
+53144,1051,2025-11-10,Cash on Delivery,Delivered
+53145,1547,2025-11-10,Bank Transfer,Delivered
+53146,1112,2025-11-10,Cash on Delivery,Delivered
+53147,1130,2025-11-10,Cash on Delivery,Delivered
+53148,1200,2025-11-10,Card,Delivered
+53149,1245,2025-11-10,Mobile Wallet,Delivered
+53150,1002,2025-11-10,Bank Transfer,Delivered
+53151,1079,2025-11-10,Card,Returned
+53152,1405,2025-11-11,Mobile Wallet,Delivered
+53153,1332,2025-11-11,Cash on Delivery,Delivered
+53154,1067,2025-11-11,Cash on Delivery,Delivered
+53155,1292,2025-11-11,Cash on Delivery,Delivered
+53156,1116,2025-11-11,Cash on Delivery,Delivered
+53157,1162,2025-11-11,Card,Delivered
+53158,1510,2025-11-11,Cash on Delivery,Delivered
+53159,1248,2025-11-11,Mobile Wallet,Delivered
+53160,1089,2025-11-11,Cash on Delivery,Delivered
+53161,1055,2025-11-11,Cash on Delivery,Delivered
+53162,1084,2025-11-11,Mobile Wallet,Delivered
+53163,1358,2025-11-11,Cash on Delivery,Delivered
+53164,1299,2025-11-11,Mobile Wallet,Delivered
+53165,1405,2025-11-11,Cash on Delivery,Returned
+53166,1316,2025-11-11,Card,Delivered
+53167,1050,2025-11-11,Bank Transfer,Delivered
+53168,1452,2025-11-11,Cash on Delivery,Delivered
+53169,1288,2025-11-11,Card,Returned
+53170,1041,2025-11-11,Bank Transfer,Delivered
+53171,1115,2025-11-11,Card,Delivered
+53172,1018,2025-11-11,Bank Transfer,Delivered
+53173,1264,2025-11-11,Cash on Delivery,Delivered
+53174,1301,2025-11-11,Cash on Delivery,Delivered
+53175,1416,2025-11-11,Cash on Delivery,Delivered
+53176,1538,2025-11-11,Card,Delivered
+53177,1030,2025-11-11,Cash on Delivery,Delivered
+53178,1442,2025-11-11,Card,Delivered
+53179,1162,2025-11-11,Cash on Delivery,Delivered
+53180,1374,2025-11-11,Card,Delivered
+53181,1236,2025-11-11,Cash on Delivery,Delivered
+53182,1312,2025-11-11,Mobile Wallet,Returned
+53183,1330,2025-11-11,Mobile Wallet,Delivered
+53184,1200,2025-11-11,Card,Returned
+53185,1448,2025-11-11,Mobile Wallet,Delivered
+53186,1160,2025-11-11,Card,Delivered
+53187,1412,2025-11-11,Cash on Delivery,Delivered
+53188,1384,2025-11-11,Cash on Delivery,Delivered
+53189,1480,2025-11-11,Card,Delivered
+53190,1367,2025-11-11,Mobile Wallet,Delivered
+53191,1359,2025-11-11,Cash on Delivery,Returned
+53192,1127,2025-11-11,Bank Transfer,Delivered
+53193,1031,2025-11-11,Cash on Delivery,Delivered
+53194,1248,2025-11-11,Bank Transfer,Delivered
+53195,1115,2025-11-11,Mobile Wallet,Cancelled
+53196,1453,2025-11-11,Card,Delivered
+53197,1359,2025-11-11,Bank Transfer,Delivered
+53198,1183,2025-11-11,Cash on Delivery,Delivered
+53199,1025,2025-11-11,Mobile Wallet,Delivered
+53200,1387,2025-11-11,Cash on Delivery,Delivered
+53201,1420,2025-11-11,Card,Delivered
+53202,1147,2025-11-11,Mobile Wallet,Delivered
+53203,1015,2025-11-11,Cash on Delivery,Delivered
+53204,1127,2025-11-12,Mobile Wallet,Delivered
+53205,1319,2025-11-12,Mobile Wallet,Returned
+53206,1514,2025-11-12,Cash on Delivery,Delivered
+53207,1501,2025-11-12,Cash on Delivery,Returned
+53208,1433,2025-11-12,Card,Delivered
+53209,1330,2025-11-12,Cash on Delivery,Delivered
+53210,1130,2025-11-12,Cash on Delivery,Delivered
+53211,1164,2025-11-12,Card,Returned
+53212,1501,2025-11-12,Cash on Delivery,Cancelled
+53213,1299,2025-11-12,Cash on Delivery,Delivered
+53214,1421,2025-11-12,Mobile Wallet,Delivered
+53215,1401,2025-11-12,Mobile Wallet,Delivered
+53216,1142,2025-11-12,Cash on Delivery,Delivered
+53217,1083,2025-11-12,Cash on Delivery,Delivered
+53218,1405,2025-11-12,Card,Delivered
+53219,1044,2025-11-12,Cash on Delivery,Delivered
+53220,1224,2025-11-12,Mobile Wallet,Cancelled
+53221,1008,2025-11-12,Bank Transfer,Delivered
+53222,1422,2025-11-12,Card,Delivered
+53223,1137,2025-11-12,Bank Transfer,Delivered
+53224,1154,2025-11-12,Cash on Delivery,Delivered
+53225,1358,2025-11-12,Mobile Wallet,Delivered
+53226,1544,2025-11-12,Bank Transfer,Delivered
+53227,1007,2025-11-12,Cash on Delivery,Delivered
+53228,1180,2025-11-12,Card,Delivered
+53229,1378,2025-11-12,Cash on Delivery,Delivered
+53230,1192,2025-11-12,Cash on Delivery,Delivered
+53231,1024,2025-11-12,Cash on Delivery,Delivered
+53232,1077,2025-11-12,Bank Transfer,Delivered
+53233,1299,2025-11-12,Card,Delivered
+53234,1510,2025-11-12,Card,Delivered
+53235,1048,2025-11-12,Bank Transfer,Returned
+53236,1417,2025-11-12,Card,Delivered
+53237,1152,2025-11-12,Card,Returned
+53238,1454,2025-11-12,Card,Delivered
+53239,1380,2025-11-12,Cash on Delivery,Delivered
+53240,1233,2025-11-12,Cash on Delivery,Delivered
+53241,1179,2025-11-12,Cash on Delivery,Delivered
+53242,1301,2025-11-12,Cash on Delivery,Delivered
+53243,1299,2025-11-12,Cash on Delivery,Delivered
+53244,1055,2025-11-12,Cash on Delivery,Delivered
+53245,1120,2025-11-12,Mobile Wallet,Delivered
+53246,1379,2025-11-12,Mobile Wallet,Delivered
+53247,1009,2025-11-12,Card,Returned
+53248,1406,2025-11-12,Card,Delivered
+53249,1311,2025-11-12,Cash on Delivery,Cancelled
+53250,1478,2025-11-12,Bank Transfer,Delivered
+53251,1439,2025-11-12,Cash on Delivery,Delivered
+53252,1537,2025-11-12,Cash on Delivery,Delivered
+53253,1313,2025-11-12,Cash on Delivery,Delivered
+53254,1435,2025-11-12,Bank Transfer,Delivered
+53255,1504,2025-11-12,Card,Delivered
+53256,1327,2025-11-12,Cash on Delivery,Delivered
+53257,1019,2025-11-12,Cash on Delivery,Delivered
+53258,1417,2025-11-12,Card,Delivered
+53259,1469,2025-11-12,Cash on Delivery,Delivered
+53260,1298,2025-11-12,Cash on Delivery,Delivered
+53261,1393,2025-11-12,Cash on Delivery,Delivered
+53262,1183,2025-11-12,Card,Delivered
+53263,1204,2025-11-12,Cash on Delivery,Delivered
+53264,1541,2025-11-12,Cash on Delivery,Delivered
+53265,1236,2025-11-12,Cash on Delivery,Delivered
+53266,1123,2025-11-13,Mobile Wallet,Cancelled
+53267,1093,2025-11-13,Cash on Delivery,Delivered
+53268,1155,2025-11-13,Bank Transfer,Returned
+53269,1353,2025-11-13,Cash on Delivery,Delivered
+53270,1300,2025-11-13,Cash on Delivery,Delivered
+53271,1235,2025-11-13,Card,Delivered
+53272,1493,2025-11-13,Mobile Wallet,Delivered
+53273,1344,2025-11-13,Cash on Delivery,Delivered
+53274,1164,2025-11-13,Mobile Wallet,Delivered
+53275,1005,2025-11-13,Cash on Delivery,Delivered
+53276,1510,2025-11-13,Cash on Delivery,Delivered
+53277,1067,2025-11-13,Bank Transfer,Delivered
+53278,1513,2025-11-13,Cash on Delivery,Delivered
+53279,1459,2025-11-13,Card,Delivered
+53280,1460,2025-11-13,Cash on Delivery,Delivered
+53281,1254,2025-11-13,Cash on Delivery,Delivered
+53282,1559,2025-11-13,Cash on Delivery,Cancelled
+53283,1362,2025-11-13,Mobile Wallet,Delivered
+53284,1493,2025-11-13,Card,Delivered
+53285,1347,2025-11-13,Cash on Delivery,Delivered
+53286,1417,2025-11-13,Cash on Delivery,Delivered
+53287,1166,2025-11-13,Bank Transfer,Delivered
+53288,1541,2025-11-13,Mobile Wallet,Returned
+53289,1179,2025-11-13,Card,Delivered
+53290,1189,2025-11-13,Mobile Wallet,Delivered
+53291,1189,2025-11-13,Cash on Delivery,Returned
+53292,1083,2025-11-13,Cash on Delivery,Delivered
+53293,1079,2025-11-13,Cash on Delivery,Delivered
+53294,1036,2025-11-13,Cash on Delivery,Delivered
+53295,1455,2025-11-13,Bank Transfer,Delivered
+53296,1422,2025-11-13,Card,Delivered
+53297,1286,2025-11-13,Card,Delivered
+53298,1209,2025-11-13,Mobile Wallet,Delivered
+53299,1300,2025-11-13,Cash on Delivery,Delivered
+53300,1325,2025-11-13,Cash on Delivery,Cancelled
+53301,1076,2025-11-13,Cash on Delivery,Delivered
+53302,1421,2025-11-13,Cash on Delivery,Delivered
+53303,1150,2025-11-13,Cash on Delivery,Delivered
+53304,1183,2025-11-13,Card,Delivered
+53305,1045,2025-11-13,Cash on Delivery,Delivered
+53306,1200,2025-11-13,Card,Delivered
+53307,1200,2025-11-13,Mobile Wallet,Delivered
+53308,1389,2025-11-13,Bank Transfer,Delivered
+53309,1121,2025-11-13,Bank Transfer,Delivered
+53310,1118,2025-11-13,Cash on Delivery,Returned
+53311,1356,2025-11-13,Mobile Wallet,Delivered
+53312,1092,2025-11-13,Bank Transfer,Delivered
+53313,1422,2025-11-13,Cash on Delivery,Cancelled
+53314,1410,2025-11-13,Mobile Wallet,Delivered
+53315,1058,2025-11-13,Card,Delivered
+53316,1461,2025-11-13,Cash on Delivery,Delivered
+53317,1513,2025-11-13,Card,Cancelled
+53318,1151,2025-11-13,Cash on Delivery,Delivered
+53319,1427,2025-11-13,Cash on Delivery,Delivered
+53320,1083,2025-11-13,Card,Delivered
+53321,1217,2025-11-13,Card,Delivered
+53322,1358,2025-11-13,Cash on Delivery,Delivered
+53323,1479,2025-11-13,Card,Delivered
+53324,1240,2025-11-13,Cash on Delivery,Delivered
+53325,1554,2025-11-13,Card,Delivered
+53326,1381,2025-11-13,Card,Delivered
+53327,1008,2025-11-14,Mobile Wallet,Delivered
+53328,1546,2025-11-14,Mobile Wallet,Delivered
+53329,1493,2025-11-14,Card,Delivered
+53330,1290,2025-11-14,Bank Transfer,Delivered
+53331,1372,2025-11-14,Cash on Delivery,Delivered
+53332,1248,2025-11-14,Cash on Delivery,Delivered
+53333,1013,2025-11-14,Mobile Wallet,Delivered
+53334,1230,2025-11-14,Cash on Delivery,Delivered
+53335,1127,2025-11-14,Cash on Delivery,Delivered
+53336,1183,2025-11-14,Card,Delivered
+53337,1089,2025-11-15,Cash on Delivery,Delivered
+53338,1162,2025-11-15,Cash on Delivery,Delivered
+53339,1085,2025-11-15,Bank Transfer,Delivered
+53340,1098,2025-11-15,Bank Transfer,Delivered
+53341,1039,2025-11-15,Bank Transfer,Delivered
+53342,1467,2025-11-15,Card,Returned
+53343,1261,2025-11-15,Mobile Wallet,Returned
+53344,1334,2025-11-15,Bank Transfer,Delivered
+53345,1122,2025-11-15,Card,Delivered
+53346,1553,2025-11-15,Mobile Wallet,Delivered
+53347,1504,2025-11-16,Cash on Delivery,Delivered
+53348,1453,2025-11-16,Mobile Wallet,Cancelled
+53349,1128,2025-11-16,Card,Delivered
+53350,1089,2025-11-16,Bank Transfer,Delivered
+53351,1451,2025-11-16,Card,Cancelled
+53352,1325,2025-11-16,Cash on Delivery,Delivered
+53353,1544,2025-11-16,Card,Delivered
+53354,1094,2025-11-16,Cash on Delivery,Delivered
+53355,1525,2025-11-16,Mobile Wallet,Delivered
+53356,1553,2025-11-17,Mobile Wallet,Delivered
+53357,1021,2025-11-17,Cash on Delivery,Delivered
+53358,1263,2025-11-17,Card,Delivered
+53359,1454,2025-11-18,Card,Delivered
+53360,1130,2025-11-18,Cash on Delivery,Delivered
+53361,1098,2025-11-18,Card,Delivered
+53362,1259,2025-11-18,Cash on Delivery,Delivered
+53363,1117,2025-11-18,Mobile Wallet,Delivered
+53364,1545,2025-11-18,Mobile Wallet,Delivered
+53365,1241,2025-11-18,Bank Transfer,Delivered
+53366,1086,2025-11-18,Cash on Delivery,Delivered
+53367,1447,2025-11-18,Cash on Delivery,Delivered
+53368,1534,2025-11-18,Bank Transfer,Delivered
+53369,1484,2025-11-19,Cash on Delivery,Delivered
+53370,1156,2025-11-19,Mobile Wallet,Delivered
+53371,1404,2025-11-19,Card,Cancelled
+53372,1217,2025-11-19,Bank Transfer,Delivered
+53373,1443,2025-11-19,Cash on Delivery,Delivered
+53374,1153,2025-11-19,Cash on Delivery,Delivered
+53375,1308,2025-11-19,Cash on Delivery,Returned
+53376,1132,2025-11-20,Cash on Delivery,Delivered
+53377,1053,2025-11-20,Card,Delivered
+53378,1195,2025-11-20,Cash on Delivery,Delivered
+53379,1019,2025-11-20,Mobile Wallet,Delivered
+53380,1542,2025-11-20,Cash on Delivery,Delivered
+53381,1386,2025-11-20,Mobile Wallet,Returned
+53382,1051,2025-11-21,Cash on Delivery,Delivered
+53383,1499,2025-11-21,Cash on Delivery,Delivered
+53384,1495,2025-11-21,Bank Transfer,Delivered
+53385,1067,2025-11-21,Cash on Delivery,Delivered
+53386,1459,2025-11-21,Card,Delivered
+53387,1052,2025-11-21,Bank Transfer,Delivered
+53388,1426,2025-11-21,Cash on Delivery,Delivered
+53389,1050,2025-11-21,Cash on Delivery,Delivered
+53390,1044,2025-11-21,Mobile Wallet,Delivered
+53391,1347,2025-11-21,Mobile Wallet,Delivered
+53392,1379,2025-11-21,Cash on Delivery,Delivered
+53393,1259,2025-11-21,Card,Delivered
+53394,1151,2025-11-22,Mobile Wallet,Delivered
+53395,1160,2025-11-22,Cash on Delivery,Delivered
+53396,1528,2025-11-22,Cash on Delivery,Delivered
+53397,1295,2025-11-22,Cash on Delivery,Delivered
+53398,1440,2025-11-22,Bank Transfer,Returned
+53399,1527,2025-11-22,Cash on Delivery,Delivered
+53400,1157,2025-11-22,Cash on Delivery,Delivered
+53401,1035,2025-11-22,Cash on Delivery,Delivered
+53402,1289,2025-11-22,Card,Delivered
+53403,1004,2025-11-22,Cash on Delivery,Delivered
+53404,1373,2025-11-23,Card,Delivered
+53405,1191,2025-11-23,Cash on Delivery,Delivered
+53406,1070,2025-11-23,Mobile Wallet,Delivered
+53407,1048,2025-11-23,Cash on Delivery,Delivered
+53408,1539,2025-11-23,Cash on Delivery,Returned
+53409,1490,2025-11-23,Cash on Delivery,Delivered
+53410,1025,2025-11-23,Cash on Delivery,Delivered
+53411,1072,2025-11-23,Cash on Delivery,Delivered
+53412,1130,2025-11-23,Mobile Wallet,Delivered
+53413,1184,2025-11-23,Mobile Wallet,Delivered
+53414,1560,2025-11-23,Cash on Delivery,Delivered
+53415,1136,2025-11-23,Cash on Delivery,Delivered
+53416,1008,2025-11-24,Cash on Delivery,Delivered
+53417,1144,2025-11-24,Card,Delivered
+53418,1492,2025-11-24,Card,Delivered
+53419,1344,2025-11-24,Mobile Wallet,Delivered
+53420,1374,2025-11-24,Cash on Delivery,Delivered
+53421,1374,2025-11-24,Mobile Wallet,Delivered
+53422,1151,2025-11-24,Card,Delivered
+53423,1422,2025-11-24,Cash on Delivery,Delivered
+53424,1115,2025-11-25,Bank Transfer,Delivered
+53425,1442,2025-11-25,Mobile Wallet,Delivered
+53426,1295,2025-11-25,Cash on Delivery,Delivered
+53427,1124,2025-11-25,Cash on Delivery,Delivered
+53428,1279,2025-11-25,Mobile Wallet,Delivered
+53429,1337,2025-11-26,Card,Delivered
+53430,1168,2025-11-26,Cash on Delivery,Delivered
+53431,1379,2025-11-26,Cash on Delivery,Delivered
+53432,1099,2025-11-26,Card,Delivered
+53433,1453,2025-11-26,Cash on Delivery,Delivered
+53434,1145,2025-11-26,Cash on Delivery,Delivered
+53435,1367,2025-11-26,Cash on Delivery,Delivered
+53436,1301,2025-11-26,Mobile Wallet,Delivered
+53437,1525,2025-11-26,Mobile Wallet,Delivered
+53438,1484,2025-11-27,Cash on Delivery,Delivered
+53439,1454,2025-11-27,Cash on Delivery,Delivered
+53440,1189,2025-11-27,Bank Transfer,Delivered
+53441,1090,2025-11-27,Bank Transfer,Delivered
+53442,1510,2025-11-27,Card,Delivered
+53443,1181,2025-11-27,Card,Delivered
+53444,1444,2025-11-27,Cash on Delivery,Delivered
+53445,1305,2025-11-27,Cash on Delivery,Delivered
+53446,1385,2025-11-28,Cash on Delivery,Delivered
+53447,1380,2025-11-28,Cash on Delivery,Delivered
+53448,1189,2025-11-28,Cash on Delivery,Delivered
+53449,1514,2025-11-28,Cash on Delivery,Delivered
+53450,1281,2025-11-28,Cash on Delivery,Delivered
+53451,1277,2025-11-28,Cash on Delivery,Returned
+53452,1537,2025-11-28,Card,Delivered
+53453,1501,2025-11-28,Bank Transfer,Delivered
+53454,1258,2025-11-28,Cash on Delivery,Cancelled
+53455,1170,2025-11-29,Mobile Wallet,Delivered
+53456,1300,2025-11-29,Cash on Delivery,Delivered
+53457,1132,2025-11-29,Cash on Delivery,Delivered
+53458,1528,2025-11-29,Bank Transfer,Delivered
+53459,1513,2025-11-29,Cash on Delivery,Returned
+53460,1379,2025-11-29,Cash on Delivery,Delivered
+53461,1271,2025-11-29,Cash on Delivery,Delivered
+53462,1455,2025-11-29,Card,Delivered
+53463,1266,2025-11-29,Cash on Delivery,Delivered
+53464,1451,2025-11-29,Cash on Delivery,Returned
+53465,1448,2025-11-29,Cash on Delivery,Delivered
+53466,1089,2025-11-29,Cash on Delivery,Delivered
+53467,1113,2025-11-29,Cash on Delivery,Delivered
+53468,1484,2025-11-29,Cash on Delivery,Delivered
+53469,1070,2025-11-29,Card,Delivered
+53470,1083,2025-11-29,Card,Delivered
+53471,1252,2025-11-29,Cash on Delivery,Delivered
+53472,1254,2025-11-29,Bank Transfer,Delivered
+53473,1036,2025-11-29,Cash on Delivery,Delivered
+53474,1422,2025-11-30,Cash on Delivery,Returned
+53475,1076,2025-11-30,Cash on Delivery,Delivered
+53476,1310,2025-11-30,Card,Delivered
+53477,1144,2025-11-30,Cash on Delivery,Delivered
+53478,1416,2025-11-30,Cash on Delivery,Delivered
+53479,1241,2025-11-30,Cash on Delivery,Delivered
+53480,1296,2025-11-30,Bank Transfer,Delivered
+53481,1558,2025-11-30,Mobile Wallet,Delivered
+53482,1408,2025-11-30,Cash on Delivery,Delivered
+53483,1307,2025-11-30,Bank Transfer,Delivered
+53484,1217,2025-11-30,Cash on Delivery,Delivered
+53485,1433,2025-11-30,Cash on Delivery,Delivered
+53486,1452,2025-12-01,Card,Delivered
+53487,1315,2025-12-01,Cash on Delivery,Delivered
+53488,1442,2025-12-01,Mobile Wallet,Delivered
+53489,1290,2025-12-01,Cash on Delivery,Delivered
+53490,1088,2025-12-01,Card,Returned
+53491,1316,2025-12-01,Card,Delivered
+53492,1289,2025-12-01,Mobile Wallet,Delivered
+53493,1503,2025-12-01,Cash on Delivery,Delivered
+53494,1145,2025-12-01,Cash on Delivery,Delivered
+53495,1516,2025-12-01,Card,Delivered
+53496,1491,2025-12-01,Cash on Delivery,Delivered
+53497,1322,2025-12-02,Card,Delivered
+53498,1149,2025-12-02,Cash on Delivery,Delivered
+53499,1129,2025-12-02,Bank Transfer,Delivered
+53500,1477,2025-12-02,Cash on Delivery,Delivered
+53501,1157,2025-12-02,Mobile Wallet,Delivered
+53502,1492,2025-12-02,Cash on Delivery,Delivered
+53503,1224,2025-12-02,Cash on Delivery,Returned
+53504,1322,2025-12-02,Mobile Wallet,Delivered
+53505,1313,2025-12-02,Cash on Delivery,Delivered
+53506,1442,2025-12-02,Card,Delivered
+53507,1412,2025-12-02,Mobile Wallet,Returned
+53508,1374,2025-12-02,Card,Delivered
+53509,1129,2025-12-02,Card,Delivered
+53510,1158,2025-12-02,Cash on Delivery,Delivered
+53511,1050,2025-12-02,Cash on Delivery,Delivered
+53512,1546,2025-12-02,Cash on Delivery,Delivered
+53513,1433,2025-12-02,Mobile Wallet,Delivered
+53514,1413,2025-12-03,Mobile Wallet,Delivered
+53515,1330,2025-12-03,Card,Delivered
+53516,1539,2025-12-03,Cash on Delivery,Delivered
+53517,1019,2025-12-03,Mobile Wallet,Delivered
+53518,1233,2025-12-03,Cash on Delivery,Cancelled
+53519,1544,2025-12-03,Cash on Delivery,Delivered
+53520,1388,2025-12-03,Cash on Delivery,Delivered
+53521,1127,2025-12-03,Cash on Delivery,Delivered
+53522,1175,2025-12-03,Card,Delivered
+53523,1408,2025-12-03,Mobile Wallet,Delivered
+53524,1288,2025-12-03,Card,Delivered
+53525,1521,2025-12-03,Cash on Delivery,Delivered
+53526,1117,2025-12-03,Cash on Delivery,Delivered
+53527,1135,2025-12-03,Card,Delivered
+53528,1484,2025-12-04,Cash on Delivery,Delivered
+53529,1069,2025-12-04,Bank Transfer,Delivered
+53530,1204,2025-12-04,Cash on Delivery,Delivered
+53531,1078,2025-12-04,Card,Delivered
+53532,1495,2025-12-04,Card,Delivered
+53533,1120,2025-12-04,Mobile Wallet,Delivered
+53534,1290,2025-12-04,Card,Delivered
+53535,1151,2025-12-04,Cash on Delivery,Delivered
+53536,1184,2025-12-04,Cash on Delivery,Delivered
+53537,1292,2025-12-05,Cash on Delivery,Delivered
+53538,1021,2025-12-05,Card,Delivered
+53539,1290,2025-12-05,Card,Delivered
+53540,1013,2025-12-05,Card,Returned
+53541,1128,2025-12-05,Card,Delivered
+53542,1534,2025-12-05,Bank Transfer,Delivered
+53543,1452,2025-12-05,Cash on Delivery,Delivered
+53544,1418,2025-12-05,Mobile Wallet,Delivered
+53545,1166,2025-12-05,Card,Delivered
+53546,1272,2025-12-05,Cash on Delivery,Delivered
+53547,1162,2025-12-05,Card,Cancelled
+53548,1438,2025-12-05,Cash on Delivery,Delivered
+53549,1305,2025-12-05,Cash on Delivery,Delivered
+53550,1053,2025-12-05,Cash on Delivery,Delivered
+53551,1058,2025-12-05,Cash on Delivery,Delivered
+53552,1388,2025-12-05,Bank Transfer,Cancelled
+53553,1084,2025-12-05,Cash on Delivery,Cancelled
+53554,1237,2025-12-05,Card,Delivered
+53555,1510,2025-12-06,Card,Returned
+53556,1358,2025-12-06,Cash on Delivery,Delivered
+53557,1271,2025-12-06,Bank Transfer,Delivered
+53558,1093,2025-12-06,Cash on Delivery,Cancelled
+53559,1448,2025-12-06,Card,Delivered
+53560,1066,2025-12-06,Cash on Delivery,Delivered
+53561,1157,2025-12-06,Bank Transfer,Delivered
+53562,1239,2025-12-06,Cash on Delivery,Delivered
+53563,1409,2025-12-06,Cash on Delivery,Delivered
+53564,1025,2025-12-06,Bank Transfer,Returned
+53565,1048,2025-12-06,Bank Transfer,Delivered
+53566,1495,2025-12-06,Cash on Delivery,Delivered
+53567,1305,2025-12-06,Mobile Wallet,Delivered
+53568,1417,2025-12-06,Cash on Delivery,Delivered
+53569,1279,2025-12-06,Card,Delivered
+53570,1145,2025-12-06,Cash on Delivery,Delivered
+53571,1077,2025-12-06,Cash on Delivery,Delivered
+53572,1053,2025-12-06,Mobile Wallet,Delivered
+53573,1106,2025-12-06,Card,Delivered
+53574,1245,2025-12-06,Mobile Wallet,Returned
+53575,1229,2025-12-06,Cash on Delivery,Delivered
+53576,1145,2025-12-06,Cash on Delivery,Delivered
+53577,1546,2025-12-06,Cash on Delivery,Delivered
+53578,1443,2025-12-07,Bank Transfer,Delivered
+53579,1378,2025-12-07,Bank Transfer,Delivered
+53580,1082,2025-12-07,Cash on Delivery,Delivered
+53581,1517,2025-12-07,Card,Delivered
+53582,1343,2025-12-07,Cash on Delivery,Delivered
+53583,1301,2025-12-07,Cash on Delivery,Delivered
+53584,1467,2025-12-07,Cash on Delivery,Delivered
+53585,1345,2025-12-07,Bank Transfer,Delivered
+53586,1051,2025-12-07,Card,Delivered
+53587,1387,2025-12-07,Cash on Delivery,Delivered
+53588,1236,2025-12-07,Mobile Wallet,Delivered
+53589,1165,2025-12-07,Card,Cancelled
+53590,1447,2025-12-07,Cash on Delivery,Delivered
+53591,1361,2025-12-07,Card,Delivered
+53592,1492,2025-12-07,Cash on Delivery,Delivered
+53593,1018,2025-12-07,Cash on Delivery,Delivered
+53594,1197,2025-12-07,Bank Transfer,Delivered
+53595,1084,2025-12-07,Cash on Delivery,Delivered
+53596,1150,2025-12-07,Card,Delivered
+53597,1393,2025-12-08,Cash on Delivery,Delivered
+53598,1073,2025-12-08,Cash on Delivery,Delivered
+53599,1292,2025-12-08,Card,Delivered
+53600,1539,2025-12-08,Card,Delivered
+53601,1448,2025-12-08,Bank Transfer,Delivered
+53602,1130,2025-12-08,Mobile Wallet,Delivered
+53603,1542,2025-12-08,Mobile Wallet,Cancelled
+53604,1172,2025-12-08,Cash on Delivery,Delivered
+53605,1025,2025-12-08,Mobile Wallet,Delivered
+53606,1117,2025-12-08,Cash on Delivery,Delivered
+53607,1134,2025-12-09,Card,Delivered
+53608,1186,2025-12-09,Bank Transfer,Delivered
+53609,1232,2025-12-09,Card,Delivered
+53610,1444,2025-12-09,Card,Cancelled
+53611,1288,2025-12-09,Cash on Delivery,Delivered
+53612,1021,2025-12-09,Cash on Delivery,Delivered
+53613,1232,2025-12-09,Card,Delivered
+53614,1292,2025-12-09,Cash on Delivery,Delivered
+53615,1130,2025-12-09,Cash on Delivery,Delivered
+53616,1232,2025-12-09,Cash on Delivery,Delivered
+53617,1103,2025-12-09,Card,Returned
+53618,1341,2025-12-09,Cash on Delivery,Delivered
+53619,1113,2025-12-09,Cash on Delivery,Delivered
+53620,1154,2025-12-09,Bank Transfer,Delivered
+53621,1103,2025-12-09,Cash on Delivery,Delivered
+53622,1458,2025-12-09,Bank Transfer,Returned
+53623,1068,2025-12-10,Mobile Wallet,Cancelled
+53624,1514,2025-12-10,Mobile Wallet,Delivered
+53625,1186,2025-12-10,Cash on Delivery,Delivered
+53626,1193,2025-12-10,Cash on Delivery,Delivered
+53627,1469,2025-12-10,Cash on Delivery,Delivered
+53628,1365,2025-12-10,Card,Returned
+53629,1067,2025-12-10,Card,Delivered
+53630,1076,2025-12-10,Cash on Delivery,Delivered
+53631,1008,2025-12-10,Card,Cancelled
+53632,1404,2025-12-10,Bank Transfer,Delivered
+53633,1223,2025-12-10,Bank Transfer,Delivered
+53634,1422,2025-12-10,Cash on Delivery,Delivered
+53635,1354,2025-12-10,Cash on Delivery,Delivered
+53636,1130,2025-12-10,Card,Delivered
+53637,1232,2025-12-11,Cash on Delivery,Returned
+53638,1503,2025-12-11,Card,Delivered
+53639,1137,2025-12-11,Card,Delivered
+53640,1224,2025-12-11,Cash on Delivery,Delivered
+53641,1152,2025-12-11,Card,Delivered
+53642,1499,2025-12-11,Cash on Delivery,Delivered
+53643,1022,2025-12-11,Mobile Wallet,Delivered
+53644,1092,2025-12-11,Mobile Wallet,Delivered
+53645,1166,2025-12-11,Cash on Delivery,Delivered
+53646,1308,2025-12-11,Card,Delivered
+53647,1394,2025-12-11,Card,Returned
+53648,1010,2025-12-11,Cash on Delivery,Delivered
+53649,1038,2025-12-11,Mobile Wallet,Delivered
+53650,1261,2025-12-11,Cash on Delivery,Delivered
+53651,1104,2025-12-11,Bank Transfer,Cancelled
+53652,1372,2025-12-11,Card,Delivered
+53653,1200,2025-12-11,Bank Transfer,Delivered
+53654,1475,2025-12-11,Card,Returned
+53655,1137,2025-12-11,Bank Transfer,Delivered
+53656,1295,2025-12-11,Cash on Delivery,Delivered
+53657,1333,2025-12-11,Cash on Delivery,Delivered
+53658,1539,2025-12-11,Card,Delivered
+53659,1238,2025-12-11,Cash on Delivery,Delivered
+53660,1389,2025-12-12,Cash on Delivery,Delivered
+53661,1484,2025-12-12,Cash on Delivery,Delivered
+53662,1083,2025-12-12,Cash on Delivery,Delivered
+53663,1312,2025-12-12,Cash on Delivery,Delivered
+53664,1396,2025-12-12,Cash on Delivery,Delivered
+53665,1528,2025-12-12,Mobile Wallet,Delivered
+53666,1358,2025-12-12,Mobile Wallet,Delivered
+53667,1379,2025-12-12,Cash on Delivery,Delivered
+53668,1345,2025-12-12,Mobile Wallet,Delivered
+53669,1043,2025-12-12,Cash on Delivery,Delivered
+53670,1063,2025-12-12,Card,Cancelled
+53671,1417,2025-12-12,Mobile Wallet,Delivered
+53672,1257,2025-12-12,Bank Transfer,Returned
+53673,1529,2025-12-12,Card,Delivered
+53674,1314,2025-12-12,Mobile Wallet,Delivered
+53675,1067,2025-12-12,Mobile Wallet,Delivered
+53676,1008,2025-12-12,Cash on Delivery,Delivered
+53677,1431,2025-12-12,Cash on Delivery,Delivered
+53678,1546,2025-12-12,Cash on Delivery,Delivered
+53679,1448,2025-12-12,Mobile Wallet,Delivered
+53680,1023,2025-12-12,Cash on Delivery,Delivered
+53681,1558,2025-12-12,Mobile Wallet,Delivered
+53682,1167,2025-12-13,Card,Delivered
+53683,1344,2025-12-13,Cash on Delivery,Delivered
+53684,1465,2025-12-13,Cash on Delivery,Delivered
+53685,1492,2025-12-13,Cash on Delivery,Returned
+53686,1351,2025-12-13,Bank Transfer,Delivered
+53687,1553,2025-12-13,Cash on Delivery,Delivered
+53688,1360,2025-12-13,Cash on Delivery,Delivered
+53689,1520,2025-12-13,Bank Transfer,Delivered
+53690,1066,2025-12-13,Cash on Delivery,Delivered
+53691,1554,2025-12-13,Mobile Wallet,Returned
+53692,1281,2025-12-13,Cash on Delivery,Delivered
+53693,1200,2025-12-13,Card,Delivered
+53694,1525,2025-12-13,Cash on Delivery,Returned
+53695,1276,2025-12-13,Card,Delivered
+53696,1062,2025-12-13,Cash on Delivery,Cancelled
+53697,1407,2025-12-13,Cash on Delivery,Returned
+53698,1064,2025-12-14,Cash on Delivery,Returned
+53699,1498,2025-12-14,Mobile Wallet,Delivered
+53700,1553,2025-12-14,Mobile Wallet,Delivered
+53701,1361,2025-12-14,Cash on Delivery,Delivered
+53702,1546,2025-12-14,Bank Transfer,Delivered
+53703,1520,2025-12-14,Bank Transfer,Delivered
+53704,1245,2025-12-14,Card,Delivered
+53705,1073,2025-12-14,Cash on Delivery,Returned
+53706,1546,2025-12-14,Card,Delivered
+53707,1090,2025-12-14,Card,Delivered
+53708,1555,2025-12-14,Bank Transfer,Delivered
+53709,1287,2025-12-14,Cash on Delivery,Delivered
+53710,1252,2025-12-14,Cash on Delivery,Delivered
+53711,1330,2025-12-14,Card,Returned
+53712,1360,2025-12-14,Card,Delivered
+53713,1065,2025-12-14,Mobile Wallet,Returned
+53714,1008,2025-12-14,Card,Returned
+53715,1190,2025-12-14,Cash on Delivery,Delivered
+53716,1427,2025-12-14,Cash on Delivery,Delivered
+53717,1360,2025-12-14,Cash on Delivery,Delivered
+53718,1475,2025-12-14,Cash on Delivery,Delivered
+53719,1485,2025-12-14,Bank Transfer,Delivered
+53720,1273,2025-12-14,Cash on Delivery,Delivered
+53721,1195,2025-12-14,Mobile Wallet,Delivered
+53722,1527,2025-12-14,Bank Transfer,Cancelled
+53723,1095,2025-12-14,Cash on Delivery,Delivered
+53724,1124,2025-12-14,Cash on Delivery,Delivered
+53725,1469,2025-12-14,Cash on Delivery,Returned
+53726,1330,2025-12-14,Cash on Delivery,Delivered
+53727,1107,2025-12-15,Cash on Delivery,Cancelled
+53728,1300,2025-12-15,Card,Delivered
+53729,1048,2025-12-15,Cash on Delivery,Delivered
+53730,1158,2025-12-15,Card,Delivered
+53731,1093,2025-12-15,Cash on Delivery,Delivered
+53732,1221,2025-12-15,Card,Cancelled
+53733,1305,2025-12-15,Cash on Delivery,Delivered
+53734,1289,2025-12-15,Bank Transfer,Delivered
+53735,1332,2025-12-15,Card,Delivered
+53736,1233,2025-12-15,Mobile Wallet,Delivered
+53737,1255,2025-12-15,Cash on Delivery,Cancelled
+53738,1332,2025-12-15,Cash on Delivery,Delivered
+53739,1347,2025-12-16,Card,Delivered
+53740,1314,2025-12-16,Cash on Delivery,Delivered
+53741,1546,2025-12-16,Card,Delivered
+53742,1329,2025-12-16,Cash on Delivery,Delivered
+53743,1270,2025-12-16,Cash on Delivery,Delivered
+53744,1332,2025-12-16,Cash on Delivery,Delivered
+53745,1415,2025-12-16,Cash on Delivery,Delivered
+53746,1313,2025-12-16,Cash on Delivery,Delivered
+53747,1321,2025-12-16,Cash on Delivery,Delivered
+53748,1394,2025-12-16,Card,Cancelled
+53749,1332,2025-12-16,Cash on Delivery,Returned
+53750,1363,2025-12-16,Cash on Delivery,Delivered
+53751,1334,2025-12-17,Cash on Delivery,Delivered
+53752,1083,2025-12-17,Cash on Delivery,Delivered
+53753,1131,2025-12-17,Cash on Delivery,Delivered
+53754,1261,2025-12-17,Card,Delivered
+53755,1145,2025-12-17,Mobile Wallet,Delivered
+53756,1450,2025-12-17,Card,Delivered
+53757,1019,2025-12-17,Cash on Delivery,Delivered
+53758,1532,2025-12-17,Card,Delivered
+53759,1542,2025-12-17,Cash on Delivery,Returned
+53760,1398,2025-12-17,Cash on Delivery,Cancelled
+53761,1335,2025-12-17,Card,Returned
+53762,1162,2025-12-17,Card,Delivered
+53763,1146,2025-12-17,Cash on Delivery,Delivered
+53764,1295,2025-12-17,Mobile Wallet,Delivered
+53765,1295,2025-12-17,Cash on Delivery,Delivered
+53766,1513,2025-12-17,Cash on Delivery,Cancelled
+53767,1292,2025-12-18,Cash on Delivery,Delivered
+53768,1252,2025-12-18,Cash on Delivery,Delivered
+53769,1539,2025-12-18,Cash on Delivery,Delivered
+53770,1069,2025-12-18,Cash on Delivery,Delivered
+53771,1538,2025-12-18,Cash on Delivery,Delivered
+53772,1260,2025-12-18,Cash on Delivery,Delivered
+53773,1150,2025-12-18,Card,Cancelled
+53774,1175,2025-12-18,Card,Delivered
+53775,1234,2025-12-18,Card,Delivered
+53776,1280,2025-12-18,Cash on Delivery,Delivered
+53777,1195,2025-12-18,Card,Delivered
+53778,1248,2025-12-18,Cash on Delivery,Returned
+53779,1345,2025-12-18,Card,Delivered
+53780,1467,2025-12-18,Cash on Delivery,Delivered
+53781,1151,2025-12-18,Cash on Delivery,Delivered
+53782,1492,2025-12-18,Mobile Wallet,Delivered
+53783,1074,2025-12-18,Cash on Delivery,Returned
+53784,1240,2025-12-18,Bank Transfer,Cancelled
+53785,1520,2025-12-18,Cash on Delivery,Delivered
+53786,1435,2025-12-19,Cash on Delivery,Delivered
+53787,1475,2025-12-19,Cash on Delivery,Delivered
+53788,1361,2025-12-19,Card,Delivered
+53789,1400,2025-12-19,Card,Delivered
+53790,1241,2025-12-19,Mobile Wallet,Delivered
+53791,1274,2025-12-19,Bank Transfer,Delivered
+53792,1195,2025-12-19,Cash on Delivery,Delivered
+53793,1495,2025-12-19,Cash on Delivery,Delivered
+53794,1499,2025-12-19,Mobile Wallet,Delivered
+53795,1349,2025-12-19,Mobile Wallet,Delivered
+53796,1399,2025-12-19,Bank Transfer,Returned
+53797,1089,2025-12-19,Mobile Wallet,Delivered
+53798,1314,2025-12-19,Cash on Delivery,Delivered
+53799,1172,2025-12-19,Bank Transfer,Delivered
+53800,1416,2025-12-19,Card,Delivered
+53801,1453,2025-12-19,Cash on Delivery,Cancelled
+53802,1189,2025-12-20,Cash on Delivery,Delivered
+53803,1408,2025-12-20,Cash on Delivery,Delivered
+53804,1417,2025-12-20,Mobile Wallet,Delivered
+53805,1229,2025-12-20,Cash on Delivery,Delivered
+53806,1072,2025-12-20,Card,Delivered
+53807,1424,2025-12-20,Card,Delivered
+53808,1152,2025-12-20,Mobile Wallet,Delivered
+53809,1443,2025-12-20,Bank Transfer,Delivered
+53810,1448,2025-12-20,Cash on Delivery,Delivered
+53811,1273,2025-12-20,Cash on Delivery,Delivered
+53812,1047,2025-12-20,Card,Delivered
+53813,1449,2025-12-20,Card,Delivered
+53814,1072,2025-12-20,Cash on Delivery,Delivered
+53815,1546,2025-12-20,Cash on Delivery,Delivered
+53816,1145,2025-12-20,Cash on Delivery,Delivered
+53817,1480,2025-12-20,Cash on Delivery,Delivered
+53818,1022,2025-12-20,Cash on Delivery,Delivered
+53819,1342,2025-12-20,Cash on Delivery,Delivered
+53820,1501,2025-12-20,Cash on Delivery,Delivered
+53821,1495,2025-12-20,Cash on Delivery,Delivered
+53822,1382,2025-12-20,Bank Transfer,Delivered
+53823,1359,2025-12-20,Mobile Wallet,Delivered
+53824,1498,2025-12-20,Card,Delivered
+53825,1005,2025-12-20,Cash on Delivery,Delivered
+53826,1021,2025-12-20,Mobile Wallet,Delivered
+53827,1009,2025-12-20,Cash on Delivery,Returned
+53828,1529,2025-12-20,Cash on Delivery,Delivered
+53829,1490,2025-12-21,Cash on Delivery,Delivered
+53830,1066,2025-12-21,Cash on Delivery,Delivered
+53831,1200,2025-12-21,Card,Delivered
+53832,1240,2025-12-21,Mobile Wallet,Returned
+53833,1358,2025-12-21,Cash on Delivery,Delivered
+53834,1271,2025-12-21,Card,Delivered
+53835,1449,2025-12-21,Bank Transfer,Delivered
+53836,1553,2025-12-21,Cash on Delivery,Delivered
+53837,1142,2025-12-21,Cash on Delivery,Delivered
+53838,1192,2025-12-21,Card,Returned
+53839,1145,2025-12-21,Mobile Wallet,Delivered
+53840,1422,2025-12-21,Card,Delivered
+53841,1195,2025-12-21,Mobile Wallet,Delivered
+53842,1503,2025-12-21,Card,Delivered
+53843,1249,2025-12-21,Cash on Delivery,Delivered
+53844,1184,2025-12-22,Cash on Delivery,Delivered
+53845,1382,2025-12-22,Mobile Wallet,Delivered
+53846,1522,2025-12-22,Card,Delivered
+53847,1070,2025-12-22,Card,Cancelled
+53848,1405,2025-12-22,Cash on Delivery,Delivered
+53849,1492,2025-12-22,Mobile Wallet,Delivered
+53850,1091,2025-12-22,Card,Delivered
+53851,1361,2025-12-22,Mobile Wallet,Delivered
+53852,1314,2025-12-22,Mobile Wallet,Delivered
+53853,1072,2025-12-22,Cash on Delivery,Delivered
+53854,1178,2025-12-23,Mobile Wallet,Delivered
+53855,1537,2025-12-23,Cash on Delivery,Delivered
+53856,1273,2025-12-23,Cash on Delivery,Delivered
+53857,1528,2025-12-23,Card,Cancelled
+53858,1510,2025-12-23,Cash on Delivery,Delivered
+53859,1408,2025-12-23,Cash on Delivery,Delivered
+53860,1137,2025-12-23,Cash on Delivery,Delivered
+53861,1312,2025-12-23,Cash on Delivery,Delivered
+53862,1496,2025-12-23,Card,Delivered
+53863,1537,2025-12-23,Card,Delivered
+53864,1292,2025-12-23,Cash on Delivery,Delivered
+53865,1292,2025-12-23,Card,Delivered
+53866,1421,2025-12-23,Card,Delivered
+53867,1147,2025-12-23,Card,Delivered
+53868,1380,2025-12-24,Cash on Delivery,Delivered
+53869,1528,2025-12-24,Mobile Wallet,Delivered
+53870,1285,2025-12-24,Cash on Delivery,Delivered
+53871,1053,2025-12-24,Bank Transfer,Delivered
+53872,1495,2025-12-24,Bank Transfer,Delivered
+53873,1160,2025-12-24,Card,Cancelled
+53874,1094,2025-12-24,Cash on Delivery,Delivered
+53875,1323,2025-12-24,Cash on Delivery,Returned
+53876,1176,2025-12-24,Card,Delivered
+53877,1225,2025-12-24,Card,Delivered
+53878,1546,2025-12-24,Bank Transfer,Delivered
+53879,1090,2025-12-24,Card,Delivered
+53880,1083,2025-12-24,Mobile Wallet,Delivered
+53881,1083,2025-12-24,Cash on Delivery,Delivered
+53882,1195,2025-12-24,Card,Delivered
+53883,1298,2025-12-24,Card,Delivered
+53884,1330,2025-12-24,Cash on Delivery,Delivered
+53885,1053,2025-12-24,Card,Delivered
+53886,1291,2025-12-24,Cash on Delivery,Delivered
+53887,1455,2025-12-24,Cash on Delivery,Delivered
+53888,1455,2025-12-24,Card,Delivered
+53889,1025,2025-12-24,Cash on Delivery,Delivered
+53890,1448,2025-12-25,Cash on Delivery,Delivered
+53891,1341,2025-12-25,Card,Delivered
+53892,1022,2025-12-25,Bank Transfer,Delivered
+53893,1420,2025-12-25,Cash on Delivery,Delivered
+53894,1146,2025-12-25,Card,Delivered
+53895,1398,2025-12-25,Cash on Delivery,Delivered
+53896,1327,2025-12-25,Cash on Delivery,Cancelled
+53897,1199,2025-12-25,Card,Delivered
+53898,1455,2025-12-25,Cash on Delivery,Delivered
+53899,1305,2025-12-25,Cash on Delivery,Delivered
+53900,1510,2025-12-25,Card,Delivered
+53901,1546,2025-12-25,Cash on Delivery,Delivered
+53902,1314,2025-12-25,Cash on Delivery,Delivered
+53903,1358,2025-12-26,Cash on Delivery,Delivered
+53904,1312,2025-12-26,Cash on Delivery,Delivered
+53905,1051,2025-12-26,Card,Delivered
+53906,1454,2025-12-26,Bank Transfer,Delivered
+53907,1189,2025-12-26,Mobile Wallet,Delivered
+53908,1107,2025-12-26,Card,Delivered
+53909,1252,2025-12-26,Cash on Delivery,Delivered
+53910,1044,2025-12-26,Cash on Delivery,Delivered
+53911,1175,2025-12-26,Cash on Delivery,Delivered
+53912,1365,2025-12-26,Cash on Delivery,Cancelled
+53913,1004,2025-12-26,Cash on Delivery,Returned
+53914,1245,2025-12-26,Cash on Delivery,Delivered
+53915,1385,2025-12-26,Bank Transfer,Delivered
+53916,1083,2025-12-27,Cash on Delivery,Delivered
+53917,1459,2025-12-27,Cash on Delivery,Delivered
+53918,1259,2025-12-27,Mobile Wallet,Delivered
+53919,1239,2025-12-27,Card,Delivered
+53920,1510,2025-12-27,Bank Transfer,Delivered
+53921,1360,2025-12-27,Cash on Delivery,Delivered
+53922,1028,2025-12-27,Mobile Wallet,Cancelled
+53923,1056,2025-12-27,Mobile Wallet,Delivered
+53924,1005,2025-12-27,Cash on Delivery,Delivered
+53925,1067,2025-12-27,Mobile Wallet,Delivered
+53926,1237,2025-12-27,Mobile Wallet,Delivered
+53927,1546,2025-12-27,Mobile Wallet,Delivered
+53928,1229,2025-12-27,Cash on Delivery,Delivered
+53929,1162,2025-12-27,Bank Transfer,Cancelled
+53930,1321,2025-12-27,Cash on Delivery,Delivered
+53931,1179,2025-12-27,Card,Delivered
+53932,1292,2025-12-27,Card,Delivered
+53933,1179,2025-12-27,Card,Delivered
+53934,1546,2025-12-27,Bank Transfer,Delivered
+53935,1169,2025-12-27,Card,Delivered
+53936,1546,2025-12-27,Card,Delivered
+53937,1237,2025-12-27,Mobile Wallet,Delivered
+53938,1164,2025-12-27,Mobile Wallet,Delivered
+53939,1227,2025-12-27,Card,Delivered
+53940,1510,2025-12-27,Card,Cancelled
+53941,1314,2025-12-28,Mobile Wallet,Delivered
+53942,1151,2025-12-28,Cash on Delivery,Delivered
+53943,1553,2025-12-28,Bank Transfer,Delivered
+53944,1526,2025-12-28,Card,Delivered
+53945,1287,2025-12-28,Mobile Wallet,Delivered
+53946,1273,2025-12-28,Cash on Delivery,Delivered
+53947,1504,2025-12-28,Card,Delivered
+53948,1161,2025-12-28,Bank Transfer,Delivered
+53949,1540,2025-12-28,Card,Delivered
+53950,1067,2025-12-28,Card,Delivered
+53951,1249,2025-12-28,Mobile Wallet,Delivered
+53952,1535,2025-12-28,Cash on Delivery,Delivered
+53953,1408,2025-12-28,Cash on Delivery,Delivered
+53954,1557,2025-12-28,Card,Delivered
+53955,1287,2025-12-28,Cash on Delivery,Delivered
+53956,1215,2025-12-28,Bank Transfer,Delivered
+53957,1104,2025-12-28,Cash on Delivery,Delivered
+53958,1493,2025-12-28,Cash on Delivery,Delivered
+53959,1532,2025-12-29,Cash on Delivery,Delivered
+53960,1143,2025-12-29,Bank Transfer,Delivered
+53961,1546,2025-12-29,Card,Delivered
+53962,1262,2025-12-29,Cash on Delivery,Delivered
+53963,1093,2025-12-29,Card,Delivered
+53964,1152,2025-12-29,Cash on Delivery,Delivered
+53965,1505,2025-12-29,Card,Delivered
+53966,1186,2025-12-29,Mobile Wallet,Delivered
+53967,1156,2025-12-29,Mobile Wallet,Delivered
+53968,1107,2025-12-29,Cash on Delivery,Delivered
+53969,1296,2025-12-29,Card,Delivered
+53970,1361,2025-12-29,Cash on Delivery,Delivered
+53971,1020,2025-12-29,Cash on Delivery,Delivered
+53972,1283,2025-12-30,Cash on Delivery,Delivered
+53973,1448,2025-12-30,Cash on Delivery,Returned
+53974,1537,2025-12-30,Cash on Delivery,Delivered
+53975,1139,2025-12-30,Cash on Delivery,Returned
+53976,1495,2025-12-30,Mobile Wallet,Cancelled
+53977,1022,2025-12-30,Card,Delivered
+53978,1105,2025-12-30,Card,Delivered
+53979,1124,2025-12-30,Card,Delivered
+53980,1349,2025-12-30,Cash on Delivery,Delivered
+53981,1330,2025-12-30,Mobile Wallet,Delivered
+53982,1073,2025-12-30,Cash on Delivery,Delivered
+53983,1155,2025-12-30,Bank Transfer,Delivered
+53984,1315,2025-12-30,Mobile Wallet,Delivered
+53985,1300,2025-12-31,Cash on Delivery,Delivered
+53986,1528,2025-12-31,Mobile Wallet,Delivered
+53987,1273,2025-12-31,Cash on Delivery,Delivered
+53988,1168,2025-12-31,Cash on Delivery,Delivered
+53989,1532,2025-12-31,Bank Transfer,Delivered
+53990,1559,2025-12-31,Mobile Wallet,Delivered
+53991,1553,2025-12-31,Card,Delivered
+53992,1151,2025-12-31,Card,Delivered
+53993,1284,2025-12-31,Mobile Wallet,Delivered
+53994,1530,2025-12-31,Cash on Delivery,Delivered
+53995,1412,2025-12-31,Cash on Delivery,Delivered
+53996,1136,2025-12-31,Cash on Delivery,Cancelled
+53997,1088,2025-12-31,Bank Transfer,Delivered
+53998,1299,2025-12-31,Mobile Wallet,Delivered
+53999,1036,2025-12-31,Mobile Wallet,Delivered
+54000,1527,2025-12-31,Cash on Delivery,Cancelled

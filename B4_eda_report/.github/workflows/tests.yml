@@ -1,0 +1,11 @@
+# Runs the autograder tests on every push, so you see a green tick or a red cross on GitHub.
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: uv run pytest -v
